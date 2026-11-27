@@ -1,0 +1,176 @@
+{
+  "profile": "full_tasks",
+  "ended": true,
+  "requested_order": "R-Y-B",
+  "seed": 1000,
+  "end_reason": "surfaced (attempt ends)",
+  "total_points": 5.0,
+  "points": {
+    "gate": 0,
+    "acquisition": 0,
+    "reacquisition": 0,
+    "flares": 0,
+    "flare_order_bonus": 0,
+    "surfacing": 5,
+    "square_bonus": 0,
+    "gate_touch_penalty": 0,
+    "wall_floor_penalty": 0,
+    "timing_bonus": 0.0
+  },
+  "navigation": false,
+  "acquisition_drum": null,
+  "acquisition_points": null,
+  "pinger_drum": "red_drum_3",
+  "reacquisition": false,
+  "flares_knocked_order": [],
+  "order_released": null,
+  "flare_order_bonus": 0,
+  "surfaced": true,
+  "square_bonus": false,
+  "aborted": null,
+  "gate_touches": 0,
+  "wall_floor_touches": 0,
+  "obstacle_contacts": 0,
+  "contacts": [],
+  "run_time_s": 343.34000000000003,
+  "min_clearance_m": {
+    "gate": 0.5577403277622717,
+    "orange_flare": 0.7919858671117987,
+    "yellow_flare": 7.92266529586363,
+    "red_flare": 6.595246685499605,
+    "blue_flare": 6.015293250008271,
+    "blue_drum": 11.251524083292333,
+    "red_drum_2": 9.972295026365096,
+    "red_drum_1": 10.10735750655022,
+    "red_drum_3": 9.901791096474438
+  },
+  "localization": {
+    "samples": 5219,
+    "rmse_m": 0.09106139747019097,
+    "max_m": 0.1305907561176949,
+    "final_m": 0.1277747326379171,
+    "mean_nees_2dof": 0.0721587286722534,
+    "fraction_nees_below_chi2_95": 1.0
+  },
+  "qualification": null,
+  "fsm_transitions": 8,
+  "hold_counts": {
+    "diving": 1,
+    "diving to 0.65 m": 1,
+    "waiting for fresh gate measurement": 1,
+    "no collision-free braking trajectory": 110,
+    "collision planner chose to stop": 51,
+    "timeout in SEARCH_GATE": 1,
+    "abort": 2
+  },
+  "planner_events": {
+    "motion_hold": 167,
+    "searching gate along prior line": 1853,
+    "flare_avoidance_started": 3
+  },
+  "avoidance_events": [
+    {
+      "label": "orange_flare",
+      "centre_to_axis_m": 1.4545481550109696,
+      "trigger_distance_m": 1.5,
+      "front_surface_clearance_m": 0.7136240024595764,
+      "speed_m_s": 0.3394475272385879,
+      "latency_s": 0.6310000000000002
+    },
+    {
+      "label": "orange_flare",
+      "centre_to_axis_m": 1.4827882094796143,
+      "trigger_distance_m": 1.5,
+      "front_surface_clearance_m": 0.7665325528836546,
+      "speed_m_s": 0.12573706173924426,
+      "latency_s": 0.8790000000000049
+    },
+    {
+      "label": "orange_flare",
+      "centre_to_axis_m": 1.499124268046817,
+      "trigger_distance_m": 1.5,
+      "front_surface_clearance_m": 0.8701345047705231,
+      "speed_m_s": 0.23166175684184467,
+      "latency_s": 0.8010000000000019
+    }
+  ],
+  "planner_compute_ms_p50": 35.4,
+  "planner_compute_ms_p95": 67.8,
+  "sim_span_s": 347.6,
+  "real_time_factor": 0.265,
+  "final_state": "ABORT",
+  "final_tasks": {
+    "navigation": false,
+    "acquisition": "pending",
+    "reacquisition": "pending",
+    "flares": [],
+    "surfacing": "pending",
+    "order_received": null
+  },
+  "pause_duration_s": 4.300000000000011,
+  "transitions": [
+    [
+      3.001,
+      "IDLE",
+      "PREPARE",
+      "mission start requested"
+    ],
+    [
+      3.001,
+      "PREPARE",
+      "DIVE",
+      "preflight checks passed"
+    ],
+    [
+      8.001,
+      "DIVE",
+      "SEARCH_GATE",
+      "submerged at 0.63 m (rule: submerge before leaving start zone)"
+    ],
+    [
+      13.501,
+      "SEARCH_GATE",
+      "ALIGN_GATE",
+      "gate geometry validated (gate_structural_keypoints_pnp)"
+    ],
+    [
+      47.811,
+      "ALIGN_GATE",
+      "CROSS_GATE",
+      "aligned; gate not re-detected at the standoff: crossing on the mapped gate (10 hits)"
+    ],
+    [
+      92.911,
+      "CROSS_GATE",
+      "ALIGN_GATE",
+      "CROSS_GATE timed out (retry 1)"
+    ],
+    [
+      163.001,
+      "ALIGN_GATE",
+      "SEARCH_GATE",
+      "ALIGN_GATE timed out (retry 1)"
+    ],
+    [
+      343.001,
+      "SEARCH_GATE",
+      "ABORT",
+      "SEARCH_GATE timed out"
+    ]
+  ],
+  "claims_vs_referee": {
+    "flares_claimed": [],
+    "flares_false_claims": [],
+    "flares_unclaimed_outcomes": [],
+    "acquisition_claimed": false,
+    "acquisition_scored": false,
+    "reacquisition_claim": "pending",
+    "reacquisition_claimed": false,
+    "reacquisition_scored": false
+  },
+  "run": "000_low_cost_suite_seed1000",
+  "scenario": "low_cost_suite",
+  "scenario_description": "no scanning sonar, no bottom sonars: floor from depth + pool profile, obstacles from cameras",
+  "wall_s": 1329.9,
+  "stopped_because": "attempt ended"
+}

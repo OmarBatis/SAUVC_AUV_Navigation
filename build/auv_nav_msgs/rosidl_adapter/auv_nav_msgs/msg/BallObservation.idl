@@ -1,0 +1,54 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from auv_nav_msgs/msg/BallObservation.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "geometry_msgs/msg/Point.idl"
+
+module auv_nav_msgs {
+  module msg {
+    typedef double double__9[9];
+    @verbatim (language="comment", text=
+      "One ball observation from the separate ball-perception module (not the" "\n"
+      "three-class Flare/Gate/Drum detector). Position is metric, in base_link.")
+    struct BallObservation {
+      builtin_interfaces::msg::Time observed_at;
+
+      @verbatim (language="comment", text=
+        "front | down | back | up")
+      string camera;
+
+      @verbatim (language="comment", text=
+        "payload_ball | golf_ball")
+      string label;
+
+      @verbatim (language="comment", text=
+        "in_claw | in_drum | on_floor | on_flare | free | unknown")
+      string context;
+
+      @verbatim (language="comment", text=
+        "golf balls: colour of the rod below (red|yellow|blue|unknown)")
+      string flare_colour;
+
+      @verbatim (language="comment", text=
+        "base_link")
+      @unit (value="m")
+      geometry_msgs::msg::Point position;
+
+      @unit (value="m^2")
+      double__9 position_covariance;
+
+      double pixel_u;
+
+      double pixel_v;
+
+      double pixel_radius;
+
+      @verbatim (language="comment", text=
+        "0..1 evidence score (not a calibrated probability)")
+      double confidence;
+
+      string method;
+    };
+  };
+};

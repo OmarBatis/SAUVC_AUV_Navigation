@@ -1,0 +1,459 @@
+{
+  "seed": 1,
+  "profile": "full",
+  "start_rule": "ok",
+  "flare_order": "Y-R-B",
+  "pinger_drum": "red_drum_1",
+  "ended": true,
+  "end_reason": "mission FSM finished",
+  "score": {
+    "navigation": true,
+    "acquisition": {
+      "drum": "red_drum_1",
+      "pinger": true,
+      "points": 50,
+      "position": [
+        9.78,
+        -0.198,
+        -1.207
+      ]
+    },
+    "reacquisition": false,
+    "flares_knocked": [
+      {
+        "flare": "red_flare",
+        "t": 459.098
+      },
+      {
+        "flare": "blue_flare",
+        "t": 547.86
+      }
+    ],
+    "surfaced": false,
+    "square_bonus": false,
+    "aborted": null,
+    "ended": true
+  },
+  "points": {
+    "gate": 15,
+    "acquisition": 50,
+    "reacquisition": 0,
+    "flares": 40,
+    "flare_order_bonus": 0,
+    "surfacing": 0,
+    "square_bonus": 0,
+    "gate_touch_penalty": 0,
+    "wall_floor_penalty": 0,
+    "timing_bonus": 3.16
+  },
+  "qualification": null,
+  "total": 108.16,
+  "run_time_s": 794.801,
+  "gate_touches": 0,
+  "wall_floor_touches": 0,
+  "wall_floor_touch_time_s": 0.0,
+  "obstacle_contacts": 0,
+  "flares_knocked_order": [
+    "red_flare",
+    "blue_flare"
+  ],
+  "order_released": "Y-R-B",
+  "contacts": [
+    "blue_flare",
+    "golf_ball_blue",
+    "golf_ball_red",
+    "red_flare"
+  ],
+  "min_clearance_m": {
+    "gate": 0.4888012497393309,
+    "orange_flare": 2.650658116420956,
+    "yellow_flare": 0.6663582174221627,
+    "red_flare": 0.00021882832597325957,
+    "blue_flare": 0.0010571830111561556,
+    "red_drum_2": 1.6584315030795174,
+    "red_drum_3": 3.4926018973387007,
+    "blue_drum": 1.1915177317536547,
+    "red_drum_1": -0.49336363776265657
+  },
+  "localization": {
+    "samples": 12043,
+    "rmse_m": 0.941398688214078,
+    "max_m": 1.490400255151758,
+    "final_m": 1.4884247607594308,
+    "mean_nees_2dof": 0.5455555344284793,
+    "fraction_nees_below_chi2_95": 1.0
+  },
+  "events": [
+    {
+      "t": 3.291,
+      "event": "run_started",
+      "note": "vehicle started moving under its own thrust (RUN_TIME starts)"
+    },
+    {
+      "t": 74.931,
+      "event": "gate_passed",
+      "lateral_offset_m": -0.054561814176876694,
+      "note": "whole hull passed between the posts"
+    },
+    {
+      "t": 129.081,
+      "event": "first_ball_release",
+      "note": "only the first dropped ball counts"
+    },
+    {
+      "t": 130.721,
+      "event": "acquisition_scored",
+      "drum": "red_drum_1",
+      "pinger": true,
+      "points": 50,
+      "position": [
+        9.78,
+        -0.198,
+        -1.207
+      ]
+    },
+    {
+      "t": 145.281,
+      "event": "left_target_zone",
+      "note": "entire footprint outside the mat after acquisition"
+    },
+    {
+      "t": 192.791,
+      "event": "ball_picked_after_zone_exit",
+      "note": "ball enclosed by the closed cage for 3 s"
+    },
+    {
+      "t": 459.091,
+      "event": "golf_ball_dislodged",
+      "flare": "red_flare"
+    },
+    {
+      "t": 547.851,
+      "event": "golf_ball_dislodged",
+      "flare": "blue_flare"
+    },
+    {
+      "t": 798.101,
+      "event": "attempt_ended",
+      "reason": "mission FSM finished"
+    }
+  ],
+  "fsm_transitions": [
+    {
+      "t": 3.001,
+      "from": "IDLE",
+      "to": "PREPARE",
+      "reason": "mission start requested"
+    },
+    {
+      "t": 3.001,
+      "from": "PREPARE",
+      "to": "DIVE",
+      "reason": "preflight checks passed",
+      "evidence": {
+        "ball_present": true
+      }
+    },
+    {
+      "t": 8.201,
+      "from": "DIVE",
+      "to": "SEARCH_GATE",
+      "reason": "submerged at 0.63 m (rule: submerge before leaving start zone)"
+    },
+    {
+      "t": 28.701,
+      "from": "SEARCH_GATE",
+      "to": "ALIGN_GATE",
+      "reason": "gate geometry validated (gate_structural_keypoints_pnp)",
+      "evidence": {
+        "distance_m": 7.202994279451149
+      }
+    },
+    {
+      "t": 67.101,
+      "from": "ALIGN_GATE",
+      "to": "CROSS_GATE",
+      "reason": "aligned; gate not re-detected at the standoff: crossing on the mapped gate (8 hits)",
+      "evidence": {
+        "lateral_m": 0.0014455091974268086,
+        "blind": true
+      }
+    },
+    {
+      "t": 75.701,
+      "from": "CROSS_GATE",
+      "to": "SELECT_DRUM",
+      "reason": "gate passed: rear of hull 0.25 m beyond the gate plane",
+      "evidence": {
+        "along_m": 0.5515610461600478
+      }
+    },
+    {
+      "t": 81.601,
+      "from": "SELECT_DRUM",
+      "to": "APPROACH_DRUM",
+      "reason": "pinger drum selected",
+      "evidence": {
+        "posterior": 0.8200129242914921,
+        "margin": 0.8200129242914902,
+        "track_id": 23
+      }
+    },
+    {
+      "t": 121.101,
+      "from": "APPROACH_DRUM",
+      "to": "ALIGN_DROP",
+      "reason": "above selected drum",
+      "evidence": {
+        "distance_m": 0.2480571131598996
+      }
+    },
+    {
+      "t": 126.601,
+      "from": "ALIGN_DROP",
+      "to": "DEPLOY_BALL",
+      "reason": "claw aligned over drum opening (overhead rim fit)",
+      "evidence": {
+        "tool_error_m": 0.001700147281253675,
+        "error_rate_m_s": 0.005246410059860538,
+        "measurement": "overhead_colour_disc",
+        "rim_z": -0.9417804999335063
+      }
+    },
+    {
+      "t": 129.401,
+      "from": "DEPLOY_BALL",
+      "to": "CONFIRM_DROP",
+      "reason": "release confirmed by feedback",
+      "evidence": {
+        "fingers_open": true,
+        "ball_present": false,
+        "extension_m": 0.31556928444791266
+      }
+    },
+    {
+      "t": 132.101,
+      "from": "CONFIRM_DROP",
+      "to": "RETRACT_AFTER_DROP",
+      "reason": "deposit confirmed visually inside drum",
+      "evidence": {
+        "ball_xy": [
+          21.40080538944145,
+          0.0080334327988563
+        ],
+        "offset_from_centre_m": 0.01059103112198526
+      }
+    },
+    {
+      "t": 133.801,
+      "from": "RETRACT_AFTER_DROP",
+      "to": "LEAVE_ZONE",
+      "reason": "claw stowed after deployment"
+    },
+    {
+      "t": 163.801,
+      "from": "LEAVE_ZONE",
+      "to": "RETURN_TO_DRUM",
+      "reason": "entire vehicle outside target zone",
+      "evidence": {
+        "mat_model": "drum row (3 drums)",
+        "sigma_m": 0.4638302626109254,
+        "visual_coverage": 0.0,
+        "visual_check": "used"
+      }
+    },
+    {
+      "t": 181.201,
+      "from": "RETURN_TO_DRUM",
+      "to": "ALIGN_GRASP",
+      "reason": "drum re-acquired by down camera",
+      "evidence": {
+        "distance_m": 0.2220115074025015
+      }
+    },
+    {
+      "t": 184.801,
+      "from": "ALIGN_GRASP",
+      "to": "GRASP",
+      "reason": "claw aligned over ball (visual)",
+      "evidence": {
+        "tool_error_m": 0.010346187098761976,
+        "evidence": "mapped"
+      }
+    },
+    {
+      "t": 190.701,
+      "from": "GRASP",
+      "to": "VERIFY_POSSESSION",
+      "reason": "cage closed with ball present",
+      "evidence": {
+        "finger_positions": [
+          0.0506918096686543,
+          0.04948345522248409,
+          0.04949614348008331,
+          0.050704472501266834
+        ],
+        "ball_present": true,
+        "closing_s": 1.6,
+        "palm_raise_m": 0.0
+      }
+    },
+    {
+      "t": 198.721,
+      "from": "VERIFY_POSSESSION",
+      "to": "FLARES",
+      "reason": "possession verified",
+      "evidence": {
+        "evidence": "presence switch (visual check inconclusive)"
+      }
+    },
+    {
+      "t": 198.801,
+      "from": "FLARES",
+      "to": "FLARE_SEARCH",
+      "reason": "next flare: yellow_flare"
+    },
+    {
+      "t": 438.801,
+      "from": "FLARE_SEARCH",
+      "to": "FLARES",
+      "reason": "yellow_flare: skipped: flare not found before timeout"
+    },
+    {
+      "t": 438.901,
+      "from": "FLARES",
+      "to": "FLARE_SEARCH",
+      "reason": "next flare: red_flare"
+    },
+    {
+      "t": 439.011,
+      "from": "FLARE_SEARCH",
+      "to": "FLARE_APPROACH",
+      "reason": "red_flare located (track)"
+    },
+    {
+      "t": 450.501,
+      "from": "FLARE_APPROACH",
+      "to": "FLARE_BUMP",
+      "reason": "aligned at red_flare standoff",
+      "evidence": {
+        "golf_ball_frames_before_bump": 26
+      }
+    },
+    {
+      "t": 460.901,
+      "from": "FLARE_BUMP",
+      "to": "FLARE_CONFIRM",
+      "reason": "bump stroke completed (hull stopped by the rod)",
+      "evidence": {
+        "front_to_axis_m": -0.0157168288354394,
+        "overshoot_m": 0.258146978179273,
+        "travelled_m": 0.8083595043163426
+      }
+    },
+    {
+      "t": 467.601,
+      "from": "FLARE_CONFIRM",
+      "to": "FLARE_RETREAT",
+      "reason": "red_flare: golf ball dislodged (visual)",
+      "evidence": {
+        "unseen_viewable_s": 2.0,
+        "seen_before_bump": 26,
+        "stroke_reach_m": -0.019,
+        "hull_stopped_by_rod": true
+      }
+    },
+    {
+      "t": 467.701,
+      "from": "FLARE_RETREAT",
+      "to": "FLARES",
+      "reason": "red_flare: completed: golf ball no longer observed on flare top"
+    },
+    {
+      "t": 467.801,
+      "from": "FLARES",
+      "to": "FLARE_SEARCH",
+      "reason": "next flare: blue_flare"
+    },
+    {
+      "t": 467.901,
+      "from": "FLARE_SEARCH",
+      "to": "FLARE_APPROACH",
+      "reason": "blue_flare located (track)"
+    },
+    {
+      "t": 527.901,
+      "from": "FLARE_APPROACH",
+      "to": "FLARE_SEARCH",
+      "reason": "FLARE_APPROACH timed out"
+    },
+    {
+      "t": 528.001,
+      "from": "FLARE_SEARCH",
+      "to": "FLARE_APPROACH",
+      "reason": "blue_flare located (track)"
+    },
+    {
+      "t": 538.301,
+      "from": "FLARE_APPROACH",
+      "to": "FLARE_BUMP",
+      "reason": "aligned at blue_flare standoff",
+      "evidence": {
+        "golf_ball_frames_before_bump": 51
+      }
+    },
+    {
+      "t": 549.741,
+      "from": "FLARE_BUMP",
+      "to": "FLARE_CONFIRM",
+      "reason": "bump stroke completed (hull stopped by the rod)",
+      "evidence": {
+        "front_to_axis_m": -0.17795476463930726,
+        "overshoot_m": 0.3035046552897747,
+        "travelled_m": 0.9716456043009201
+      }
+    },
+    {
+      "t": 557.901,
+      "from": "FLARE_CONFIRM",
+      "to": "FLARE_RETREAT",
+      "reason": "blue_flare: golf ball dislodged (visual)",
+      "evidence": {
+        "unseen_viewable_s": 2.0,
+        "seen_before_bump": 51,
+        "stroke_reach_m": -0.178,
+        "hull_stopped_by_rod": true
+      }
+    },
+    {
+      "t": 558.001,
+      "from": "FLARE_RETREAT",
+      "to": "FLARES",
+      "reason": "blue_flare: completed: golf ball no longer observed on flare top"
+    },
+    {
+      "t": 558.101,
+      "from": "FLARES",
+      "to": "GOTO_SQUARE",
+      "reason": "flare sequence finished"
+    },
+    {
+      "t": 587.901,
+      "from": "GOTO_SQUARE",
+      "to": "ALIGN_SQUARE",
+      "reason": "Surfacing Square observed (front camera)"
+    },
+    {
+      "t": 678.001,
+      "from": "ALIGN_SQUARE",
+      "to": "SURFACE",
+      "reason": "ALIGN_SQUARE timed out"
+    },
+    {
+      "t": 798.101,
+      "from": "SURFACE",
+      "to": "FINISHED",
+      "reason": "SURFACE timed out"
+    }
+  ]
+}

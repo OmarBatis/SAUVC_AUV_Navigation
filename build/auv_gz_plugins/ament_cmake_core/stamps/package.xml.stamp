@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>auv_gz_plugins</name>
+  <version>4.0.0</version>
+  <description>Gazebo Harmonic systems for SAUVC task physics: ball hydrodynamics, engagement-gated caging gripper, world monitor for the evaluator.</description>
+  <maintainer email="maintainer@example.com">AUV Team</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <!-- Gazebo Harmonic development libraries (libgz-sim8-dev on Ubuntu/OSRF apt). -->
+  <export><build_type>ament_cmake</build_type></export>
+</package>

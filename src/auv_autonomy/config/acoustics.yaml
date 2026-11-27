@@ -1,0 +1,19 @@
+/**:
+  ros__parameters:
+    # XYZ Octagon: TWO piezo hydrophones in base_link [m], channel 0 = port, 1 = starboard,
+    # on the frame bottom, 0.42 m apart (auv_autonomy/vehicle.py HYDROPHONES). The pair measures
+    # the time difference of arrival (cone angle to the baseline); the front/back ambiguity is
+    # resolved by the vehicle's motion (docs/TASKS.md). Measure the positions to +-5 mm.
+    hydrophone_positions:
+    - 0.0
+    - 0.21
+    - -0.12
+    - 0.0
+    - -0.21
+    - -0.12
+    channel_phase_offsets_rad: [0.0, 0.0]
+    # Channel timing offsets [s] from the bench check (same ping at both elements side by side).
+    channel_delays_s: [0.0, 0.0]
+    sound_speed_m_s: 1480.0
+    # Pinger depth: drum floor (2.0 m pool floor in the main arena) + 6 cm.
+    pinger_depth: 1.94

@@ -1,0 +1,171 @@
+{
+  "scope": "Synthetic image/PnP, noisy scan, ROS-adapter callbacks, acceleration-limited velocity plant; not native ROS/Gazebo",
+  "assumptions": {
+    "gate_span_m": 1.5422535211267607,
+    "gate_post_radius_m": 0.025,
+    "sonar_rays": 181,
+    "sonar_noise_std_m": 0.01,
+    "floor_recovery_matches": 0,
+    "initial_pose_std_m": 0.475,
+    "input_confidence": 0.95,
+    "neural_detector_executed": false,
+    "vo_frame_process_executed": false,
+    "gate_pose_yaw_rad": 0.0,
+    "actuation_plant_acceleration_m_s2": 0.2,
+    "global_pose_uncertainty_limit_m": 0.6
+  },
+  "experiments": [
+    {
+      "seed": 3,
+      "initial_xy_std_m": 0.475,
+      "initial_landmark_inherited_std_m": 0.5128303257180983,
+      "success": true,
+      "synthetic_time_s": 13.700000000000008,
+      "sonar_pair_updates": 116,
+      "landmark_corrections": 0,
+      "final_reported_xy_std_m": 0.4961602563688486,
+      "final_true_x_m": 7.207085708364151,
+      "max_true_lateral_error_m": 0.004058311994050627,
+      "collision_pause_samples": 0,
+      "pause_samples": {},
+      "callback_and_generator_ms_p50_p95": [
+        122.61343199952535,
+        314.0523888003371
+      ]
+    },
+    {
+      "seed": 3,
+      "initial_xy_std_m": 0.634,
+      "initial_landmark_inherited_std_m": 0.5128303257180983,
+      "success": true,
+      "synthetic_time_s": 13.900000000000011,
+      "sonar_pair_updates": 119,
+      "landmark_corrections": 35,
+      "final_reported_xy_std_m": 0.5199361936098641,
+      "final_true_x_m": 7.205597651289278,
+      "max_true_lateral_error_m": 0.0033719284167699082,
+      "collision_pause_samples": 0,
+      "pause_samples": {
+        "localization uncertainty above limit": 2
+      },
+      "callback_and_generator_ms_p50_p95": [
+        75.13589300015155,
+        131.00293530014824
+      ]
+    },
+    {
+      "seed": 7,
+      "initial_xy_std_m": 0.475,
+      "initial_landmark_inherited_std_m": 0.5128838351917756,
+      "success": true,
+      "synthetic_time_s": 13.700000000000008,
+      "sonar_pair_updates": 119,
+      "landmark_corrections": 0,
+      "final_reported_xy_std_m": 0.4961602563688486,
+      "final_true_x_m": 7.204716190146968,
+      "max_true_lateral_error_m": 0.004149821740287719,
+      "collision_pause_samples": 0,
+      "pause_samples": {},
+      "callback_and_generator_ms_p50_p95": [
+        74.22375700025441,
+        186.28904359993584
+      ]
+    },
+    {
+      "seed": 7,
+      "initial_xy_std_m": 0.634,
+      "initial_landmark_inherited_std_m": 0.5128838351917756,
+      "success": true,
+      "synthetic_time_s": 13.900000000000011,
+      "sonar_pair_updates": 118,
+      "landmark_corrections": 33,
+      "final_reported_xy_std_m": 0.5199567289636279,
+      "final_true_x_m": 7.203694389798867,
+      "max_true_lateral_error_m": 0.0031417192310451768,
+      "collision_pause_samples": 0,
+      "pause_samples": {
+        "localization uncertainty above limit": 2
+      },
+      "callback_and_generator_ms_p50_p95": [
+        73.42418000007456,
+        97.98383450024629
+      ]
+    },
+    {
+      "seed": 11,
+      "initial_xy_std_m": 0.475,
+      "initial_landmark_inherited_std_m": 0.5128303257180983,
+      "success": true,
+      "synthetic_time_s": 13.700000000000008,
+      "sonar_pair_updates": 116,
+      "landmark_corrections": 0,
+      "final_reported_xy_std_m": 0.4961602563688486,
+      "final_true_x_m": 7.203557391323092,
+      "max_true_lateral_error_m": 0.002398478359787197,
+      "collision_pause_samples": 0,
+      "pause_samples": {},
+      "callback_and_generator_ms_p50_p95": [
+        75.87116400009108,
+        233.31154439965746
+      ]
+    },
+    {
+      "seed": 11,
+      "initial_xy_std_m": 0.634,
+      "initial_landmark_inherited_std_m": 0.5128303257180983,
+      "success": true,
+      "synthetic_time_s": 13.900000000000011,
+      "sonar_pair_updates": 118,
+      "landmark_corrections": 34,
+      "final_reported_xy_std_m": 0.519931581623376,
+      "final_true_x_m": 7.203796740102882,
+      "max_true_lateral_error_m": 0.0030399283735992972,
+      "collision_pause_samples": 0,
+      "pause_samples": {
+        "localization uncertainty above limit": 2
+      },
+      "callback_and_generator_ms_p50_p95": [
+        74.29918200068641,
+        102.01998659968002
+      ]
+    },
+    {
+      "seed": 23,
+      "initial_xy_std_m": 0.475,
+      "initial_landmark_inherited_std_m": 0.512778445620996,
+      "success": true,
+      "synthetic_time_s": 13.700000000000008,
+      "sonar_pair_updates": 116,
+      "landmark_corrections": 0,
+      "final_reported_xy_std_m": 0.4961602563688486,
+      "final_true_x_m": 7.205344243499082,
+      "max_true_lateral_error_m": 0.0037871035851353213,
+      "collision_pause_samples": 0,
+      "pause_samples": {},
+      "callback_and_generator_ms_p50_p95": [
+        73.50758299980953,
+        118.3919594002873
+      ]
+    },
+    {
+      "seed": 23,
+      "initial_xy_std_m": 0.634,
+      "initial_landmark_inherited_std_m": 0.512778445620996,
+      "success": true,
+      "synthetic_time_s": 13.900000000000011,
+      "sonar_pair_updates": 116,
+      "landmark_corrections": 31,
+      "final_reported_xy_std_m": 0.5198765253008616,
+      "final_true_x_m": 7.205653487426512,
+      "max_true_lateral_error_m": 0.0035025046893820203,
+      "collision_pause_samples": 0,
+      "pause_samples": {
+        "localization uncertainty above limit": 2
+      },
+      "callback_and_generator_ms_p50_p95": [
+        74.22592800048733,
+        195.2715834995615
+      ]
+    }
+  ]
+}

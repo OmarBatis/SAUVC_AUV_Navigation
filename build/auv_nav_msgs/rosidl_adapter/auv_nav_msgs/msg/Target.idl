@@ -1,0 +1,48 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from auv_nav_msgs/msg/Target.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "geometry_msgs/msg/Point.idl"
+#include "geometry_msgs/msg/Vector3.idl"
+
+module auv_nav_msgs {
+  module msg {
+    typedef double double__9[9];
+    @verbatim (language="comment", text=
+      "Geometry is expressed in TargetArray.header.frame_id; SI units.")
+    struct Target {
+      builtin_interfaces::msg::Time observed_at;
+
+      uint32 track_id;
+
+      uint16 hits;
+
+      uint8 class_id;
+
+      string label;
+
+      float confidence;
+
+      @verbatim (language="comment", text=
+        "Euclidean camera-to-target range when last observed, in metres.")
+      float range_from_camera;
+
+      geometry_msgs::msg::Point position;
+
+      double__9 position_covariance;
+
+      geometry_msgs::msg::Vector3 normal;
+
+      boolean normal_valid;
+
+      float radius;
+
+      float height;
+
+      string camera;
+
+      string method;
+    };
+  };
+};

@@ -1,0 +1,59 @@
+running develop
+running egg_info
+creating auv_autonomy.egg-info
+writing auv_autonomy.egg-info/PKG-INFO
+writing dependency_links to auv_autonomy.egg-info/dependency_links.txt
+writing entry points to auv_autonomy.egg-info/entry_points.txt
+writing requirements to auv_autonomy.egg-info/requires.txt
+writing top-level names to auv_autonomy.egg-info/top_level.txt
+writing manifest file 'auv_autonomy.egg-info/SOURCES.txt'
+reading manifest file 'auv_autonomy.egg-info/SOURCES.txt'
+writing manifest file 'auv_autonomy.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/python3.10/site-packages/auv-autonomy.egg-link (link to .)
+Installing acoustic_estimator script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing autonomy_controller script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing autonomy_planner script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing comms_receiver script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing detection_viewer script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing evaluate_autonomy script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing floor_plane_prior script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing green_light_receiver script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing gz_py_bridge script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing imu_error_model script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing manipulator_supervisor script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing metric_localizer script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing openvins_adapter script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing scripted_motion script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing send_flare_order script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing sensor_fault_injector script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing sim_topside_light script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing sim_topside_modem script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing simulated_sensors script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing task_perception script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing three_camera_detector script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing visual_estimator script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+Installing water_effects script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy
+
+Installed /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy
+running symlink_data
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/ament_index
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/ament_index/resource_index
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/ament_index/resource_index/packages
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/resource/auv_autonomy -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/ament_index/resource_index/packages
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/package.xml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/launch
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/launch/hardware.launch.py -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/launch
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/launch/simulation.launch.py -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/launch
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/config/autonomy.yaml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/config/cameras.yaml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/config/bridge.yaml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/config/acoustics.yaml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/rviz
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/rviz/autonomy.rviz:Zone.Identifier -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/rviz
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/rviz/autonomy.rviz -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/rviz
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/openvins_sim
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/config/openvins_sim/estimator_config.yaml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/openvins_sim
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/config/openvins_sim/kalibr_imucam_chain.yaml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/openvins_sim
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_autonomy/config/openvins_sim/kalibr_imu_chain.yaml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/openvins_sim

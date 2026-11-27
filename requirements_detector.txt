@@ -1,0 +1,4 @@
+# Detector-only Python dependencies; use the original ROS/Gazebo environment.
+ultralytics==8.4.53
+numpy>=1.23,<2
+opencv-python>=4.8,<4.12

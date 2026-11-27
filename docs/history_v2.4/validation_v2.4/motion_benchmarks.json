@@ -1,0 +1,173 @@
+{
+  "scope": "Closed-loop planner/controller checks with synthetic ROS-message stand-ins.\n\nThis exercises actual Python callbacks, not DDS, Gazebo, camera detection, or\nphysical thrusters. Pose, targets and ranges are synthetic measured inputs.",
+  "synthetic_sensor_noise_m": 0.0015,
+  "gate_keypoint_loss_inside_m": 1.1,
+  "native_ros_gazebo_executed": false,
+  "real_pool_test_executed": false,
+  "experiments": [
+    {
+      "seed": 3,
+      "task": "gate",
+      "success": true,
+      "duration_sim_s": 14.4,
+      "final_state": "ACOUSTIC_SEARCH",
+      "pause_samples": {},
+      "gate_crossing_entries": 1,
+      "max_commanded_sway_m_s": 0.07130804134741281,
+      "planner_compute_ms_p50_p95_max": [
+        2.663630999450106,
+        4.401921201497315,
+        28.95974100101739
+      ],
+      "minimum_post_hull_clearance_m": 0.3335639384281661
+    },
+    {
+      "seed": 7,
+      "task": "gate",
+      "success": true,
+      "duration_sim_s": 14.2,
+      "final_state": "ACOUSTIC_SEARCH",
+      "pause_samples": {},
+      "gate_crossing_entries": 1,
+      "max_commanded_sway_m_s": 0.008006090872484951,
+      "planner_compute_ms_p50_p95_max": [
+        2.7402560008340515,
+        4.955143603729085,
+        7.7327619947027415
+      ],
+      "minimum_post_hull_clearance_m": 0.3749830906029026
+    },
+    {
+      "seed": 11,
+      "task": "gate",
+      "success": true,
+      "duration_sim_s": 14.3,
+      "final_state": "ACOUSTIC_SEARCH",
+      "pause_samples": {},
+      "gate_crossing_entries": 1,
+      "max_commanded_sway_m_s": 0.05377397582840369,
+      "planner_compute_ms_p50_p95_max": [
+        2.4842694983817637,
+        3.9092278970201733,
+        9.294057002989575
+      ],
+      "minimum_post_hull_clearance_m": 0.3404042192422002
+    },
+    {
+      "seed": 3,
+      "task": "drum",
+      "success": true,
+      "duration_sim_s": 15.9,
+      "final_state": "LEAVE_TARGET_ZONE",
+      "pause_samples": {},
+      "gate_crossing_entries": 0,
+      "max_commanded_sway_m_s": 0.04827787191050425,
+      "planner_compute_ms_p50_p95_max": [
+        1.0919529995589983,
+        1.5381611468910699,
+        4.681967002397869
+      ],
+      "minimum_post_hull_clearance_m": null
+    },
+    {
+      "seed": 7,
+      "task": "drum",
+      "success": true,
+      "duration_sim_s": 15.9,
+      "final_state": "LEAVE_TARGET_ZONE",
+      "pause_samples": {},
+      "gate_crossing_entries": 0,
+      "max_commanded_sway_m_s": 0.05057479482683502,
+      "planner_compute_ms_p50_p95_max": [
+        1.2485744991863612,
+        1.989690548725773,
+        3.452150005614385
+      ],
+      "minimum_post_hull_clearance_m": null
+    },
+    {
+      "seed": 11,
+      "task": "drum",
+      "success": true,
+      "duration_sim_s": 15.8,
+      "final_state": "LEAVE_TARGET_ZONE",
+      "pause_samples": {},
+      "gate_crossing_entries": 0,
+      "max_commanded_sway_m_s": 0.04764451139017591,
+      "planner_compute_ms_p50_p95_max": [
+        1.3084149977657944,
+        2.039123603753978,
+        3.531019996444229
+      ],
+      "minimum_post_hull_clearance_m": null
+    },
+    {
+      "seed": 3,
+      "task": "acoustic",
+      "success": true,
+      "duration_sim_s": 25.9,
+      "final_state": "ACOUSTIC_HOME",
+      "pause_samples": {},
+      "gate_crossing_entries": 1,
+      "max_commanded_sway_m_s": 0.07130804134741281,
+      "planner_compute_ms_p50_p95_max": [
+        3.1535244997940026,
+        5.225176550084142,
+        206.7112129952875
+      ],
+      "minimum_post_hull_clearance_m": 0.3335639384281661
+    },
+    {
+      "seed": 7,
+      "task": "acoustic",
+      "success": true,
+      "duration_sim_s": 23.2,
+      "final_state": "ACOUSTIC_HOME",
+      "pause_samples": {},
+      "gate_crossing_entries": 1,
+      "max_commanded_sway_m_s": 0.008006090872484951,
+      "planner_compute_ms_p50_p95_max": [
+        3.2357239979319274,
+        6.345630798023194,
+        9.583263999957126
+      ],
+      "minimum_post_hull_clearance_m": 0.3749830906029026
+    },
+    {
+      "seed": 11,
+      "task": "acoustic",
+      "success": true,
+      "duration_sim_s": 25.9,
+      "final_state": "ACOUSTIC_HOME",
+      "pause_samples": {},
+      "gate_crossing_entries": 1,
+      "max_commanded_sway_m_s": 0.05377397582840369,
+      "planner_compute_ms_p50_p95_max": [
+        3.2047269996837713,
+        5.432861200097244,
+        163.98898299667053
+      ],
+      "minimum_post_hull_clearance_m": 0.3404042192422002
+    }
+  ],
+  "local_planner_microbenchmark": {
+    "optimized": {
+      "calls": 25,
+      "obstacles": 100,
+      "ms_p50_p95_max": [
+        5.7414249968132935,
+        10.023987795284484,
+        11.707434998243116
+      ]
+    },
+    "previous": {
+      "calls": 25,
+      "obstacles": 100,
+      "ms_p50_p95_max": [
+        14.11382100195624,
+        16.115731198806316,
+        16.972370001894888
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# int24: mission FSM transitions and referee events (simulation time, s)
+    3.0  IDLE -> PREPARE: mission start requested  
+    3.0  PREPARE -> DIVE: preflight checks passed  {"ball_present": true}
+    3.3  REFEREE {"t": 3.291, "event": "run_started", "note": "vehicle started moving under its own thrust (RUN_TIME starts)"}
+    8.2  DIVE -> SEARCH_GATE: submerged at 0.63 m (rule: submerge before leaving start zone)  
+   27.4  SEARCH_GATE -> ALIGN_GATE: gate geometry validated (gate_structural_keypoints_pnp)  {"distance_m": 7.119600448778374}
+   55.1  ALIGN_GATE -> CROSS_GATE: aligned; gate not re-detected at the standoff: crossing on the mapped gate (6 hits)  {"lateral_m": 0.0005093918829119914, "blind": true}
+   64.9  REFEREE {"t": 64.861, "event": "gate_passed", "lateral_offset_m": -0.35633585282110725, "note": "whole hull passed between the posts"}
+   66.0  CROSS_GATE -> SELECT_DRUM: gate passed: rear of hull 0.26 m beyond the gate plane  {"along_m": 0.5633022581218299}
+   71.6  SELECT_DRUM -> APPROACH_DRUM: pinger drum selected  {"posterior": 0.9880337663287032, "margin": 0.9880223650876236, "track_id": 22}
+  102.8  APPROACH_DRUM -> ALIGN_DROP: above selected drum  {"distance_m": 0.24210613937682812}
+  108.5  ALIGN_DROP -> DEPLOY_BALL: claw aligned over drum opening (overhead rim fit)  {"tool_error_m": 0.0016192878821356968, "error_rate_m_s": 0.002753911204726122, "measurement": "overhead_colour_disc", "rim_z": -0.9411770502188503}
+  112.6  DEPLOY_BALL -> RECOVER_CLAW: claw extension obstructed (retry 1)  
+  132.7  RECOVER_CLAW -> FLARES: RECOVER_CLAW timed out  
+  132.8  FLARES -> FLARE_SEARCH: next flare: yellow_flare  
+  177.3  FLARE_SEARCH -> FLARE_APPROACH: yellow_flare located (golf ball, median of 3 sightings)  
+  237.4  FLARE_APPROACH -> FLARE_SEARCH: FLARE_APPROACH timed out  

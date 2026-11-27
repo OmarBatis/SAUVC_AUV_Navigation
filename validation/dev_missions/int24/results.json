@@ -1,0 +1,188 @@
+{
+  "seed": 1,
+  "profile": "full",
+  "start_rule": "ok",
+  "flare_order": "Y-R-B",
+  "pinger_drum": "red_drum_1",
+  "ended": false,
+  "end_reason": "in progress",
+  "score": {
+    "navigation": true,
+    "acquisition": null,
+    "reacquisition": false,
+    "flares_knocked": [],
+    "surfaced": false,
+    "square_bonus": false,
+    "aborted": null,
+    "ended": false
+  },
+  "points": {
+    "gate": 15,
+    "acquisition": 0,
+    "reacquisition": 0,
+    "flares": 0,
+    "flare_order_bonus": 0,
+    "surfacing": 0,
+    "square_bonus": 0,
+    "gate_touch_penalty": 0,
+    "wall_floor_penalty": 0,
+    "timing_bonus": 0.0
+  },
+  "qualification": null,
+  "total": 15.0,
+  "run_time_s": 246.701,
+  "gate_touches": 0,
+  "wall_floor_touches": 0,
+  "wall_floor_touch_time_s": 0.0,
+  "obstacle_contacts": 0,
+  "flares_knocked_order": [],
+  "order_released": "Y-R-B",
+  "contacts": [
+    "red_drum_1"
+  ],
+  "min_clearance_m": {
+    "gate": 0.12500332400081185,
+    "orange_flare": 2.63473287055188,
+    "yellow_flare": 0.8132552032080053,
+    "red_flare": 6.571432193929545,
+    "blue_flare": 0.1498736165535871,
+    "red_drum_2": 1.5607202565442004,
+    "red_drum_3": 3.430583013995094,
+    "blue_drum": 1.0571529667657953,
+    "red_drum_1": -0.4966525855775174
+  },
+  "localization": {
+    "samples": 3773,
+    "rmse_m": 0.3735434451846151,
+    "max_m": 0.6860059614373262,
+    "final_m": 0.6561060119666219,
+    "mean_nees_2dof": 0.7453513962391755,
+    "fraction_nees_below_chi2_95": 1.0
+  },
+  "events": [
+    {
+      "t": 3.291,
+      "event": "run_started",
+      "note": "vehicle started moving under its own thrust (RUN_TIME starts)"
+    },
+    {
+      "t": 64.861,
+      "event": "gate_passed",
+      "lateral_offset_m": -0.35633585282110725,
+      "note": "whole hull passed between the posts"
+    }
+  ],
+  "fsm_transitions": [
+    {
+      "t": 3.001,
+      "from": "IDLE",
+      "to": "PREPARE",
+      "reason": "mission start requested"
+    },
+    {
+      "t": 3.001,
+      "from": "PREPARE",
+      "to": "DIVE",
+      "reason": "preflight checks passed",
+      "evidence": {
+        "ball_present": true
+      }
+    },
+    {
+      "t": 8.201,
+      "from": "DIVE",
+      "to": "SEARCH_GATE",
+      "reason": "submerged at 0.63 m (rule: submerge before leaving start zone)"
+    },
+    {
+      "t": 27.401,
+      "from": "SEARCH_GATE",
+      "to": "ALIGN_GATE",
+      "reason": "gate geometry validated (gate_structural_keypoints_pnp)",
+      "evidence": {
+        "distance_m": 7.119600448778374
+      }
+    },
+    {
+      "t": 55.101,
+      "from": "ALIGN_GATE",
+      "to": "CROSS_GATE",
+      "reason": "aligned; gate not re-detected at the standoff: crossing on the mapped gate (6 hits)",
+      "evidence": {
+        "lateral_m": 0.0005093918829119914,
+        "blind": true
+      }
+    },
+    {
+      "t": 66.001,
+      "from": "CROSS_GATE",
+      "to": "SELECT_DRUM",
+      "reason": "gate passed: rear of hull 0.26 m beyond the gate plane",
+      "evidence": {
+        "along_m": 0.5633022581218299
+      }
+    },
+    {
+      "t": 71.601,
+      "from": "SELECT_DRUM",
+      "to": "APPROACH_DRUM",
+      "reason": "pinger drum selected",
+      "evidence": {
+        "posterior": 0.9880337663287032,
+        "margin": 0.9880223650876236,
+        "track_id": 22
+      }
+    },
+    {
+      "t": 102.801,
+      "from": "APPROACH_DRUM",
+      "to": "ALIGN_DROP",
+      "reason": "above selected drum",
+      "evidence": {
+        "distance_m": 0.24210613937682812
+      }
+    },
+    {
+      "t": 108.501,
+      "from": "ALIGN_DROP",
+      "to": "DEPLOY_BALL",
+      "reason": "claw aligned over drum opening (overhead rim fit)",
+      "evidence": {
+        "tool_error_m": 0.0016192878821356968,
+        "error_rate_m_s": 0.002753911204726122,
+        "measurement": "overhead_colour_disc",
+        "rim_z": -0.9411770502188503
+      }
+    },
+    {
+      "t": 112.601,
+      "from": "DEPLOY_BALL",
+      "to": "RECOVER_CLAW",
+      "reason": "claw extension obstructed (retry 1)"
+    },
+    {
+      "t": 132.701,
+      "from": "RECOVER_CLAW",
+      "to": "FLARES",
+      "reason": "RECOVER_CLAW timed out"
+    },
+    {
+      "t": 132.811,
+      "from": "FLARES",
+      "to": "FLARE_SEARCH",
+      "reason": "next flare: yellow_flare"
+    },
+    {
+      "t": 177.301,
+      "from": "FLARE_SEARCH",
+      "to": "FLARE_APPROACH",
+      "reason": "yellow_flare located (golf ball, median of 3 sightings)"
+    },
+    {
+      "t": 237.401,
+      "from": "FLARE_APPROACH",
+      "to": "FLARE_SEARCH",
+      "reason": "FLARE_APPROACH timed out"
+    }
+  ]
+}

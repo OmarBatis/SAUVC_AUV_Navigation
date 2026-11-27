@@ -1,0 +1,77 @@
+{
+  "classes": {
+    "0": "Flare",
+    "1": "Gate",
+    "2": "Drum"
+  },
+  "source_checkpoint": "best_4.pt",
+  "source_sha256": "72f5dad192a84a5a7f980c6cc62e5dd443424a4b0f17e729a56f3421d4f3756e",
+  "source_class_names": {
+    "0": "yellow_flare",
+    "1": "red_flare",
+    "2": "red_drum",
+    "3": "orange_flare",
+    "4": "gate",
+    "5": "blue_flare",
+    "6": "blue_drum"
+  },
+  "score_groups": {
+    "Flare": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "Gate": [
+      4
+    ],
+    "Drum": [
+      2,
+      6
+    ]
+  },
+  "conversion": "per-anchor maximum score within each shape before three-class NMS",
+  "new_training_performed": false,
+  "internal_colour_classification_layers_retained": true,
+  "colour_assignment": "OpenCV foreground HSV evidence; source colour labels are not used",
+  "input": {
+    "shape": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "dtype": "float32",
+    "order": "RGB",
+    "range": [
+      0,
+      1
+    ]
+  },
+  "output": {
+    "shape": [
+      1,
+      7,
+      8400
+    ],
+    "channels": [
+      "cx",
+      "cy",
+      "w",
+      "h",
+      "Flare",
+      "Gate",
+      "Drum"
+    ],
+    "coordinates": "input-image pixels",
+    "nms_included": false
+  },
+  "torchscript_max_abs_error_vs_eager": 0.0,
+  "real_pool_accuracy": null,
+  "simulator_accuracy": null,
+  "performance_status": "Requires held-out labelled footage; not established by conversion",
+  "torch_version": "2.6.0+cpu",
+  "onnx_max_abs_error_vs_eager": 0.0009765625,
+  "onnx_sha256": "f9b1a38965c7cc3235bf16367d8c3d77dfc2fa6db13067cbe884e30d291c5d94",
+  "torchscript_sha256": "ad2de9ff89724299ac47c3848d3dc058aa862b50f27b1cfcac9f9179fa732938"
+}

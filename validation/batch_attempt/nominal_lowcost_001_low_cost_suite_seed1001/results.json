@@ -1,0 +1,102 @@
+{
+  "seed": 1001,
+  "profile": "full",
+  "start_rule": "ok",
+  "flare_order": "R-B-Y",
+  "pinger_drum": "red_drum_2",
+  "ended": true,
+  "end_reason": "surfaced (attempt ends)",
+  "score": {
+    "navigation": false,
+    "acquisition": null,
+    "reacquisition": false,
+    "flares_knocked": [],
+    "surfaced": true,
+    "square_bonus": false,
+    "aborted": null,
+    "ended": true
+  },
+  "points": {
+    "gate": 0,
+    "acquisition": 0,
+    "reacquisition": 0,
+    "flares": 0,
+    "flare_order_bonus": 0,
+    "surfacing": 5,
+    "square_bonus": 0,
+    "gate_touch_penalty": 0,
+    "wall_floor_penalty": 0,
+    "timing_bonus": 0.0
+  },
+  "qualification": null,
+  "total": 5.0,
+  "run_time_s": 188.55999999999997,
+  "gate_touches": 0,
+  "wall_floor_touches": 0,
+  "wall_floor_touch_time_s": 0.0,
+  "obstacle_contacts": 0,
+  "flares_knocked_order": [],
+  "order_released": null,
+  "contacts": [],
+  "min_clearance_m": {
+    "gate": 2.981304239832226,
+    "orange_flare": 1.9459134463985206,
+    "blue_flare": 8.582640369549171,
+    "red_flare": 5.163922673776891,
+    "yellow_flare": 6.095503493290469
+  },
+  "localization": {
+    "samples": 2867,
+    "rmse_m": 0.8969379040203154,
+    "max_m": 1.540839417432894,
+    "final_m": 1.540839417432894,
+    "mean_nees_2dof": 3.1575241174884767,
+    "fraction_nees_below_chi2_95": 0.9717474712242763
+  },
+  "events": [
+    {
+      "t": 3.351,
+      "event": "run_started",
+      "note": "vehicle started moving under its own thrust (RUN_TIME starts)"
+    },
+    {
+      "t": 191.911,
+      "event": "surfaced",
+      "inside_square": false
+    },
+    {
+      "t": 191.911,
+      "event": "attempt_ended",
+      "reason": "surfaced (attempt ends)"
+    }
+  ],
+  "fsm_transitions": [
+    {
+      "t": 3.001,
+      "from": "IDLE",
+      "to": "PREPARE",
+      "reason": "mission start requested"
+    },
+    {
+      "t": 3.001,
+      "from": "PREPARE",
+      "to": "DIVE",
+      "reason": "preflight checks passed",
+      "evidence": {
+        "ball_present": true
+      }
+    },
+    {
+      "t": 8.111,
+      "from": "DIVE",
+      "to": "SEARCH_GATE",
+      "reason": "submerged at 0.62 m (rule: submerge before leaving start zone)"
+    },
+    {
+      "t": 188.201,
+      "from": "SEARCH_GATE",
+      "to": "ABORT",
+      "reason": "SEARCH_GATE timed out"
+    }
+  ]
+}

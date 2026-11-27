@@ -1,0 +1,44 @@
+# python3 -m unittest discover -s detector_update_tests -v
+test_bounding_box_geometry_and_message_layouts (test_original_interface.InterfaceTests.test_bounding_box_geometry_and_message_layouts) ... ok
+test_camera_switch_preserves_original_active_camera_behavior (test_original_interface.InterfaceTests.test_camera_switch_preserves_original_active_camera_behavior) ... ok
+test_original_hough_center_and_latch_are_preserved (test_original_interface.InterfaceTests.test_original_hough_center_and_latch_are_preserved) ... ok
+test_published_legacy_labels_and_three_shape_ids (test_original_interface.InterfaceTests.test_published_legacy_labels_and_three_shape_ids) ... ok
+test_task_labels_are_composed_from_pixels (test_original_interface.InterfaceTests.test_task_labels_are_composed_from_pixels) ... ok
+test_unknown_colour_remains_generic (test_original_interface.InterfaceTests.test_unknown_colour_remains_generic) ... ok
+test_all_flare_colours (test_shapes_and_colour.ColourTests.test_all_flare_colours) ... ok
+test_blue_water_is_not_object_evidence (test_shapes_and_colour.ColourTests.test_blue_water_is_not_object_evidence) ... ok
+test_dark_and_achromatic_targets_are_unknown (test_shapes_and_colour.ColourTests.test_dark_and_achromatic_targets_are_unknown) ... ok
+test_drum_colours (test_shapes_and_colour.ColourTests.test_drum_colours) ... ok
+test_gate_has_multiple_marking_colours (test_shapes_and_colour.ColourTests.test_gate_has_multiple_marking_colours) ... ok
+test_highlights_do_not_supply_hue_evidence (test_shapes_and_colour.ColourTests.test_highlights_do_not_supply_hue_evidence) ... ok
+test_hue_boundary_is_unknown (test_shapes_and_colour.ColourTests.test_hue_boundary_is_unknown) ... ok
+test_red_orange_mixture_is_unknown (test_shapes_and_colour.ColourTests.test_red_orange_mixture_is_unknown) ... ok
+test_single_warm_pixel_does_not_override_blue (test_shapes_and_colour.ColourTests.test_single_warm_pixel_does_not_override_blue) ... ok
+test_thin_red_flare_surrounded_by_water (test_shapes_and_colour.ColourTests.test_thin_red_flare_surrounded_by_water) ... ok
+test_two_pixel_rod_in_front_of_a_lane_line_keeps_its_colour (test_shapes_and_colour.ColourTests.test_two_pixel_rod_in_front_of_a_lane_line_keeps_its_colour) ... ok
+test_unsupported_green_flare_is_unknown (test_shapes_and_colour.ColourTests.test_unsupported_green_flare_is_unknown) ... ok
+test_class_merge_preserves_boxes_and_uses_maximum (test_shapes_and_colour.GroupingTests.test_class_merge_preserves_boxes_and_uses_maximum) ... ok
+test_exported_model_has_three_output_scores (test_shapes_and_colour.GroupingTests.test_exported_model_has_three_output_scores) ... /home/claude/env/mamba/envs/humble/lib/python3.12/site-packages/torch/jit/_serialization.py:176: DeprecationWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+ok
+test_score_groups_follow_names_not_numeric_order (test_shapes_and_colour.GroupingTests.test_score_groups_follow_names_not_numeric_order) ... ok
+test_expired_track_requires_new_evidence (test_shapes_and_colour.TemporalColourTests.test_expired_track_requires_new_evidence) ... ok
+test_same_shape_instances_keep_separate_colours (test_shapes_and_colour.TemporalColourTests.test_same_shape_instances_keep_separate_colours) ... ok
+test_stability_and_colour_conflict (test_shapes_and_colour.TemporalColourTests.test_stability_and_colour_conflict) ... ok
+test_unknown_does_not_reuse_a_latched_colour (test_shapes_and_colour.TemporalColourTests.test_unknown_does_not_reuse_a_latched_colour) ... ok
+test_right_unknown_and_wrong_are_counted_per_true_label (test_water_colour.CheckColourModelScriptTests.test_right_unknown_and_wrong_are_counted_per_true_label) ... ok
+test_a_gate_post_seen_up_close_is_not_a_task_flare (test_water_colour.WaterColourModelTests.test_a_gate_post_seen_up_close_is_not_a_task_flare) ... ok
+test_boxes_on_no_task_object_get_no_colour (test_water_colour.WaterColourModelTests.test_boxes_on_no_task_object_get_no_colour) ... ok
+test_held_out_task_objects_never_get_a_wrong_colour (test_water_colour.WaterColourModelTests.test_held_out_task_objects_never_get_a_wrong_colour) ... ok
+test_shipped_models_exist_and_original_default_is_unchanged (test_water_colour.WaterColourModelTests.test_shipped_models_exist_and_original_default_is_unchanged) ... ok
+test_unknown_reasons_are_explicit (test_water_colour.WaterColourModelTests.test_unknown_reasons_are_explicit) ... ok
+test_a_darker_seam_does_not_shrink_a_wide_flare_to_a_rod (test_water_colour.WaterEvidenceTests.test_a_darker_seam_does_not_shrink_a_wide_flare_to_a_rod) ... ok
+test_box_at_the_image_edge_gives_no_colour (test_water_colour.WaterEvidenceTests.test_box_at_the_image_edge_gives_no_colour) ... ok
+test_linearisation_round_trip (test_water_colour.WaterEvidenceTests.test_linearisation_round_trip) ... ok
+test_plain_water_is_not_an_object (test_water_colour.WaterEvidenceTests.test_plain_water_is_not_an_object) ... ok
+test_sub_pixel_rods_keep_the_sign_of_their_colour_against_the_water (test_water_colour.WaterEvidenceTests.test_sub_pixel_rods_keep_the_sign_of_their_colour_against_the_water) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.727s
+
+OK

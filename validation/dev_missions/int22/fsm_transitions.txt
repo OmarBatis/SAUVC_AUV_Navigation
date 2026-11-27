@@ -1,0 +1,75 @@
+# int22 (stopped at ~220 s): FSM transitions, referee events and the planner holds that blocked CROSS_GATE
+    3.0  IDLE -> PREPARE: mission start requested
+    3.0  PREPARE -> DIVE: preflight checks passed
+    3.3  REFEREE {"t": 3.271, "event": "run_started", "note": "vehicle started moving under its own thrust (RUN_TIME starts)"}
+    8.1  DIVE -> SEARCH_GATE: submerged at 0.63 m (rule: submerge before leaving start zone)
+   29.7  SEARCH_GATE -> ALIGN_GATE: gate geometry validated (gate_structural_keypoints_pnp)
+   57.1  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   99.8  ALIGN_GATE -> SEARCH_GATE: ALIGN_GATE timed out (retry 1)
+  135.5  SEARCH_GATE -> ALIGN_GATE: gate geometry validated (gate_structural_keypoints_pnp)
+  164.4  ALIGN_GATE -> CROSS_GATE: aligned; gate not re-detected at the standoff: crossing on the mapped gate (6 hits)
+  169.3  planner hold: collision planner chose to stop: nearest orange_flare
+  178.9  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  179.1  planner hold: collision planner chose to stop: nearest orange_flare
+  179.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  181.4  planner hold: collision planner chose to stop: nearest orange_flare
+  181.5  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  181.9  planner hold: collision planner chose to stop: nearest orange_flare
+  182.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  182.4  planner hold: collision planner chose to stop: nearest orange_flare
+  182.7  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  183.9  planner hold: collision planner chose to stop: nearest orange_flare
+  185.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  185.4  planner hold: collision planner chose to stop: nearest orange_flare
+  185.6  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  187.0  planner hold: collision planner chose to stop: nearest orange_flare
+  187.8  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  187.9  planner hold: collision planner chose to stop: nearest orange_flare
+  188.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  188.1  planner hold: collision planner chose to stop: nearest orange_flare
+  188.7  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  190.3  planner hold: collision planner chose to stop: nearest orange_flare
+  190.4  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  190.8  planner hold: collision planner chose to stop: nearest orange_flare
+  191.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  191.1  planner hold: collision planner chose to stop: nearest orange_flare
+  191.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  192.3  planner hold: collision planner chose to stop: nearest orange_flare
+  192.4  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  194.5  planner hold: collision planner chose to stop: nearest orange_flare
+  194.8  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  194.9  planner hold: collision planner chose to stop: nearest orange_flare
+  195.8  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  196.1  planner hold: collision planner chose to stop: nearest orange_flare
+  197.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  202.5  planner hold: collision planner chose to stop: nearest orange_flare
+  209.5  CROSS_GATE -> ALIGN_GATE: CROSS_GATE timed out (retry 1)
+  218.0  ALIGN_GATE -> CROSS_GATE: aligned; gate not re-detected at the standoff: crossing on the mapped gate (6 hits)
+  231.4  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  231.5  planner hold: collision planner chose to stop: nearest orange_flare
+  231.6  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  231.8  planner hold: collision planner chose to stop: nearest orange_flare
+  232.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  232.1  planner hold: collision planner chose to stop: nearest orange_flare
+  232.2  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  234.0  planner hold: collision planner chose to stop: nearest orange_flare
+  234.1  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  236.1  planner hold: collision planner chose to stop: nearest orange_flare
+  236.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  236.5  planner hold: collision planner chose to stop: nearest orange_flare
+  237.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  238.6  planner hold: collision planner chose to stop: nearest orange_flare
+  238.7  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  240.9  planner hold: collision planner chose to stop: nearest orange_flare
+  241.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  244.9  planner hold: collision planner chose to stop: nearest orange_flare
+  245.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  246.8  planner hold: collision planner chose to stop: nearest orange_flare
+  246.9  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  247.0  planner hold: collision planner chose to stop: nearest orange_flare
+  247.1  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  247.2  planner hold: collision planner chose to stop: nearest orange_flare
+  248.6  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  249.7  planner hold: collision planner chose to stop: nearest orange_flare
+  249.8  planner hold: no collision-free braking trajectory: inside the inflated footprint of orange_flare; even immediate braking is not clear
+  251.7  planner hold: collision planner chose to stop: nearest orange_flare

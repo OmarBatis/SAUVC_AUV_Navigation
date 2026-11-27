@@ -1,0 +1,1 @@
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs/rosidl_generator_py/auv_nav_msgs/msg/_ball_observation_s.c

@@ -1,0 +1,49 @@
+# XYZ Octagon: eight thrusters (CAD export, scripts/build_octagon_sim_mesh.py ->
+# src/xyz_octagon_1_line_assembly/config/octagon_geometry.yaml). base_link: X forward (dome end),
+# Y left, Z up, origin at the centre of the main tube. `direction` = direction of the force for
+# POSITIVE thrust (propeller pushing water the other way); the CAD gives the shroud AXIS, the sign
+# is checked thruster by thruster on the bench (docs/THRUSTERS.md "direction check": set
+# `reversed: true` where the vehicle moves the wrong way). Measure positions to +-1 cm.
+thruster_manager:
+  ros__parameters:
+    # JSON list (one ROS parameter): 4 vectored horizontal thrusters at the corners (45 deg) ->
+    # surge, sway, yaw; 4 vertical thrusters at the sides -> heave, roll, pitch (full 6 DOF).
+    thrusters: >-
+      [{"name": "h_front_left",  "position": [0.2419, 0.1821, 0.0],   "direction": [0.7071, -0.7071, 0.0]},
+       {"name": "h_front_right", "position": [0.2419, -0.1821, 0.0],  "direction": [0.7071, 0.7071, 0.0]},
+       {"name": "h_rear_left",   "position": [-0.2419, 0.1821, 0.0],  "direction": [-0.7071, -0.7071, 0.0]},
+       {"name": "h_rear_right",  "position": [-0.2419, -0.1821, 0.0], "direction": [-0.7071, 0.7071, 0.0]},
+       {"name": "v_front_left",  "position": [0.113, 0.1867, 0.0],    "direction": [0.0, 0.0, 1.0]},
+       {"name": "v_front_right", "position": [0.113, -0.1867, 0.0],   "direction": [0.0, 0.0, 1.0]},
+       {"name": "v_rear_left",   "position": [-0.113, 0.1867, 0.0],   "direction": [0.0, 0.0, 1.0]},
+       {"name": "v_rear_right",  "position": [-0.113, -0.1867, 0.0],  "direction": [0.0, 0.0, 1.0]}]
+    controlled_dof: [surge, sway, heave, roll, pitch, yaw]
+    command_timeout: 0.3          # s without /cmd_vel_ramped -> neutral
+    rate: 50.0                    # Hz
+    slew_rate_n_per_s: 80.0       # max thrust change per thruster (smooth acceleration)
+    velocity_feedback: true       # PI on odometry/gyro velocities; false = drag feed-forward only
+    # Thrust curve: PLACEHOLDER (Blue Robotics T200 @ 16 V, approximate). The Octagon's thrusters
+    # have ~76 mm shrouds (smaller than a T200): measure YOUR thruster + ESC + battery on a thrust
+    # stand and replace both lists before tuning (docs/THRUSTERS.md).
+    thrust_curve_us: [1100, 1200, 1300, 1400, 1475, 1525, 1600, 1700, 1800, 1900]
+    thrust_curve_n: [-40.0, -28.0, -15.5, -5.0, 0.0, 0.0, 6.5, 19.0, 35.0, 51.5]
+    # Per axis: [linear_drag, quadratic_drag, kp, ki, integral_limit] (identify in the pool).
+    gains_surge: [12.0, 45.0, 30.0, 6.0, 15.0]
+    gains_sway: [18.0, 70.0, 35.0, 6.0, 15.0]
+    gains_heave: [20.0, 80.0, 40.0, 8.0, 20.0]
+    gains_yaw: [1.5, 2.0, 4.0, 0.8, 2.0]
+
+stm32_bridge:
+  ros__parameters:
+    port: /dev/ttyACM0            # loopback = firmware model on the host (bench / CI)
+    baud: 115200
+    rate: 50.0                    # frames per second (the hub fails safe after 250 ms of silence)
+    channels: 8                   # eight ESC outputs (thruster order as in `thrusters`)
+    pulse_timeout: 0.25           # s: stale /thrusters/pulses are replaced by neutral
+    winch: true                   # XYZ Octagon ball winch + electromagnet on the hub (WINCH frames)
+    winch_max_m: 0.80             # rope payout limit [m] (the hub clamps to its own 800 mm too)
+
+hydrophone_driver:
+  ros__parameters:
+    port: /dev/ttyACM1
+    baud: 2000000

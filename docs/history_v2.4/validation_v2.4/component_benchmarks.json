@@ -1,0 +1,220 @@
+{
+  "scope": "Synthetic component benchmarks only; no ROS/Gazebo or real-pool performance claim",
+  "visual_geometry": [
+    {
+      "seed": 3,
+      "distance_m": 22.2,
+      "correspondence_pairs": 635,
+      "valid_pairs": 635,
+      "xy_rmse_m": 0.0035939222131733417,
+      "final_xy_error_m": 0.0053366495153063945,
+      "scope": "projected static features + noisy simulated sonar planes; not image-based SLAM/Gazebo"
+    },
+    {
+      "seed": 7,
+      "distance_m": 22.2,
+      "correspondence_pairs": 635,
+      "valid_pairs": 635,
+      "xy_rmse_m": 0.0015921375088267927,
+      "final_xy_error_m": 0.003267330426226197,
+      "scope": "projected static features + noisy simulated sonar planes; not image-based SLAM/Gazebo"
+    },
+    {
+      "seed": 11,
+      "distance_m": 22.2,
+      "correspondence_pairs": 635,
+      "valid_pairs": 635,
+      "xy_rmse_m": 0.0034738597426037182,
+      "final_xy_error_m": 0.004602270603103286,
+      "scope": "projected static features + noisy simulated sonar planes; not image-based SLAM/Gazebo"
+    },
+    {
+      "seed": 19,
+      "distance_m": 22.2,
+      "correspondence_pairs": 635,
+      "valid_pairs": 635,
+      "xy_rmse_m": 0.0016948125948521803,
+      "final_xy_error_m": 0.0017170055223786548,
+      "scope": "projected static features + noisy simulated sonar planes; not image-based SLAM/Gazebo"
+    }
+  ],
+  "acoustic_waveforms": [
+    {
+      "input_snr_db": 18.0,
+      "echo_amplitude": 0.0,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 1.0292493112258243
+    },
+    {
+      "input_snr_db": 18.0,
+      "echo_amplitude": 0.12,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 1.0809506723300073
+    },
+    {
+      "input_snr_db": 18.0,
+      "echo_amplitude": 0.35,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 1.362198385976803
+    },
+    {
+      "input_snr_db": 26.0,
+      "echo_amplitude": 0.0,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 0.47671874233541683
+    },
+    {
+      "input_snr_db": 26.0,
+      "echo_amplitude": 0.12,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 0.45647226837366867
+    },
+    {
+      "input_snr_db": 26.0,
+      "echo_amplitude": 0.35,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 0.44360147013858064
+    },
+    {
+      "input_snr_db": 34.0,
+      "echo_amplitude": 0.0,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 0.1874738874501573
+    },
+    {
+      "input_snr_db": 34.0,
+      "echo_amplitude": 0.12,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 0.15612115451187675
+    },
+    {
+      "input_snr_db": 34.0,
+      "echo_amplitude": 0.35,
+      "cases": 35,
+      "accepted": 35,
+      "accepted_fraction": 1.0,
+      "angular_rmse_deg": 0.17945931009820673
+    }
+  ],
+  "noise_only_false_positives_out_of_100": 0,
+  "acoustic_waveform_assumptions": {
+    "delayed_echo_seconds": 0.0018,
+    "phase_gate": "first 1 ms after pulse onset",
+    "overlapping_early_multipath": "not validated"
+  },
+  "avoidance_control": [
+    {
+      "seed": 3,
+      "reached_goal": true,
+      "minimum_hull_clearance_m": 0.17295516842465852,
+      "first_command_deviation_distance_m": 1.4655754151004936,
+      "simulation_time_s": 21.1,
+      "compute_time_s": 0.15622382899891818,
+      "scope": "2D ramped-control component simulation with noisy obstacle measurements"
+    },
+    {
+      "seed": 7,
+      "reached_goal": true,
+      "minimum_hull_clearance_m": 0.18255855154591472,
+      "first_command_deviation_distance_m": 1.4347202183269951,
+      "simulation_time_s": 21.0,
+      "compute_time_s": 0.16469495599449147,
+      "scope": "2D ramped-control component simulation with noisy obstacle measurements"
+    },
+    {
+      "seed": 11,
+      "reached_goal": true,
+      "minimum_hull_clearance_m": 0.16435955711594907,
+      "first_command_deviation_distance_m": 1.473214047633364,
+      "simulation_time_s": 21.400000000000002,
+      "compute_time_s": 0.1598026840001694,
+      "scope": "2D ramped-control component simulation with noisy obstacle measurements"
+    }
+  ],
+  "avoidance_thresholds": [
+    {
+      "speed_m_s": 0.0,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.05,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.1,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.15000000000000002,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.2,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.25,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.30000000000000004,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.35000000000000003,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.4,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.45,
+      "trigger_center_distance_m": 1.5
+    },
+    {
+      "speed_m_s": 0.5,
+      "trigger_center_distance_m": 1.565
+    },
+    {
+      "speed_m_s": 0.55,
+      "trigger_center_distance_m": 1.6925000000000001
+    },
+    {
+      "speed_m_s": 0.6000000000000001,
+      "trigger_center_distance_m": 1.8300000000000003
+    },
+    {
+      "speed_m_s": 0.65,
+      "trigger_center_distance_m": 1.9775000000000003
+    },
+    {
+      "speed_m_s": 0.7000000000000001,
+      "trigger_center_distance_m": 2.1350000000000007
+    },
+    {
+      "speed_m_s": 0.75,
+      "trigger_center_distance_m": 2.3025
+    },
+    {
+      "speed_m_s": 0.8,
+      "trigger_center_distance_m": 2.4800000000000004
+    }
+  ]
+}

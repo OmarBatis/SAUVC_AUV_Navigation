@@ -1,0 +1,16 @@
+# environment (2026-11-08T13:17:37Z)
+Linux 6.18.44-fc-v310
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+nproc: 2
+               total        used        free      shared  buff/cache   available
+Mem:               7           0           1           0           5           7
+ROS_DISTRO=humble
+gz-sim 8.10.0
+gcc (conda-forge gcc 15.3.0-7) 15.3.0
+python 3.12.16
+numpy 1.26.4
+opencv 4.13.0
+scipy 1.17.1
+torch 2.11.0
+ultralytics 8.4.53
+compat env: python 3.10.22 numpy 1.26.4 opencv 4.10.0 scipy 1.15.2

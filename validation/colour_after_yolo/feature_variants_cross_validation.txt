@@ -1,0 +1,28 @@
+rows: final 9522 common with v1 9522
+## A: v1 features (no edge rule, contiguous width)
+all objects                    9219  correct  80.0%  unknown  19.7%  WRONG  0.34% (31)  wrong-of-decided  0.42%
+objects in water (no clear)    6430  correct  87.6%  unknown  12.2%  WRONG  0.14% (9)  wrong-of-decided  0.16%
+  water clear (400x300)        2789  correct  62.2%  unknown  37.0%  WRONG  0.79% (22)  wrong-of-decided  1.25%
+  water pool (400x300)         2897  correct  88.9%  unknown  10.9%  WRONG  0.21% (6)  wrong-of-decided  0.23%
+  water turbid (400x300)        517  correct  76.4%  unknown  23.2%  WRONG  0.39% (2)  wrong-of-decided  0.50%
+  800x600 pool                 1827  correct  85.2%  unknown  14.8%  WRONG  0.05% (1)  wrong-of-decided  0.06%
+  confusions in water: orange_flare->yellow 1, red_flare->orange 1, yellow_flare->orange 5, yellow_flare->red 2
+  boxes on no task object: 303, given a colour: 7 (Flare red pool, Drum blue pool, Drum blue pool, Drum red pool, Drum red clear, Drum red clear, Drum blue pool)
+## B: v1 features + flare edge rule
+all objects                    9219  correct  80.6%  unknown  19.1%  WRONG  0.29% (27)  wrong-of-decided  0.36%
+objects in water (no clear)    6430  correct  87.8%  unknown  12.1%  WRONG  0.05% (3)  wrong-of-decided  0.05%
+  water clear (400x300)        2789  correct  63.9%  unknown  35.2%  WRONG  0.86% (24)  wrong-of-decided  1.33%
+  water pool (400x300)         2897  correct  88.7%  unknown  11.3%  WRONG  0.03% (1)  wrong-of-decided  0.04%
+  water turbid (400x300)        517  correct  80.5%  unknown  19.3%  WRONG  0.19% (1)  wrong-of-decided  0.24%
+  800x600 pool                 1827  correct  84.8%  unknown  15.1%  WRONG  0.05% (1)  wrong-of-decided  0.06%
+  confusions in water: orange_flare->yellow 1, yellow_flare->orange 1, yellow_flare->red 1
+  boxes on no task object: 303, given a colour: 7 (Flare red pool, Drum blue pool, Drum blue pool, Drum red pool, Drum red clear, Drum red clear, Drum blue pool)
+## C: final: flare edge rule + seam-tolerant width
+all objects                    9219  correct  80.6%  unknown  19.1%  WRONG  0.28% (26)  wrong-of-decided  0.35%
+objects in water (no clear)    6430  correct  87.9%  unknown  12.1%  WRONG  0.03% (2)  wrong-of-decided  0.04%
+  water clear (400x300)        2789  correct  63.9%  unknown  35.2%  WRONG  0.86% (24)  wrong-of-decided  1.33%
+  water pool (400x300)         2897  correct  88.7%  unknown  11.2%  WRONG  0.03% (1)  wrong-of-decided  0.04%
+  water turbid (400x300)        517  correct  80.7%  unknown  19.1%  WRONG  0.19% (1)  wrong-of-decided  0.24%
+  800x600 pool                 1827  correct  84.9%  unknown  15.1%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  confusions in water: yellow_flare->orange 1, yellow_flare->red 1
+  boxes on no task object: 303, given a colour: 7 (Flare red pool, Drum blue pool, Drum blue pool, Drum red pool, Drum red clear, Drum red clear, Drum blue pool)

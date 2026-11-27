@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-5e0200f116f7024e621c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "auv_gz_plugins",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "SauvcCagingGripper::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SauvcCagingGripper-Release-3503e767a784b5890a41.json",
+					"name" : "SauvcCagingGripper",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SauvcHydrodynamicBody::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SauvcHydrodynamicBody-Release-25d2fe056ea4fbe8c912.json",
+					"name" : "SauvcHydrodynamicBody",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SauvcJointStateRate::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SauvcJointStateRate-Release-c59fa865577db609d84e.json",
+					"name" : "SauvcJointStateRate",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SauvcWorldMonitor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SauvcWorldMonitor-Release-c75ce0de5250b35f9a34.json",
+					"name" : "SauvcWorldMonitor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "auv_gz_plugins_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-auv_gz_plugins_uninstall-Release-3a9f8c2f9dc6ea25b8b2.json",
+					"name" : "auv_gz_plugins_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-033e24e409bd76f1988a.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins",
+		"source" : "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_gz_plugins"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

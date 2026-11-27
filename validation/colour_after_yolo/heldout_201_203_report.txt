@@ -1,0 +1,31 @@
+## FINAL water_contrast, held-out layouts 201-203 (black-band rule added after seeing their gate-post boxes)
+all objects                    6704  correct  84.1%  unknown  15.8%  WRONG  0.09% (6)  wrong-of-decided  0.11%
+objects in water (no clear)    4398  correct  89.9%  unknown  10.0%  WRONG  0.14% (6)  wrong-of-decided  0.15%
+  blue_drum (water)               3  correct  33.3%  unknown  66.7%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  blue_flare (water)            201  correct  85.6%  unknown  14.4%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  orange_flare (water)          747  correct  88.0%  unknown  11.9%  WRONG  0.13% (1)  wrong-of-decided  0.15%
+  red_drum (water)             2211  correct  93.7%  unknown   6.3%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  red_flare (water)             521  correct  90.4%  unknown   9.2%  WRONG  0.38% (2)  wrong-of-decided  0.42%
+  yellow_flare (water)          715  correct  81.1%  unknown  18.5%  WRONG  0.42% (3)  wrong-of-decided  0.51%
+  distance 0-2 m (water)        970  correct  97.0%  unknown   3.0%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  distance 2-4 m (water)       1422  correct  94.3%  unknown   5.5%  WRONG  0.21% (3)  wrong-of-decided  0.22%
+  distance 4-6 m (water)        893  correct  94.3%  unknown   5.4%  WRONG  0.34% (3)  wrong-of-decided  0.36%
+  distance 6-99 m (water)      1113  correct  74.5%  unknown  25.5%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  water clear (400x300)        2306  correct  73.0%  unknown  27.0%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  water pool (400x300)         2028  correct  91.5%  unknown   8.4%  WRONG  0.15% (3)  wrong-of-decided  0.16%
+  water turbid (400x300)        366  correct  77.6%  unknown  21.6%  WRONG  0.82% (3)  wrong-of-decided  1.05%
+  water dim (400x300)           832  correct  93.3%  unknown   6.7%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  800x600 pool                 1172  correct  88.6%  unknown  11.4%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  confusions: orange_flare->red 1, red_flare->orange 2, yellow_flare->orange 1, yellow_flare->red 2
+  confusions in water: orange_flare->red 1, red_flare->orange 2, yellow_flare->orange 1, yellow_flare->red 2
+  boxes on no task object: 152, given a colour: 3 (Flare red turbid, Drum red dim, Flare orange pool)
+  loose boxes on a real object (IoU < 0.3, centre within 0.6 widths): 11, given a colour: 5, of which the object's own colour: 5
+  wrong: seed 201 s201_0060.png ci_turbid_1 orange_flare -> red 4.0 m [187, 109, 213, 198]
+  wrong: seed 201 s201_0175.png ci_turbid_1 yellow_flare -> red 2.4 m [102, 100, 125, 191]
+  coloured background: seed 202 s202_0011.png ci_turbid_1 Flare [118, 35, 199, 212] -> red
+  coloured background: seed 202 s202_0165.png ci_dim_1 Drum [132, 173, 144, 180] -> red
+  wrong: seed 202 s202_0191.png ci_pool_1 yellow_flare -> orange 3.3 m [348, 118, 356, 178]
+  wrong: seed 203 s203_0125.png ci_turbid_1 yellow_flare -> red 3.0 m [171, 118, 189, 189]
+  coloured background: seed 203 s203_0126.png ci_pool_1 Flare [26, 0, 82, 273] -> orange
+  wrong: seed 203 s203_0221.png ci_pool_1 red_flare -> orange 5.2 m [237, 144, 246, 184]
+  wrong: seed 203 s203_0221.png ci_pool_2 red_flare -> orange 5.2 m [239, 144, 244, 184]

@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+auv_bringup/__init__.py
+auv_bringup.egg-info/PKG-INFO
+auv_bringup.egg-info/SOURCES.txt
+auv_bringup.egg-info/dependency_links.txt
+auv_bringup.egg-info/requires.txt
+auv_bringup.egg-info/top_level.txt
+config/robot.yaml
+launch/robot.launch.py
+launch/simulation.launch.py
+resource/auv_bringup

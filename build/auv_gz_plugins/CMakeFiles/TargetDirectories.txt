@@ -1,0 +1,13 @@
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/uninstall.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/auv_gz_plugins_uninstall.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/SauvcHydrodynamicBody.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/SauvcCagingGripper.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/SauvcWorldMonitor.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/SauvcJointStateRate.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/test.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/edit_cache.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/rebuild_cache.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/list_install_components.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/install.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/install/local.dir
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins/CMakeFiles/install/strip.dir

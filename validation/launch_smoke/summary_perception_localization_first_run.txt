@@ -1,0 +1,55 @@
+perception: 17 nodes, 62 topics
+/front_camera/image_raw 1.775
+/down_camera/image_raw 4.476
+/perception/tracked_targets 1.391
+/perception/balls 2.216
+/localization/odom 5.269
+/acoustics/association 0.559
+/mission/status 2.609
+localization: 17 nodes, 75 topics
+/localization/odom 3.122
+/evaluation/localization 2.353
+thrusters: 21 nodes, 89 topics
+/thrusters/pulses 6.723
+/thrusters/status 8.449
+/hardware/status 6.648
+/cmd_vel_ramped 6.101
+robot_dry_run: 11 nodes, 71 topics
+/hardware/status 50.100
+/mission/status 9.957
+== errors in localization.log:
+      2 [water_effects-13] Traceback (most recent call last):
+      1 [water_effects-14] Traceback (most recent call last):
+      1 [water_effects-12] Traceback (most recent call last):
+      1 [three_camera_detector-6] Traceback (most recent call last):
+      1 [task_perception-11] Traceback (most recent call last):
+      1 [simulated_sensors-4] Traceback (most recent call last):
+      1 [metric_localizer-7] Traceback (most recent call last):
+      1 [manipulator_supervisor-9] Traceback (most recent call last):
+== errors in perception.log:
+      1 [visual_estimator-21] Traceback (most recent call last):
+      1 [visual_estimator-21] Exception ignored in: <module 'threading' from '/home/claude/env/mamba/envs/humble/lib/python3.12/threading.py'>
+      1 [three_camera_detector-6] Traceback (most recent call last):
+      1 [ERROR] [water_effects-19]: process has died [pid 3664, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_up --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_h6v4l8j9 --params-file /tmp/launch_params_6vohk0rm'].
+      1 [ERROR] [water_effects-18]: process has died [pid 3662, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_back --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_lf3d2gxv --params-file /tmp/launch_params_mag1eobp'].
+      1 [ERROR] [water_effects-17]: process has died [pid 3660, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_down --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_yn_hms48 --params-file /tmp/launch_params_s41xth1a'].
+      1 [ERROR] [water_effects-16]: process has died [pid 3658, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_front --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_76rcrq84 --params-file /tmp/launch_params_555p6y87'].
+      1 [ERROR] [three_camera_detector-6]: process has died [pid 3627, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/three_camera_detector --ros-args --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/autonomy.yaml --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/acoustics.yaml --params-file /tmp/launch_params_83c4_k6n --params-file /tmp/launch_params_hpm11inn'].
+== errors in robot_dry_run.log:
+    255 [floor_plane_prior-3] Traceback (most recent call last):
+      1 [visual_estimator-12] Traceback (most recent call last):
+      1 [thruster_manager-2] Traceback (most recent call last):
+      1 [three_camera_detector-4] Traceback (most recent call last):
+      1 [metric_localizer-5] Traceback (most recent call last):
+      1 [floor_plane_prior-3] [ERROR] [1793885291.799847239] [rcl]: Failed to parse global arguments
+      1 [floor_plane_prior-3] [ERROR] [1793885291.547225073] [rcl]: Failed to parse global arguments
+      1 [floor_plane_prior-3] [ERROR] [1793885291.274168876] [rcl]: Failed to parse global arguments
+== errors in thrusters.log:
+      1 [three_camera_detector-6] Traceback (most recent call last):
+      1 [stm32_bridge-22] Traceback (most recent call last):
+      1 [metric_localizer-7] Traceback (most recent call last):
+      1 [ERROR] [water_effects-18]: process has died [pid 4778, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_up --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_3uf46itx --params-file /tmp/launch_params_sn_2p4xn'].
+      1 [ERROR] [water_effects-17]: process has died [pid 4776, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_back --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params__2lw7zd4 --params-file /tmp/launch_params_1cz9qwkq'].
+      1 [ERROR] [water_effects-16]: process has died [pid 4774, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_down --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_tcs79qg5 --params-file /tmp/launch_params_rdid5_88'].
+      1 [ERROR] [water_effects-15]: process has died [pid 4772, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_front --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_6yc93d82 --params-file /tmp/launch_params_wl1rx44b'].
+      1 [ERROR] [visual_estimator-20]: process has died [pid 4782, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/visual_estimator --ros-args --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/autonomy.yaml --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/acoustics.yaml --params-file /tmp/launch_params_fmw0hnt5'].

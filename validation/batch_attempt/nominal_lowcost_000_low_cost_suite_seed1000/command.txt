@@ -1,0 +1,1 @@
+ros2 launch auv_autonomy simulation.launch.py seed:=1000 profile:=full_tasks headless:=true rviz:=false show_window:=false camera_profile:=ci bridge:=python run_dir:=/home/claude/work/batch31/nominal_lowcost/000_low_cost_suite_seed1000 flare_order:=R-Y-B obstacle_sonar:=false bottom_ranging:=prior

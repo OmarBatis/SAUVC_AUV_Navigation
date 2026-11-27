@@ -1,0 +1,18 @@
+rod colour, method current seeds [201, 202, 203]
+  clear blue    balls   41  right   39  unknown    2  WRONG    0 {}
+  clear none    balls  722  right    0  unknown  611  WRONG  111 {'blue': 107, 'red': 4}
+  clear red     balls   55  right   34  unknown   21  WRONG    0 {}
+  clear yellow  balls   39  right   33  unknown    6  WRONG    0 {}
+  water blue    balls  317  right   32  unknown  260  WRONG   25 {'red': 25}
+  water none    balls 3477  right    0  unknown 2732  WRONG  745 {'blue': 300, 'red': 411, 'yellow': 34}
+  water red     balls  344  right  341  unknown    3  WRONG    0 {}
+  water yellow  balls  313  right    1  unknown  273  WRONG   39 {'red': 39}
+rod colour, method current seeds [204]
+  clear blue    balls   18  right   18  unknown    0  WRONG    0 {}
+  clear none    balls  102  right    0  unknown   89  WRONG   13 {'blue': 11, 'red': 2}
+  clear red     balls   15  right   13  unknown    2  WRONG    0 {}
+  clear yellow  balls   18  right   12  unknown    6  WRONG    0 {}
+  water blue    balls   98  right   16  unknown   75  WRONG    7 {'red': 7}
+  water none    balls  625  right    0  unknown  500  WRONG  125 {'blue': 70, 'red': 45, 'yellow': 10}
+  water red     balls   97  right   97  unknown    0  WRONG    0 {}
+  water yellow  balls  103  right    1  unknown   89  WRONG   13 {'red': 13}

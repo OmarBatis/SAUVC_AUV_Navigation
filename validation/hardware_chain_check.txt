@@ -1,0 +1,16 @@
+# python3 scripts/check_thruster_chain.py  (robot.launch.py mode:=thrusters hub_port:=loopback hydrophones:=false; 4 Nov 2026)
+PASS hub status received DISARMED
+PASS hub armed ARMED
+PASS surge -> thruster pulses [1556, 1556, 1556, 1556, 1500, 1500]
+PASS surge -> hub applies them (slew-limited) [1556, 1556, 1556, 1556, 1500, 1500]
+PASS sway -> thruster pulses [1413, 1573, 1573, 1413, 1500, 1500]
+PASS sway -> hub applies them (slew-limited) [1413, 1573, 1573, 1413, 1500, 1500]
+PASS yaw -> thruster pulses [1465, 1533, 1465, 1533, 1500, 1500]
+PASS yaw -> hub applies them (slew-limited) [1465, 1533, 1465, 1533, 1500, 1500]
+PASS heave -> thruster pulses [1500, 1500, 1500, 1500, 1553, 1553]
+PASS heave -> hub applies them (slew-limited) [1500, 1500, 1500, 1500, 1553, 1553]
+PASS surge and sway use different thruster patterns 
+PASS command timeout -> neutral pulses [1500, 1500, 1500, 1500, 1500, 1500]
+PASS e-stop -> hub ESTOP ESTOP
+PASS e-stop -> neutral outputs [1500, 1500, 1500, 1500, 1500, 1500] [1500, 1500, 1500, 1500, 1500, 1500]
+14/14 checks passed

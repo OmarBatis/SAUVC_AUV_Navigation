@@ -1,0 +1,5 @@
+# python3 scripts/check_autonomy.py
+Structural checks passed: 94 Python files; XML/YAML/shell syntax; camera/array transforms; truth isolation (34 vehicle modules + 10 auv_hardware modules); one coordinator + one controller in both launch files; no simulation process in hardware.launch.py or robot.launch.py.
+# python3 scripts/check_ros_runtime.py
+ROS node imports, generated messages, Gazebo systems, model and advanced robot: available.
+Bridges available: python gz-transport bindings (bridge:=python)

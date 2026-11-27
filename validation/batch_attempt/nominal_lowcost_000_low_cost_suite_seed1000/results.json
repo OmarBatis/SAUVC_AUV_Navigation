@@ -1,0 +1,137 @@
+{
+  "seed": 1000,
+  "profile": "full",
+  "start_rule": "ok",
+  "flare_order": "R-Y-B",
+  "pinger_drum": "red_drum_3",
+  "ended": true,
+  "end_reason": "surfaced (attempt ends)",
+  "score": {
+    "navigation": false,
+    "acquisition": null,
+    "reacquisition": false,
+    "flares_knocked": [],
+    "surfaced": true,
+    "square_bonus": false,
+    "aborted": null,
+    "ended": true
+  },
+  "points": {
+    "gate": 0,
+    "acquisition": 0,
+    "reacquisition": 0,
+    "flares": 0,
+    "flare_order_bonus": 0,
+    "surfacing": 5,
+    "square_bonus": 0,
+    "gate_touch_penalty": 0,
+    "wall_floor_penalty": 0,
+    "timing_bonus": 0.0
+  },
+  "qualification": null,
+  "total": 5.0,
+  "run_time_s": 343.34000000000003,
+  "gate_touches": 0,
+  "wall_floor_touches": 0,
+  "wall_floor_touch_time_s": 0.0,
+  "obstacle_contacts": 0,
+  "flares_knocked_order": [],
+  "order_released": null,
+  "contacts": [],
+  "min_clearance_m": {
+    "gate": 0.5577403277622717,
+    "orange_flare": 0.7919858671117987,
+    "yellow_flare": 7.92266529586363,
+    "red_flare": 6.595246685499605,
+    "blue_flare": 6.015293250008271,
+    "blue_drum": 11.251524083292333,
+    "red_drum_2": 9.972295026365096,
+    "red_drum_1": 10.10735750655022,
+    "red_drum_3": 9.901791096474438
+  },
+  "localization": {
+    "samples": 5219,
+    "rmse_m": 0.09106139747019097,
+    "max_m": 0.1305907561176949,
+    "final_m": 0.1277747326379171,
+    "mean_nees_2dof": 0.0721587286722534,
+    "fraction_nees_below_chi2_95": 1.0
+  },
+  "events": [
+    {
+      "t": 3.281,
+      "event": "run_started",
+      "note": "vehicle started moving under its own thrust (RUN_TIME starts)"
+    },
+    {
+      "t": 346.621,
+      "event": "surfaced",
+      "inside_square": false
+    },
+    {
+      "t": 346.621,
+      "event": "attempt_ended",
+      "reason": "surfaced (attempt ends)"
+    }
+  ],
+  "fsm_transitions": [
+    {
+      "t": 3.001,
+      "from": "IDLE",
+      "to": "PREPARE",
+      "reason": "mission start requested"
+    },
+    {
+      "t": 3.001,
+      "from": "PREPARE",
+      "to": "DIVE",
+      "reason": "preflight checks passed",
+      "evidence": {
+        "ball_present": true
+      }
+    },
+    {
+      "t": 8.001,
+      "from": "DIVE",
+      "to": "SEARCH_GATE",
+      "reason": "submerged at 0.63 m (rule: submerge before leaving start zone)"
+    },
+    {
+      "t": 13.501,
+      "from": "SEARCH_GATE",
+      "to": "ALIGN_GATE",
+      "reason": "gate geometry validated (gate_structural_keypoints_pnp)",
+      "evidence": {
+        "distance_m": 10.107905394134882
+      }
+    },
+    {
+      "t": 47.811,
+      "from": "ALIGN_GATE",
+      "to": "CROSS_GATE",
+      "reason": "aligned; gate not re-detected at the standoff: crossing on the mapped gate (10 hits)",
+      "evidence": {
+        "lateral_m": 0.028069874953347895,
+        "blind": true
+      }
+    },
+    {
+      "t": 92.911,
+      "from": "CROSS_GATE",
+      "to": "ALIGN_GATE",
+      "reason": "CROSS_GATE timed out (retry 1)"
+    },
+    {
+      "t": 163.001,
+      "from": "ALIGN_GATE",
+      "to": "SEARCH_GATE",
+      "reason": "ALIGN_GATE timed out (retry 1)"
+    },
+    {
+      "t": 343.001,
+      "from": "SEARCH_GATE",
+      "to": "ABORT",
+      "reason": "SEARCH_GATE timed out"
+    }
+  ]
+}

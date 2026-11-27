@@ -1,0 +1,29 @@
+test_bounding_box_geometry_and_message_layouts (test_original_interface.InterfaceTests.test_bounding_box_geometry_and_message_layouts) ... ok
+test_camera_switch_preserves_original_active_camera_behavior (test_original_interface.InterfaceTests.test_camera_switch_preserves_original_active_camera_behavior) ... ok
+test_original_hough_center_and_latch_are_preserved (test_original_interface.InterfaceTests.test_original_hough_center_and_latch_are_preserved) ... ok
+test_published_legacy_labels_and_three_shape_ids (test_original_interface.InterfaceTests.test_published_legacy_labels_and_three_shape_ids) ... ok
+test_task_labels_are_composed_from_pixels (test_original_interface.InterfaceTests.test_task_labels_are_composed_from_pixels) ... ok
+test_unknown_colour_remains_generic (test_original_interface.InterfaceTests.test_unknown_colour_remains_generic) ... ok
+test_all_flare_colours (test_shapes_and_colour.ColourTests.test_all_flare_colours) ... ok
+test_blue_water_is_not_object_evidence (test_shapes_and_colour.ColourTests.test_blue_water_is_not_object_evidence) ... ok
+test_dark_and_achromatic_targets_are_unknown (test_shapes_and_colour.ColourTests.test_dark_and_achromatic_targets_are_unknown) ... ok
+test_drum_colours (test_shapes_and_colour.ColourTests.test_drum_colours) ... ok
+test_gate_has_multiple_marking_colours (test_shapes_and_colour.ColourTests.test_gate_has_multiple_marking_colours) ... ok
+test_highlights_do_not_supply_hue_evidence (test_shapes_and_colour.ColourTests.test_highlights_do_not_supply_hue_evidence) ... ok
+test_hue_boundary_is_unknown (test_shapes_and_colour.ColourTests.test_hue_boundary_is_unknown) ... ok
+test_red_orange_mixture_is_unknown (test_shapes_and_colour.ColourTests.test_red_orange_mixture_is_unknown) ... ok
+test_single_warm_pixel_does_not_override_blue (test_shapes_and_colour.ColourTests.test_single_warm_pixel_does_not_override_blue) ... ok
+test_thin_red_flare_surrounded_by_water (test_shapes_and_colour.ColourTests.test_thin_red_flare_surrounded_by_water) ... ok
+test_unsupported_green_flare_is_unknown (test_shapes_and_colour.ColourTests.test_unsupported_green_flare_is_unknown) ... ok
+test_class_merge_preserves_boxes_and_uses_maximum (test_shapes_and_colour.GroupingTests.test_class_merge_preserves_boxes_and_uses_maximum) ... ok
+test_exported_model_has_three_output_scores (test_shapes_and_colour.GroupingTests.test_exported_model_has_three_output_scores) ... ok
+test_score_groups_follow_names_not_numeric_order (test_shapes_and_colour.GroupingTests.test_score_groups_follow_names_not_numeric_order) ... ok
+test_expired_track_requires_new_evidence (test_shapes_and_colour.TemporalColourTests.test_expired_track_requires_new_evidence) ... ok
+test_same_shape_instances_keep_separate_colours (test_shapes_and_colour.TemporalColourTests.test_same_shape_instances_keep_separate_colours) ... ok
+test_stability_and_colour_conflict (test_shapes_and_colour.TemporalColourTests.test_stability_and_colour_conflict) ... ok
+test_unknown_does_not_reuse_a_latched_colour (test_shapes_and_colour.TemporalColourTests.test_unknown_does_not_reuse_a_latched_colour) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.614s
+
+OK

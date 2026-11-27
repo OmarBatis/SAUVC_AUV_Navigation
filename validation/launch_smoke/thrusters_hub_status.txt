@@ -1,0 +1,2 @@
+data: '{"seq": 2464, "state": "ARMED", "kill_switch_open": false, "leak": false, "low_battery": false, "watchdog_reset": false, "claw_p...'
+---

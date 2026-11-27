@@ -1,0 +1,749 @@
+{
+  "scope": "Synthetic gate images -> actual PnP/relative-message/VO correction callbacks.\n\nNo native ROS/Gazebo is run. The pose fault and trusted initial pose are\ninjected; distinctive floor features are absent from this measurement path.",
+  "native_ros_gazebo_executed": false,
+  "real_pool_test_executed": false,
+  "image_source": "analytically projected upright gate on repetitive grid background; 0.18 px corner noise",
+  "fault": "injected 0.18 m XY bias and supplied 0.632-0.637 m covariance sequence",
+  "experiments": [
+    {
+      "seed": 3,
+      "success": true,
+      "floor_reference_matches": 0,
+      "gate_anchors": 1,
+      "final_std_m": 0.2983833635505404,
+      "updates": 5,
+      "compute_ms_p50_p95_max": [
+        12.989426999865827,
+        19.182297649922475,
+        19.43167099943821
+      ],
+      "samples": [
+        {
+          "std_m": 0.632,
+          "position": [
+            3.7800000000000002,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 0,
+          "reason": "confirming landmark correction gate",
+          "revision": 0,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.0,
+          "injected_input_std_m": 0.632,
+          "injected_bias_m": 0.18
+        },
+        {
+          "std_m": 0.29847233805479845,
+          "position": [
+            3.6017218381043508,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 1,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.2,
+          "injected_input_std_m": 0.634,
+          "injected_bias_m": 0.18
+        },
+        {
+          "std_m": 0.29872351193687097,
+          "position": [
+            3.6017218381043508,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 1,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.4,
+          "injected_input_std_m": 0.29872351193687097,
+          "injected_bias_m": 0.0017218381043506703
+        },
+        {
+          "std_m": 0.29847406689039235,
+          "position": [
+            3.6016890055282804,
+            -7.262860079537927e-06
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.6000000000000005,
+          "injected_input_std_m": 0.2989744748032813,
+          "injected_bias_m": 0.0017218381043506703
+        },
+        {
+          "std_m": 0.2987252393188269,
+          "position": [
+            3.6016890055282804,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.800000000000001,
+          "injected_input_std_m": 0.2987252393188269,
+          "injected_bias_m": 0.0016890055282803296
+        },
+        {
+          "std_m": 0.2985630351404233,
+          "position": [
+            3.5999999999999996,
+            0.001157684131204609
+          ],
+          "anchors": 1,
+          "updates": 3,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.000000000000001,
+          "injected_input_std_m": 0.2989762007352598,
+          "injected_bias_m": 0.0016890055282803296
+        },
+        {
+          "std_m": 0.29881413278535146,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 3,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.200000000000001,
+          "injected_input_std_m": 0.29881413278535146,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2986530355224217,
+          "position": [
+            3.5982916821231976,
+            -1.8905142168374913e-17
+          ],
+          "anchors": 1,
+          "updates": 4,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.400000000000001,
+          "injected_input_std_m": 0.2990650196065425,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2989040575615474,
+          "position": [
+            3.5982916821231976,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 4,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.600000000000001,
+          "injected_input_std_m": 0.2989040575615474,
+          "injected_bias_m": -0.0017083178768024787
+        },
+        {
+          "std_m": 0.2983833635505404,
+          "position": [
+            3.603412168440596,
+            -0.0011493757581133753
+          ],
+          "anchors": 1,
+          "updates": 5,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.800000000000002,
+          "injected_input_std_m": 0.299154868967157,
+          "injected_bias_m": -0.0017083178768024787
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "success": true,
+      "floor_reference_matches": 0,
+      "gate_anchors": 1,
+      "final_std_m": 0.29856426780308376,
+      "updates": 5,
+      "compute_ms_p50_p95_max": [
+        14.412294499834388,
+        16.718371499564455,
+        16.766786999141914
+      ],
+      "samples": [
+        {
+          "std_m": 0.632,
+          "position": [
+            3.7800000000000002,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 0,
+          "reason": "confirming landmark correction gate",
+          "revision": 0,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.0,
+          "injected_input_std_m": 0.632,
+          "injected_bias_m": 0.18
+        },
+        {
+          "std_m": 0.29856426780308376,
+          "position": [
+            3.6017218381043508,
+            0.001157684131204845
+          ],
+          "anchors": 1,
+          "updates": 1,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.2,
+          "injected_input_std_m": 0.634,
+          "injected_bias_m": 0.18
+        },
+        {
+          "std_m": 0.2988153644121927,
+          "position": [
+            3.6017218381043508,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 1,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.4,
+          "injected_input_std_m": 0.2988153644121927,
+          "injected_bias_m": 0.0017218381043506703
+        },
+        {
+          "std_m": 0.2986549369710055,
+          "position": [
+            3.5999999999999996,
+            0.002315368262409305
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.6000000000000005,
+          "injected_input_std_m": 0.2990662502001714,
+          "injected_bias_m": 0.0017218381043506703
+        },
+        {
+          "std_m": 0.2989059574132895,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.800000000000001,
+          "injected_input_std_m": 0.2989059574132895,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2986549369710055,
+          "position": [
+            3.5999999999999996,
+            0.002315368262409305
+          ],
+          "anchors": 1,
+          "updates": 3,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.000000000000001,
+          "injected_input_std_m": 0.2991567672260737,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2989059574132895,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 3,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.200000000000001,
+          "injected_input_std_m": 0.2989059574132895,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2986549369710055,
+          "position": [
+            3.5999999999999996,
+            0.002315368262409454
+          ],
+          "anchors": 1,
+          "updates": 4,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.400000000000001,
+          "injected_input_std_m": 0.2991567672260737,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2989059574132895,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 4,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.600000000000001,
+          "injected_input_std_m": 0.2989059574132895,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.29856426780308376,
+          "position": [
+            3.60172183810435,
+            0.001157684131204845
+          ],
+          "anchors": 1,
+          "updates": 5,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.800000000000002,
+          "injected_input_std_m": 0.2991567672260737,
+          "injected_bias_m": -4.440892098500626e-16
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "success": true,
+      "floor_reference_matches": 0,
+      "gate_anchors": 1,
+      "final_std_m": 0.29847233805479845,
+      "updates": 5,
+      "compute_ms_p50_p95_max": [
+        13.716068499888934,
+        22.028828500060623,
+        23.995063000256778
+      ],
+      "samples": [
+        {
+          "std_m": 0.632,
+          "position": [
+            3.7800000000000002,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 0,
+          "reason": "confirming landmark correction gate",
+          "revision": 0,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.0,
+          "injected_input_std_m": 0.632,
+          "injected_bias_m": 0.18
+        },
+        {
+          "std_m": 0.29865475155641585,
+          "position": [
+            3.5982590496383065,
+            1.9234200455792582e-11
+          ],
+          "anchors": 1,
+          "updates": 1,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.2,
+          "injected_input_std_m": 0.634,
+          "injected_bias_m": 0.18
+        },
+        {
+          "std_m": 0.29890577215441066,
+          "position": [
+            3.5982590496383065,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 1,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.4,
+          "injected_input_std_m": 0.29890577215441066,
+          "injected_bias_m": -0.0017409503616936384
+        },
+        {
+          "std_m": 0.29847233805479845,
+          "position": [
+            3.60172183810435,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.6000000000000005,
+          "injected_input_std_m": 0.299156582122514,
+          "injected_bias_m": -0.0017409503616936384
+        },
+        {
+          "std_m": 0.29872351193687097,
+          "position": [
+            3.60172183810435,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.800000000000001,
+          "injected_input_std_m": 0.29872351193687097,
+          "injected_bias_m": 0.0017218381043497821
+        },
+        {
+          "std_m": 0.29865303552150024,
+          "position": [
+            3.5982916821407454,
+            -2.4718811601544057e-17
+          ],
+          "anchors": 1,
+          "updates": 3,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.000000000000001,
+          "injected_input_std_m": 0.2989744748032813,
+          "injected_bias_m": 0.0017218381043497821
+        },
+        {
+          "std_m": 0.29890405756062677,
+          "position": [
+            3.5982916821407454,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 3,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.200000000000001,
+          "injected_input_std_m": 0.29890405756062677,
+          "injected_bias_m": -0.0017083178592547377
+        },
+        {
+          "std_m": 0.2985630351404233,
+          "position": [
+            3.5999999999999996,
+            0.0011576841312044605
+          ],
+          "anchors": 1,
+          "updates": 4,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.400000000000001,
+          "injected_input_std_m": 0.29915486896623705,
+          "injected_bias_m": -0.0017083178592547377
+        },
+        {
+          "std_m": 0.29881413278535146,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 4,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.600000000000001,
+          "injected_input_std_m": 0.29881413278535146,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.29847233805479845,
+          "position": [
+            3.60172183810435,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 5,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.800000000000002,
+          "injected_input_std_m": 0.2990650196065425,
+          "injected_bias_m": -4.440892098500626e-16
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "success": true,
+      "floor_reference_matches": 0,
+      "gate_anchors": 1,
+      "final_std_m": 0.2986344385720638,
+      "updates": 4,
+      "compute_ms_p50_p95_max": [
+        11.846664000131568,
+        14.662075599926537,
+        15.210288999696786
+      ],
+      "samples": [
+        {
+          "std_m": 0.632,
+          "position": [
+            3.7800000000000002,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 0,
+          "reason": "confirming landmark correction gate",
+          "revision": 0,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.0,
+          "injected_input_std_m": 0.632,
+          "injected_bias_m": 0.18
+        },
+        {
+          "std_m": 0.29847391388464,
+          "position": [
+            3.5982781618956494,
+            -0.001157684131204845
+          ],
+          "anchors": 1,
+          "updates": 1,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.2,
+          "injected_input_std_m": 0.634,
+          "injected_bias_m": 0.18
+        },
+        {
+          "std_m": 0.298725086441724,
+          "position": [
+            3.5982781618956494,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 1,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.4,
+          "injected_input_std_m": 0.298725086441724,
+          "injected_bias_m": -0.0017218381043506703
+        },
+        {
+          "std_m": 0.2983831897095608,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.6000000000000005,
+          "injected_input_std_m": 0.2989760479864825,
+          "injected_bias_m": -0.0017218381043506703
+        },
+        {
+          "std_m": 0.2986344385720638,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "landmark gate agrees; VO already more certain",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 6.800000000000001,
+          "injected_input_std_m": 0.2986344385720638,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.29888547623002987,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 2,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.000000000000001,
+          "injected_input_std_m": 0.29888547623002987,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2983831897095608,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 3,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.200000000000001,
+          "injected_input_std_m": 0.29913630321519274,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2986344385720638,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 3,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.400000000000001,
+          "injected_input_std_m": 0.2986344385720638,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2983831897095608,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 4,
+          "reason": "verified landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.600000000000001,
+          "injected_input_std_m": 0.29888547623002987,
+          "injected_bias_m": -4.440892098500626e-16
+        },
+        {
+          "std_m": 0.2986344385720638,
+          "position": [
+            3.5999999999999996,
+            0.0
+          ],
+          "anchors": 1,
+          "updates": 4,
+          "reason": "confirming landmark correction gate",
+          "revision": 1,
+          "methods": [
+            "gate_structural_keypoints_pnp"
+          ],
+          "stamp": 7.800000000000002,
+          "injected_input_std_m": 0.2986344385720638,
+          "injected_bias_m": -4.440892098500626e-16
+        }
+      ]
+    }
+  ]
+}

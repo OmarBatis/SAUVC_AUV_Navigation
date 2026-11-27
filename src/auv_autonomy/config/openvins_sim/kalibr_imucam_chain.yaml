@@ -1,0 +1,15 @@
+%YAML:1.0
+# Exact ideal simulator pinhole configuration, not hardware calibration.
+cam0:
+  T_imu_cam:
+    - [0.0, 0.0, 1.0, 0.32]
+    - [-1.0, 0.0, 0.0, 0.0]
+    - [0.0, -1.0, 0.0, 0.0]
+    - [0.0, 0.0, 0.0, 1.0]
+  cam_overlaps: []
+  camera_model: pinhole
+  distortion_coeffs: [0.0, 0.0, 0.0, 0.0]
+  distortion_model: radtan
+  intrinsics: [476.701438, 476.701438, 400.0, 300.0]
+  resolution: [800, 600]
+  rostopic: /front_camera/image_raw

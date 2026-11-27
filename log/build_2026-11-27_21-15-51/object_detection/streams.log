@@ -1,0 +1,37 @@
+[1.204s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection': PYTHONPATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/build --no-deps symlink_data
+[1.426s] running develop
+[1.578s] running egg_info
+[1.578s] creating object_detection.egg-info
+[1.579s] writing object_detection.egg-info/PKG-INFO
+[1.579s] writing dependency_links to object_detection.egg-info/dependency_links.txt
+[1.579s] writing entry points to object_detection.egg-info/entry_points.txt
+[1.579s] writing requirements to object_detection.egg-info/requires.txt
+[1.580s] writing top-level names to object_detection.egg-info/top_level.txt
+[1.580s] writing manifest file 'object_detection.egg-info/SOURCES.txt'
+[1.581s] reading manifest file 'object_detection.egg-info/SOURCES.txt'
+[1.582s] writing manifest file 'object_detection.egg-info/SOURCES.txt'
+[1.583s] running build_ext
+[1.583s] Creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/lib/python3.10/site-packages/object-detection.egg-link (link to .)
+[1.584s] Installing detector_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/lib/object_detection
+[1.585s] 
+[1.585s] Installed /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection
+[1.585s] running symlink_data
+[1.585s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/ament_index
+[1.585s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/ament_index/resource_index
+[1.585s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/ament_index/resource_index/packages
+[1.585s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/resource/object_detection -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/ament_index/resource_index/packages
+[1.586s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/package.xml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection
+[1.586s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/launch
+[1.586s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/launch/detector.launch.py -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/launch
+[1.586s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+[1.586s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/shape3_from_best4.onnx:Zone.Identifier -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+[1.586s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/shape3_from_best4.torchscript -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+[1.587s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/shape3_from_best4.onnx -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+[1.587s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/shape3_from_best4.torchscript:Zone.Identifier -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+[1.587s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/MODEL_CARD.json:Zone.Identifier -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+[1.587s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/MODEL_CARD.json -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+[1.587s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/config
+[1.587s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/config/colour_model.json -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/config
+[1.588s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/config/colour_model_no_water.json -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/config
+[1.588s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/config/colour.json -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/config
+[1.619s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection' returned '0': PYTHONPATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/build --no-deps symlink_data

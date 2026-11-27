@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: auv-hardware
+Version: 4.0.0
+Summary: Thruster allocation, STM32 hub bridge, hydrophone driver
+Home-page: UNKNOWN
+Maintainer: AUV Team
+Maintainer-email: maintainer@example.com
+License: Apache-2.0
+Platform: UNKNOWN
+
+UNKNOWN
+

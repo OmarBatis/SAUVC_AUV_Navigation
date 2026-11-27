@@ -1,0 +1,279 @@
+[0.034s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs
+[0.250s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.251s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.251s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.251s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.254s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.521s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.569s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[0.608s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.886s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.082s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.334s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.351s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.369s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.369s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.369s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.480s] -- Configuring done
+[1.559s] -- Generating done
+[1.573s] -- Build files have been written to: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs
+[1.581s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs
+[1.583s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs -- -j12 -l12
+[1.617s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_generator_c[0m
+[1.623s] [  1%] Built target auv_nav_msgs__cpp
+[1.623s] [  2%] Built target auv_nav_msgs__rs
+[1.632s] [ 13%] Built target auv_nav_msgs__rosidl_generator_c
+[1.632s] [ 13%] Built target ament_cmake_python_symlink_auv_nav_msgs
+[1.637s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_fastrtps_cpp[0m
+[1.638s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_introspection_cpp[0m
+[1.640s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_cpp[0m
+[1.649s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_introspection_c[0m
+[1.649s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_c[0m
+[1.649s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_fastrtps_c[0m
+[1.655s] [ 25%] Built target auv_nav_msgs__rosidl_typesupport_fastrtps_cpp
+[1.656s] [ 36%] Built target auv_nav_msgs__rosidl_typesupport_introspection_cpp
+[1.657s] [ 47%] Built target auv_nav_msgs__rosidl_typesupport_c
+[1.660s] [ 70%] Built target auv_nav_msgs__rosidl_typesupport_cpp
+[1.661s] [ 70%] Built target auv_nav_msgs__rosidl_typesupport_introspection_c
+[1.662s] [ 81%] Built target auv_nav_msgs__rosidl_typesupport_fastrtps_c
+[1.676s] [ 81%] Built target auv_nav_msgs
+[1.691s] [ 82%] Built target auv_nav_msgs__py
+[1.701s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_generator_py[0m
+[1.715s] [ 93%] Built target auv_nav_msgs__rosidl_generator_py
+[1.723s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_fastrtps_c__pyext[0m
+[1.723s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_c__pyext[0m
+[1.723s] [35m[1mConsolidate compiler generated dependencies of target auv_nav_msgs__rosidl_typesupport_introspection_c__pyext[0m
+[1.733s] [ 95%] Built target auv_nav_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.733s] [ 97%] Built target auv_nav_msgs__rosidl_typesupport_c__pyext
+[1.733s] [100%] Built target auv_nav_msgs__rosidl_typesupport_introspection_c__pyext
+[1.831s] running egg_info
+[1.832s] writing auv_nav_msgs.egg-info/PKG-INFO
+[1.832s] writing dependency_links to auv_nav_msgs.egg-info/dependency_links.txt
+[1.832s] writing top-level names to auv_nav_msgs.egg-info/top_level.txt
+[1.835s] reading manifest file 'auv_nav_msgs.egg-info/SOURCES.txt'
+[1.836s] writing manifest file 'auv_nav_msgs.egg-info/SOURCES.txt'
+[1.861s] [100%] Built target ament_cmake_python_build_auv_nav_msgs_egg
+[1.870s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs -- -j12 -l12
+[1.873s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs
+[1.877s] -- Install configuration: "Release"
+[1.878s] -- Execute custom install script
+[1.878s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/ament_index/resource_index/rosidl_interfaces/auv_nav_msgs
+[1.879s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/ball_observation.h
+[1.880s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/ball_observation_array.h
+[1.880s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__functions.h
+[1.880s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__struct.h
+[1.881s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__type_support.h
+[1.881s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__functions.h
+[1.881s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__struct.h
+[1.881s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__type_support.h
+[1.882s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__functions.h
+[1.882s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__struct.h
+[1.882s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__type_support.h
+[1.883s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__functions.h
+[1.883s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__struct.h
+[1.883s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__type_support.h
+[1.883s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__functions.h
+[1.884s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__struct.h
+[1.884s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__type_support.h
+[1.884s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__functions.h
+[1.885s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__struct.h
+[1.885s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__type_support.h
+[1.886s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__functions.h
+[1.886s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__struct.h
+[1.886s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__type_support.h
+[1.886s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__functions.h
+[1.887s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__struct.h
+[1.887s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__type_support.h
+[1.887s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/hydrophone_frame.h
+[1.887s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/manipulator_state.h
+[1.888s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/pinger_bearing.h
+[1.888s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/pinger_estimate.h
+[1.888s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.888s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/target.h
+[1.889s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/target_array.h
+[1.889s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/environment/library_path.sh
+[1.889s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/environment/library_path.dsv
+[1.891s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__rosidl_typesupport_fastrtps_c.h
+[1.891s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__rosidl_typesupport_fastrtps_c.h
+[1.891s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__rosidl_typesupport_fastrtps_c.h
+[1.892s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__rosidl_typesupport_fastrtps_c.h
+[1.892s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__rosidl_typesupport_fastrtps_c.h
+[1.892s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__rosidl_typesupport_fastrtps_c.h
+[1.892s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__rosidl_typesupport_fastrtps_c.h
+[1.893s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__rosidl_typesupport_fastrtps_c.h
+[1.893s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.894s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__rosidl_typesupport_introspection_c.h
+[1.894s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__rosidl_typesupport_introspection_c.h
+[1.894s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__rosidl_typesupport_introspection_c.h
+[1.895s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__rosidl_typesupport_introspection_c.h
+[1.895s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__rosidl_typesupport_introspection_c.h
+[1.895s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__rosidl_typesupport_introspection_c.h
+[1.895s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__rosidl_typesupport_introspection_c.h
+[1.896s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__rosidl_typesupport_introspection_c.h
+[1.896s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.897s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/ball_observation.hpp
+[1.897s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/ball_observation_array.hpp
+[1.898s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__builder.hpp
+[1.898s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__struct.hpp
+[1.898s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__traits.hpp
+[1.898s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__type_support.hpp
+[1.898s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__builder.hpp
+[1.899s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__struct.hpp
+[1.899s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__traits.hpp
+[1.899s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__type_support.hpp
+[1.899s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__builder.hpp
+[1.899s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__struct.hpp
+[1.900s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__traits.hpp
+[1.900s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__type_support.hpp
+[1.900s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__builder.hpp
+[1.900s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__struct.hpp
+[1.900s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__traits.hpp
+[1.901s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__type_support.hpp
+[1.901s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__builder.hpp
+[1.901s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__struct.hpp
+[1.901s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__traits.hpp
+[1.902s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__type_support.hpp
+[1.902s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__builder.hpp
+[1.902s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__struct.hpp
+[1.902s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__traits.hpp
+[1.903s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__type_support.hpp
+[1.903s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__builder.hpp
+[1.903s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__struct.hpp
+[1.903s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__traits.hpp
+[1.903s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__type_support.hpp
+[1.904s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__builder.hpp
+[1.904s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__struct.hpp
+[1.904s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__traits.hpp
+[1.905s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__type_support.hpp
+[1.905s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/hydrophone_frame.hpp
+[1.905s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/manipulator_state.hpp
+[1.905s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/pinger_bearing.hpp
+[1.906s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/pinger_estimate.hpp
+[1.906s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.906s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/target.hpp
+[1.907s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/target_array.hpp
+[1.908s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__rosidl_typesupport_fastrtps_cpp.hpp
+[1.908s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__rosidl_typesupport_fastrtps_cpp.hpp
+[1.909s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__rosidl_typesupport_fastrtps_cpp.hpp
+[1.909s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__rosidl_typesupport_fastrtps_cpp.hpp
+[1.909s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__rosidl_typesupport_fastrtps_cpp.hpp
+[1.909s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__rosidl_typesupport_fastrtps_cpp.hpp
+[1.910s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__rosidl_typesupport_fastrtps_cpp.hpp
+[1.910s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__rosidl_typesupport_fastrtps_cpp.hpp
+[1.910s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.912s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation__rosidl_typesupport_introspection_cpp.hpp
+[1.912s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/ball_observation_array__rosidl_typesupport_introspection_cpp.hpp
+[1.912s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/hydrophone_frame__rosidl_typesupport_introspection_cpp.hpp
+[1.912s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/manipulator_state__rosidl_typesupport_introspection_cpp.hpp
+[1.913s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_bearing__rosidl_typesupport_introspection_cpp.hpp
+[1.913s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/pinger_estimate__rosidl_typesupport_introspection_cpp.hpp
+[1.913s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target__rosidl_typesupport_introspection_cpp.hpp
+[1.914s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/include/auv_nav_msgs/auv_nav_msgs/msg/detail/target_array__rosidl_typesupport_introspection_cpp.hpp
+[1.914s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/environment/pythonpath.sh
+[1.914s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/environment/pythonpath.dsv
+[1.915s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs-3.0.0-py3.10.egg-info/PKG-INFO
+[1.915s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs-3.0.0-py3.10.egg-info/SOURCES.txt
+[1.915s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs-3.0.0-py3.10.egg-info/dependency_links.txt
+[1.916s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs-3.0.0-py3.10.egg-info/top_level.txt
+[1.916s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/__init__.py
+[1.917s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/_auv_nav_msgs_s.ep.rosidl_typesupport_c.c
+[1.917s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/_auv_nav_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.917s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/_auv_nav_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.917s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/auv_nav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.918s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/auv_nav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.918s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/auv_nav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.918s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/libauv_nav_msgs__rosidl_generator_py.so
+[1.919s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/__init__.py
+[1.919s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_ball_observation.py
+[1.919s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_ball_observation_array.py
+[1.919s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_ball_observation_array_s.c
+[1.919s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_ball_observation_s.c
+[1.919s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_hydrophone_frame.py
+[1.920s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_hydrophone_frame_s.c
+[1.920s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_manipulator_state.py
+[1.920s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_manipulator_state_s.c
+[1.920s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_pinger_bearing.py
+[1.921s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_pinger_bearing_s.c
+[1.921s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_pinger_estimate.py
+[1.921s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_pinger_estimate_s.c
+[1.921s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_target.py
+[1.922s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_target_array.py
+[1.922s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_target_array_s.c
+[1.922s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg/_target_s.c
+[1.922s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/auv_nav_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.923s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/auv_nav_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.923s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/auv_nav_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.923s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/ament_index/resource_index/rust_packages/auv_nav_msgs
+[1.924s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/rust/Cargo.toml
+[1.924s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/rust/build.rs
+[1.924s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/rust/src/lib.rs
+[1.924s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/rust/src/msg.rs
+[1.925s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/rust/src/msg/rmw.rs
+[1.925s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/Target.idl
+[1.925s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/TargetArray.idl
+[1.926s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/HydrophoneFrame.idl
+[1.926s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/PingerBearing.idl
+[1.926s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/PingerEstimate.idl
+[1.926s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/BallObservation.idl
+[1.926s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/BallObservationArray.idl
+[1.927s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/ManipulatorState.idl
+[1.927s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/Target.msg
+[1.927s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/TargetArray.msg
+[1.927s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/HydrophoneFrame.msg
+[1.928s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/PingerBearing.msg
+[1.928s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/PingerEstimate.msg
+[1.928s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/BallObservation.msg
+[1.928s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/BallObservationArray.msg
+[1.928s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/msg/ManipulatorState.msg
+[1.929s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/ament_index/resource_index/package_run_dependencies/auv_nav_msgs
+[1.929s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/ament_index/resource_index/parent_prefix_path/auv_nav_msgs
+[1.929s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/environment/ament_prefix_path.sh
+[1.930s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/environment/ament_prefix_path.dsv
+[1.930s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/environment/path.sh
+[1.930s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/environment/path.dsv
+[1.930s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/local_setup.bash
+[1.931s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/local_setup.sh
+[1.931s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/local_setup.zsh
+[1.931s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/local_setup.dsv
+[1.931s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/package.dsv
+[1.938s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/ament_index/resource_index/packages/auv_nav_msgs
+[1.938s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/rosidl_cmake-extras.cmake
+[1.938s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.938s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.938s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.939s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.939s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.939s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.940s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[1.940s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgsConfig.cmake
+[1.940s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgsConfig-version.cmake
+[1.941s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/package.xml
+[1.942s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib/libauv_nav_msgs__rosidl_generator_c.so
+[1.942s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib/libauv_nav_msgs__rosidl_typesupport_fastrtps_c.so
+[1.943s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib/libauv_nav_msgs__rosidl_typesupport_introspection_c.so
+[1.943s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib/libauv_nav_msgs__rosidl_typesupport_c.so
+[1.944s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib/libauv_nav_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.944s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib/libauv_nav_msgs__rosidl_typesupport_introspection_cpp.so
+[1.945s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib/libauv_nav_msgs__rosidl_typesupport_cpp.so
+[1.973s] Listing '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs'...
+[1.973s] Compiling '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/__init__.py'...
+[1.973s] Listing '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages/auv_nav_msgs/msg'...
+[1.977s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib/libauv_nav_msgs__rosidl_generator_py.so
+[1.977s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_generator_cExport.cmake
+[1.977s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_generator_cExport-release.cmake
+[1.978s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.978s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[1.978s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.978s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[1.978s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgs__rosidl_typesupport_cExport.cmake
+[1.978s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgs__rosidl_typesupport_cExport-release.cmake
+[1.978s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_generator_cppExport.cmake
+[1.979s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.979s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[1.979s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.979s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[1.979s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgs__rosidl_typesupport_cppExport.cmake
+[1.979s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/auv_nav_msgs__rosidl_typesupport_cppExport-release.cmake
+[1.979s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_generator_pyExport.cmake
+[1.979s] -- Up-to-date: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/share/auv_nav_msgs/cmake/export_auv_nav_msgs__rosidl_generator_pyExport-release.cmake
+[1.981s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs

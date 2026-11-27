@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/ball_observation__type_support.cpp.o"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/ball_observation__type_support.cpp.o.d"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/ball_observation_array__type_support.cpp.o"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/ball_observation_array__type_support.cpp.o.d"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/hydrophone_frame__type_support.cpp.o"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/hydrophone_frame__type_support.cpp.o.d"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/manipulator_state__type_support.cpp.o"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/manipulator_state__type_support.cpp.o.d"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/pinger_bearing__type_support.cpp.o"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/pinger_bearing__type_support.cpp.o.d"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/pinger_estimate__type_support.cpp.o"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/pinger_estimate__type_support.cpp.o.d"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/target__type_support.cpp.o"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/target__type_support.cpp.o.d"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/target_array__type_support.cpp.o"
+  "CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/target_array__type_support.cpp.o.d"
+  "libauv_nav_msgs__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libauv_nav_msgs__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/ball_observation__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/ball_observation_array__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/ball_observation__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/ball_observation_array__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/hydrophone_frame__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/manipulator_state__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/pinger_bearing__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/pinger_estimate__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/target__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/dds_fastrtps/target_array__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/hydrophone_frame__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/manipulator_state__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/pinger_bearing__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/pinger_estimate__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/target__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/auv_nav_msgs/msg/detail/target_array__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/auv_nav_msgs__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

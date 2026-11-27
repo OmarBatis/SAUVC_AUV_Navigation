@@ -1,0 +1,21 @@
+{
+  "tests_passed": 24,
+  "test_failures": 0,
+  "test_errors": 0,
+  "actual_torchscript_pipeline_inference": "passed; a uniform image is an inference smoke test, not an accuracy evaluation",
+  "smoke_test_detections": 0,
+  "model_names": {
+    "0": "Flare",
+    "1": "Gate",
+    "2": "Drum"
+  },
+  "parsed_python_files": 28,
+  "shell_syntax": "passed",
+  "package_xml": "parsed",
+  "original_source_integrity": "70 of 76 originals unchanged; remaining 6 are detector files or model references",
+  "runtime_ros_gazebo_tested": false,
+  "real_pool_accuracy_measured": false,
+  "controller_permissions": "source files now 0755; build script repairs execute bits after extraction",
+  "symlink_permission_reproduction": "passed: non-executable source reproduced the failure; chmod made its installed symlink executable and runnable",
+  "post_build_executable_check": "build script checks installed controller and teleop paths"
+}

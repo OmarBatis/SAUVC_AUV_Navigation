@@ -1,0 +1,32 @@
+YOLO boxes per visible task object, seeds [201, 202, 203] (>= 90 % in view, not occluded, >= 10 px tall)
+object                   clear            pool          turbid             dim
+blue_drum         149/188  79%      4/639   1%      0/188   0%      0/188   0%
+blue_flare        312/377  83%   186/1131  16%      1/377   0%      5/377   1%
+orange_flare      224/241  93%    435/723  60%     87/241  36%    124/241  51%
+red_drum          480/494  97%  1278/1756  73%    118/494  24%    326/494  66%
+red_flare         285/300  95%    375/900  42%     60/300  20%     64/300  21%
+yellow_flare      332/373  89%   517/1119  46%     58/373  16%    128/373  34%
+in water by distance
+object                     0-2             2-4             4-6              6+
+blue_drum           0/130   0%      0/280   0%      0/315   0%      4/290   1%
+blue_flare         48/190  25%     81/320  25%     38/210  18%    25/1165   2%
+orange_flare      130/130 100%    264/265 100%    136/160  85%    116/650  18%
+red_drum          263/380  69%    494/705  70%    491/760  65%    474/899  53%
+red_flare         197/220  90%    225/315  71%     57/200  28%     20/765   3%
+yellow_flare      179/200  90%    322/410  79%    105/235  45%    97/1020  10%
+YOLO boxes per visible task object, seeds [204] (>= 90 % in view, not occluded, >= 10 px tall)
+object                   clear            pool          turbid             dim
+blue_drum           52/62  84%      7/199   4%       0/62   0%       0/62   0%
+blue_flare         82/107  77%     60/321  19%      0/107   0%      1/107   1%
+orange_flare       96/106  91%    119/318  37%     19/106  18%     29/106  27%
+red_drum          155/162  96%    443/570  78%     39/162  24%    110/162  68%
+red_flare           45/50  90%     91/150  61%      18/50  36%      16/50  32%
+yellow_flare       94/103  91%    165/309  53%     17/103  17%     30/103  29%
+in water by distance
+object                     0-2             2-4             4-6              6+
+blue_drum            0/55   0%       1/90   1%      3/115   3%       3/63   5%
+blue_flare          12/60  20%     26/130  20%     15/110  14%      8/235   3%
+orange_flare        25/25 100%      60/60 100%      30/35  86%     52/410  13%
+red_drum          120/155  77%    145/215  67%    158/250  63%    169/274  62%
+red_flare           61/65  94%      50/95  53%       6/25  24%       8/65  12%
+yellow_flare        59/70  84%     82/105  78%     47/105  45%     24/235  10%

@@ -1,0 +1,273 @@
+[0.029s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_gz_plugins -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins
+[0.247s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.247s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.247s] -- Looking for gz-sim8 -- found version 8.15.0
+[0.248s] -- Searching for dependencies of gz-sim8
+[0.248s] -- Looking for sdformat14 -- found version 14.9.0
+[0.248s] -- Searching for dependencies of sdformat14
+[0.248s] -- Checking for module 'tinyxml2'
+[0.248s] --   Found tinyxml2, version 9.0.0
+[0.249s] -- Looking for gz-math7 -- found version 7.6.0
+[0.249s] -- Searching for dependencies of gz-math7
+[0.250s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.250s] -- Searching for dependencies of gz-utils2
+[0.250s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.250s] -- Searching for dependencies of gz-utils2
+[0.250s] -- Searching for <gz-utils2> component [cli]
+[0.250s] -- Looking for gz-utils2-cli -- found version 2.2.1
+[0.250s] -- Searching for dependencies of gz-utils2-cli
+[0.251s] -- Looking for gz-plugin2 -- found version 2.0.4
+[0.251s] -- Searching for dependencies of gz-plugin2
+[0.251s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.251s] -- Searching for <gz-plugin2> component [loader]
+[0.251s] -- Looking for gz-plugin2-loader -- found version 2.0.4
+[0.252s] -- Searching for dependencies of gz-plugin2-loader
+[0.252s] -- Searching for <gz-plugin2> component [register]
+[0.252s] -- Looking for gz-plugin2-register -- found version 2.0.4
+[0.252s] -- Searching for dependencies of gz-plugin2-register
+[0.252s] -- Looking for gz-transport13 -- found version 13.6.0
+[0.252s] -- Searching for dependencies of gz-transport13
+[4.063s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[4.066s] -- Checking for module 'libzmq >= 4'
+[4.073s] --   Found libzmq , version 4.3.4
+[4.093s] -- Checking for module 'uuid'
+[4.100s] --   Found uuid, version 2.37.2
+[4.118s] -- Looking for gz-utils2 -- found version 2.2.1
+[4.118s] -- Looking for gz-msgs10 -- found version 10.4.0
+[4.118s] -- Searching for dependencies of gz-msgs10
+[5.699s] -- Looking for gz-utils2 -- found version 2.2.1
+[5.699s] -- Looking for gz-math7 -- found version 7.6.0
+[5.705s] -- Searching for <gz-transport13> component [log]
+[5.705s] -- Looking for gz-transport13-log -- found version 13.6.0
+[5.705s] -- Searching for dependencies of gz-transport13-log
+[5.706s] -- Searching for <gz-transport13> component [parameters]
+[5.706s] -- Looking for gz-transport13-parameters -- found version 13.6.0
+[5.707s] -- Searching for dependencies of gz-transport13-parameters
+[5.708s] -- Looking for gz-msgs10 -- found version 10.4.0
+[5.708s] -- Looking for gz-common5 -- found version 5.8.0
+[5.709s] -- Searching for dependencies of gz-common5
+[5.709s] -- Looking for gz-utils2 -- found version 2.2.1
+[5.709s] -- Looking for dlfcn.h - found
+[5.709s] -- Looking for libdl - found
+[5.715s] -- Searching for <gz-common5> component [av]
+[5.715s] -- Looking for gz-common5-av -- found version 5.8.0
+[5.715s] -- Searching for dependencies of gz-common5-av
+[5.719s] -- Checking for module 'libswscale'
+[5.726s] --   Found libswscale, version 5.9.100
+[5.747s] -- Checking for module 'libavdevice >= 56.4.100'
+[5.754s] --   Found libavdevice , version 58.13.100
+[5.778s] -- Checking for module 'libavformat'
+[5.785s] --   Found libavformat, version 58.76.100
+[5.808s] -- Checking for module 'libavcodec'
+[5.815s] --   Found libavcodec, version 58.134.100
+[5.837s] -- Checking for module 'libavutil'
+[5.845s] --   Found libavutil, version 56.70.100
+[5.865s] -- Searching for <gz-common5> component [events]
+[5.865s] -- Looking for gz-common5-events -- found version 5.8.0
+[5.865s] -- Searching for dependencies of gz-common5-events
+[5.866s] -- Looking for gz-math7 -- found version 7.6.0
+[5.866s] -- Searching for <gz-common5> component [graphics]
+[5.866s] -- Looking for gz-common5-graphics -- found version 5.8.0
+[5.867s] -- Searching for dependencies of gz-common5-graphics
+[5.867s] -- Looking for gz-math7 -- found version 7.6.0
+[5.870s] -- Searching for <gz-common5> component [io]
+[5.870s] -- Looking for gz-common5-io -- found version 5.8.0
+[5.871s] -- Searching for dependencies of gz-common5-io
+[5.871s] -- Searching for <gz-common5> component [profiler]
+[5.871s] -- Looking for gz-common5-profiler -- found version 5.8.0
+[5.872s] -- Searching for dependencies of gz-common5-profiler
+[5.873s] -- Looking for gz-fuel_tools9 -- found version 9.1.1
+[5.873s] -- Searching for dependencies of gz-fuel_tools9
+[7.826s] -- Checking for module 'jsoncpp'
+[7.834s] --   Found jsoncpp, version 1.9.5
+[7.856s] -- Checking for module 'libzip'
+[7.863s] --   Found libzip, version 1.7.3
+[7.884s] -- Looking for gz-utils2 -- found version 2.2.1
+[7.884s] -- Looking for gz-common5 -- found version 5.8.0
+[7.884s] -- Searching for dependencies of gz-common5
+[7.885s] -- Looking for gz-utils2 -- found version 2.2.1
+[7.885s] -- Looking for dlfcn.h - found
+[7.885s] -- Looking for libdl - found
+[7.890s] -- Searching for <gz-common5> component [testing]
+[7.891s] -- Looking for gz-common5-testing -- found version 5.8.0
+[7.891s] -- Searching for dependencies of gz-common5-testing
+[7.892s] -- Looking for gz-math7 -- found version 7.6.0
+[7.893s] -- Looking for gz-msgs10 -- found version 10.4.0
+[7.894s] -- Looking for gz-gui8 -- found version 8.4.0
+[7.894s] -- Searching for dependencies of gz-gui8
+[9.671s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.671s] -- Looking for gz-math7 -- found version 7.6.0
+[9.671s] -- Looking for gz-common5 -- found version 5.8.0
+[9.671s] -- Looking for gz-plugin2 -- found version 2.0.4
+[9.672s] -- Looking for gz-transport13 -- found version 13.6.0
+[9.672s] -- Looking for gz-rendering8 -- found version 8.2.3
+[9.673s] -- Searching for dependencies of gz-rendering8
+[9.673s] -- Looking for gz-math7 -- found version 7.6.0
+[9.673s] -- Searching for dependencies of gz-math7
+[9.674s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.674s] -- Searching for <gz-math7> component [eigen3]
+[9.674s] -- Looking for gz-math7-eigen3 -- found version 7.6.0
+[9.675s] -- Searching for dependencies of gz-math7-eigen3
+[9.676s] -- Looking for gz-common5 -- found version 5.8.0
+[9.676s] -- Searching for dependencies of gz-common5
+[9.677s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.677s] -- Looking for dlfcn.h - found
+[9.677s] -- Looking for libdl - found
+[9.682s] -- Searching for <gz-common5> component [graphics]
+[9.683s] -- Searching for <gz-common5> component [events]
+[9.683s] -- Searching for <gz-common5> component [geospatial]
+[9.683s] -- Looking for gz-common5-geospatial -- found version 5.8.0
+[9.684s] -- Searching for dependencies of gz-common5-geospatial
+[9.684s] -- Looking for gz-math7 -- found version 7.6.0
+[9.684s] -- Looking for gz-common5 -- found version 5.8.0
+[9.685s] -- Looking for gz-plugin2 -- found version 2.0.4
+[9.685s] -- Searching for dependencies of gz-plugin2
+[9.686s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.686s] -- Searching for <gz-plugin2> component [all]
+[9.686s] -- Looking for all libraries of gz-plugin2 -- found version 2.0.4
+[9.687s] -- Looking for gz-plugin2 -- found version 2.0.4
+[9.688s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.734s] -- Looking for gz-msgs10 -- found version 10.4.0
+[9.840s] -- Looking for gz-physics7 -- found version 7.8.0
+[9.841s] -- Searching for dependencies of gz-physics7
+[9.841s] -- Looking for gz-common5 -- found version 5.8.0
+[9.841s] -- Looking for gz-math7 -- found version 7.6.0
+[9.842s] -- Looking for gz-plugin2 -- found version 2.0.4
+[9.842s] -- Looking for gz-utils2 -- found version 2.2.1
+[9.843s] -- Searching for <gz-physics7> component [heightmap]
+[9.843s] -- Looking for gz-physics7-heightmap -- found version 7.8.0
+[9.844s] -- Searching for dependencies of gz-physics7-heightmap
+[9.844s] -- Looking for gz-common5 -- found version 5.8.0
+[9.845s] -- Searching for <gz-physics7> component [mesh]
+[9.845s] -- Looking for gz-physics7-mesh -- found version 7.8.0
+[9.846s] -- Searching for dependencies of gz-physics7-mesh
+[9.846s] -- Looking for gz-common5 -- found version 5.8.0
+[9.846s] -- Searching for <gz-physics7> component [sdf]
+[9.847s] -- Looking for gz-physics7-sdf -- found version 7.8.0
+[9.847s] -- Searching for dependencies of gz-physics7-sdf
+[9.847s] -- Looking for sdformat14 -- found version 14.9.0
+[9.848s] -- Looking for gz-sensors8 -- found version 8.2.2
+[9.848s] -- Searching for dependencies of gz-sensors8
+[11.333s] -- Looking for gz-math7 -- found version 7.6.0
+[11.333s] -- Looking for gz-common5 -- found version 5.8.0
+[11.333s] -- Looking for gz-transport13 -- found version 13.6.0
+[11.333s] -- Looking for gz-rendering8 -- found version 8.2.3
+[11.334s] -- Looking for gz-msgs10 -- found version 10.4.0
+[11.334s] -- Looking for sdformat14 -- found version 14.9.0
+[11.335s] -- Searching for <gz-sensors8> component [air_pressure]
+[11.335s] -- Looking for gz-sensors8-air_pressure -- found version 8.2.2
+[11.336s] -- Searching for dependencies of gz-sensors8-air_pressure
+[11.336s] -- Searching for <gz-sensors8> component [air_speed]
+[11.336s] -- Looking for gz-sensors8-air_speed -- found version 8.2.2
+[11.337s] -- Searching for dependencies of gz-sensors8-air_speed
+[11.337s] -- Searching for <gz-sensors8> component [altimeter]
+[11.338s] -- Looking for gz-sensors8-altimeter -- found version 8.2.2
+[11.338s] -- Searching for dependencies of gz-sensors8-altimeter
+[11.338s] -- Searching for <gz-sensors8> component [imu]
+[11.339s] -- Looking for gz-sensors8-imu -- found version 8.2.2
+[11.339s] -- Searching for dependencies of gz-sensors8-imu
+[11.339s] -- Searching for <gz-sensors8> component [force_torque]
+[11.340s] -- Looking for gz-sensors8-force_torque -- found version 8.2.2
+[11.340s] -- Searching for dependencies of gz-sensors8-force_torque
+[11.341s] -- Searching for <gz-sensors8> component [logical_camera]
+[11.341s] -- Looking for gz-sensors8-logical_camera -- found version 8.2.2
+[11.342s] -- Searching for dependencies of gz-sensors8-logical_camera
+[11.342s] -- Searching for <gz-sensors8> component [magnetometer]
+[11.343s] -- Looking for gz-sensors8-magnetometer -- found version 8.2.2
+[11.343s] -- Searching for dependencies of gz-sensors8-magnetometer
+[11.343s] -- Searching for <gz-sensors8> component [navsat]
+[11.344s] -- Looking for gz-sensors8-navsat -- found version 8.2.2
+[11.344s] -- Searching for dependencies of gz-sensors8-navsat
+[11.345s] -- Searching for <gz-sensors8> component [dvl]
+[11.345s] -- Looking for gz-sensors8-dvl -- found version 8.2.2
+[11.345s] -- Searching for dependencies of gz-sensors8-dvl
+[11.345s] -- Looking for gz-sensors8 -- found version 8.2.2
+[11.346s] -- Searching for dependencies of gz-sensors8
+[13.032s] -- Looking for gz-math7 -- found version 7.6.0
+[13.032s] -- Looking for gz-common5 -- found version 5.8.0
+[13.033s] -- Looking for gz-transport13 -- found version 13.6.0
+[13.033s] -- Looking for gz-rendering8 -- found version 8.2.3
+[13.033s] -- Looking for gz-msgs10 -- found version 10.4.0
+[13.034s] -- Looking for sdformat14 -- found version 14.9.0
+[13.034s] -- Searching for <gz-sensors8> component [rendering]
+[13.034s] -- Looking for gz-sensors8-rendering -- found version 8.2.2
+[13.035s] -- Searching for dependencies of gz-sensors8-rendering
+[13.036s] -- Searching for <gz-sensors8> component [rendering]
+[13.036s] -- Searching for <gz-sensors8> component [lidar]
+[13.036s] -- Looking for gz-sensors8-lidar -- found version 8.2.2
+[13.037s] -- Searching for dependencies of gz-sensors8-lidar
+[13.037s] -- Looking for gz-sensors8 -- found version 8.2.2
+[13.038s] -- Searching for <gz-sensors8> component [gpu_lidar]
+[13.038s] -- Looking for gz-sensors8-gpu_lidar -- found version 8.2.2
+[13.038s] -- Searching for dependencies of gz-sensors8-gpu_lidar
+[13.039s] -- Looking for gz-sensors8 -- found version 8.2.2
+[13.039s] -- Searching for <gz-sensors8> component [camera]
+[13.039s] -- Looking for gz-sensors8-camera -- found version 8.2.2
+[13.040s] -- Searching for dependencies of gz-sensors8-camera
+[13.040s] -- Looking for gz-sensors8 -- found version 8.2.2
+[13.041s] -- Searching for <gz-sensors8> component [boundingbox_camera]
+[13.041s] -- Looking for gz-sensors8-boundingbox_camera -- found version 8.2.2
+[13.041s] -- Searching for dependencies of gz-sensors8-boundingbox_camera
+[13.042s] -- Searching for <gz-sensors8> component [segmentation_camera]
+[13.042s] -- Looking for gz-sensors8-segmentation_camera -- found version 8.2.2
+[13.043s] -- Searching for dependencies of gz-sensors8-segmentation_camera
+[13.043s] -- Searching for <gz-sensors8> component [depth_camera]
+[13.044s] -- Looking for gz-sensors8-depth_camera -- found version 8.2.2
+[13.044s] -- Searching for dependencies of gz-sensors8-depth_camera
+[13.044s] -- Looking for gz-sensors8 -- found version 8.2.2
+[13.045s] -- Searching for <gz-sensors8> component [rgbd_camera]
+[13.045s] -- Looking for gz-sensors8-rgbd_camera -- found version 8.2.2
+[13.045s] -- Searching for dependencies of gz-sensors8-rgbd_camera
+[13.046s] -- Looking for gz-sensors8 -- found version 8.2.2
+[13.046s] -- Searching for <gz-sensors8> component [thermal_camera]
+[13.047s] -- Looking for gz-sensors8-thermal_camera -- found version 8.2.2
+[13.047s] -- Searching for dependencies of gz-sensors8-thermal_camera
+[13.047s] -- Looking for gz-sensors8 -- found version 8.2.2
+[13.048s] -- Searching for <gz-sensors8> component [wide_angle_camera]
+[13.048s] -- Looking for gz-sensors8-wide_angle_camera -- found version 8.2.2
+[13.049s] -- Searching for dependencies of gz-sensors8-wide_angle_camera
+[13.050s] -- Looking for gz-rendering8 -- found version 8.2.3
+[13.050s] -- Looking for gz-math7 -- found version 7.6.0
+[13.050s] -- Looking for gz-utils2 -- found version 2.2.1
+[14.671s] -- Looking for gz-plugin2 -- found version 2.0.4
+[14.671s] -- Looking for gz-transport13 -- found version 13.6.0
+[14.671s] -- Looking for gz-msgs10 -- found version 10.4.0
+[14.715s] -- Configuring done
+[14.734s] -- Generating done
+[14.739s] -- Build files have been written to: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins
+[14.747s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_gz_plugins -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins
+[14.748s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins -- -j12 -l12
+[14.773s] [35m[1mConsolidate compiler generated dependencies of target SauvcHydrodynamicBody[0m
+[14.774s] [35m[1mConsolidate compiler generated dependencies of target SauvcWorldMonitor[0m
+[14.776s] [35m[1mConsolidate compiler generated dependencies of target SauvcJointStateRate[0m
+[14.776s] [35m[1mConsolidate compiler generated dependencies of target SauvcCagingGripper[0m
+[14.786s] [ 25%] Built target SauvcHydrodynamicBody
+[14.786s] [ 50%] Built target SauvcWorldMonitor
+[14.787s] [ 75%] Built target SauvcCagingGripper
+[14.787s] [100%] Built target SauvcJointStateRate
+[14.793s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins -- -j12 -l12
+[14.795s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins
+[14.799s] -- Install configuration: "Release"
+[14.799s] -- Execute custom install script
+[14.800s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/lib/auv_gz_plugins/libSauvcHydrodynamicBody.so
+[14.800s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/lib/auv_gz_plugins/libSauvcCagingGripper.so
+[14.800s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/lib/auv_gz_plugins/libSauvcWorldMonitor.so
+[14.800s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/lib/auv_gz_plugins/libSauvcJointStateRate.so
+[14.800s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/environment/auv_gz_plugins.dsv
+[14.800s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/environment/auv_gz_plugins.sh
+[14.800s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/ament_index/resource_index/package_run_dependencies/auv_gz_plugins
+[14.800s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/ament_index/resource_index/parent_prefix_path/auv_gz_plugins
+[14.801s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/environment/ament_prefix_path.sh
+[14.801s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/environment/ament_prefix_path.dsv
+[14.801s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/environment/path.sh
+[14.801s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/environment/path.dsv
+[14.801s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/local_setup.bash
+[14.801s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/local_setup.sh
+[14.801s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/local_setup.zsh
+[14.801s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/local_setup.dsv
+[14.801s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/package.dsv
+[14.807s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/ament_index/resource_index/packages/auv_gz_plugins
+[14.807s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/cmake/auv_gz_pluginsConfig.cmake
+[14.807s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/cmake/auv_gz_pluginsConfig-version.cmake
+[14.807s] -- Up-to-date symlink: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_gz_plugins/share/auv_gz_plugins/package.xml
+[14.809s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_gz_plugins

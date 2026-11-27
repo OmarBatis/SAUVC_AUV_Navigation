@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from auv_nav_msgs/msg/HydrophoneFrame.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module auv_nav_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Channel-major, synchronized float PCM. No source ID or ground-truth location.")
+    struct HydrophoneFrame {
+      std_msgs::msg::Header header;
+
+      float sample_rate;
+
+      uint16 channels;
+
+      uint32 samples_per_channel;
+
+      sequence<float> samples;
+    };
+  };
+};

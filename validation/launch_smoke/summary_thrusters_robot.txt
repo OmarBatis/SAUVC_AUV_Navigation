@@ -1,0 +1,26 @@
+thrusters: 21 nodes, 89 topics
+/thrusters/pulses 13.616
+/thrusters/status 11.729
+/hardware/status 10.430
+/cmd_vel_ramped 11.089
+robot_dry_run: 13 nodes, 71 topics
+/hardware/status 49.718
+/mission/status 9.970
+== errors in robot_dry_run.log:
+      1 [visual_estimator-12] Traceback (most recent call last):
+      1 [thruster_manager-2] Traceback (most recent call last):
+      1 [three_camera_detector-4] Traceback (most recent call last):
+      1 [task_perception-10] Traceback (most recent call last):
+      1 [metric_localizer-5] Traceback (most recent call last):
+      1 [manipulator_supervisor-8] Traceback (most recent call last):
+      1 [floor_plane_prior-3] Traceback (most recent call last):
+      1 [comms_receiver-11] Traceback (most recent call last):
+== errors in thrusters.log:
+      1 [water_effects-17] Traceback (most recent call last):
+      1 [visual_estimator-20] Traceback (most recent call last):
+      1 [thruster_manager-21] Traceback (most recent call last):
+      1 [three_camera_detector-6] Traceback (most recent call last):
+      1 [metric_localizer-7] Traceback (most recent call last):
+      1 [ERROR] [water_effects-18]: process has died [pid 6404, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_up --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_fh8_wjnk --params-file /tmp/launch_params_2_bqms98'].
+      1 [ERROR] [water_effects-17]: process has died [pid 6402, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_back --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_jm1li9kg --params-file /tmp/launch_params__ya7y196'].
+      1 [ERROR] [water_effects-16]: process has died [pid 6399, exit code -2, cmd '/home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/lib/auv_autonomy/water_effects --ros-args -r __node:=water_effects_down --params-file /home/claude/work/dev/SAUVC_AUV_Navigation/install/auv_autonomy/share/auv_autonomy/config/cameras.yaml --params-file /tmp/launch_params_036q6hu2 --params-file /tmp/launch_params_uzhb_kel'].

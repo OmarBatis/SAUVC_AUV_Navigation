@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>xyz_octagon_1_line_assembly</name>
+  <version>4.0.0</version>
+  <description>XYZ Octagon AUV: Onshape URDF export (CAD meshes), the merged simulation body mesh
+    (meshes/sim) and the CAD-derived geometry used by the SAUVC simulator and vehicle software.</description>
+  <maintainer email="team@example.com">AUV Team</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

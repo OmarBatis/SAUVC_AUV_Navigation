@@ -1,0 +1,251 @@
+# SAUVC AUV Navigation — v4.0: XYZ Octagon in the SAUVC 2027 pool
+
+ROS 2 Humble + Gazebo Harmonic workspace for the team's **XYZ Octagon** AUV
+(eight thrusters, full 6-DOF control) at **SAUVC 2027** (rulebook v2027.4.1):
+
+* **robot** — the Onshape export as a ROS 2 package (`xyz_octagon_1_line_assembly`), a
+  merged simulation body, CAD-derived thruster / winch / camera geometry, `base_link` with
+  X forward at the dome end;
+* **competition pool** — 50 × 25 m, 1.28 m → 2.0 m slope, lanes, starting zone, gate line,
+  flare band, mat and Surfacing Square from Figure 5; randomized rule-sized props;
+* **mechanisms** — two piezo hydrophones (time difference → cone → pinger-drum
+  association), a green top-side lamp for the flare order (ON = 1, OFF = 0, camera
+  receiver, Arduino lamp firmware), and the magnet + rope + NEMA-17 winch for the ball
+  (drop and pickup from the rim-viewing height, hall-sensor feedback, STM32 hub firmware);
+* **mission** — gate → pinger drum drop → zone exit → reacquisition → flares in the
+  decoded order → Surfacing Square, with sensed completion evidence, retries and
+  fallbacks (`task_order:=flares_first` swaps the middle blocks);
+* **verification without a simulator** — `scripts/headless_mission.py` runs the real
+  mission FSM, acoustics and lamp decoder through randomized 2027 layouts.
+
+**Start here: [docs/XYZ_OCTAGON_V4.md](docs/XYZ_OCTAGON_V4.md)** (what changed, assumptions
+to measure, first steps). Earlier notes below describe the shared tooling (perception,
+localization, planner, referee) that v4.0 keeps.
+
+**Status:** developed and tested on the host only: unit / contract / firmware tests,
+structural checks and headless mission runs (`docs/VALIDATION.md`). The Gazebo build and
+launch of v4.0 were not executed in the development environment, and nothing has run on
+the real vehicle, its electronics or in a pool. Mass, inertia, thrust curve and sensor
+mounts are placeholders until measured.
+
+## 1. Install (Ubuntu 22.04 / WSL2, ROS 2 Humble, Gazebo Harmonic)
+
+Extract into a NEW folder and make sure no older SAUVC workspace is sourced (an old
+`source .../install/setup.bash` line in `~/.bashrc` hides this version's packages):
+
+```bash
+grep -n "SAUVC_AUV_Navigation" ~/.bashrc          # comment out lines that source an OLD workspace, then open a new terminal
+mkdir -p ~/SAUVC_AUV_Navigation_v4.0 && cd ~/SAUVC_AUV_Navigation_v4.0
+unzip /mnt/c/Users/*/Downloads/SAUVC_AUV_Navigation_v4.0.zip
+cd SAUVC_AUV_Navigation
+bash scripts/build_autonomy.sh      # colcon build (all packages); ends with "Built."
+#   if it reports missing Python dependencies:  bash scripts/setup_autonomy.sh  and build again
+bash scripts/test_autonomy.sh       # optional: unit/contract tests, structural checks, firmware host tests
+```
+
+Install v4.0 into a NEW folder (robot, pool, launch files and package versions changed; do
+not unzip it over a v3.1.2 extraction), then build. The new robot description package
+`xyz_octagon_1_line_assembly` is built with the rest of the workspace.
+
+Run (one launch at a time; `run_autonomy.sh` sources ROS, the Python environment and
+this workspace, then calls `ros2 launch auv_bringup simulation.launch.py` with your arguments):
+
+```bash
+bash scripts/run_autonomy.sh suite:=low_cost seed:=1007 camera_profile:=ci
+```
+
+This opens Gazebo, RViz, and three front, rear and down camera windows. Each box
+shows the YOLO shape, the confirmed colour when applicable, and the YOLO
+confidence. The camera panels in RViz show the same annotated images. Use
+`detector_windows:=false` for the RViz panels alone.
+The terminal reports `robot=XYZ Octagon mesh=octagon_body.dae pool=SAUVC 2027`. The front preview is named
+`Front camera - YOLO + colour`. A new detection can show `checking colour`
+while the viewer waits for two agreeing observations.
+
+`setup_autonomy.sh` does not reinstall ROS or Gazebo; it needs the OSRF apt
+repository (for `libgz-sim8-dev`) and, for the default bridge,
+`ros-humble-ros-gzharmonic`. Without ros_gz, add `bridge:=python`.
+
+Troubleshooting:
+
+| Message | Cause → fix |
+|---|---|
+| `Package 'auv_bringup' not found` | an older workspace is sourced, or this one is not built → steps above; use `scripts/run_autonomy.sh` |
+| `Could not load the Qt platform plugin "xcb" in ".../cv2/qt/plugins"`, Gazebo aborts | fixed in v3.1 (the launch no longer imports OpenCV and removes its Qt path); with an older copy: `headless:=true` |
+| Gazebo segfaults inside the WSL graphics driver | `graphics:=auto` selects software rendering on WSL. Use `camera_profile:=ci` to reduce the rendering load. |
+| `A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy` | warning from the system SciPy next to a newer pip NumPy; harmless |
+| very slow simulation | `camera_profile:=ci headless:=true` |
+| `XYZ Octagon robot or body mesh missing from the install` | rebuild this workspace (`bash scripts/build_autonomy.sh`); the mesh is regenerated by `scripts/build_octagon_sim_mesh.py` |
+
+## 2. Simulation
+
+One launch at a time (each starts its own Gazebo and the whole vehicle stack). In a terminal
+where `source /opt/ros/humble/setup.bash && source install/setup.bash` was run - or replace
+`ros2 launch auv_bringup simulation.launch.py` by `bash scripts/run_autonomy.sh`:
+
+```bash
+ros2 launch auv_bringup simulation.launch.py                         # full competition attempt, random layout
+ros2 launch auv_bringup simulation.launch.py seed:=1007              # reproducible layout + water + IMU + start
+ros2 launch auv_bringup simulation.launch.py mode:=qualification
+ros2 launch auv_bringup simulation.launch.py mode:=navigation        # navigation demo, no physical task claims
+ros2 launch auv_bringup simulation.launch.py suite:=low_cost         # recommended low-cost sensor suite
+```
+
+Module test modes: `mode:=perception` (all sensors, detector, colour, ranging,
+map, pinger bearings with the vehicle parked), `mode:=localization pattern:=lawnmower`
+(scripted motion, VO error vs truth on `/evaluation/localization`),
+`mode:=thrusters` (full mission + thruster allocation + STM32 firmware model in
+loopback). Useful options (any `auv_autonomy` simulation argument passes through):
+
+| Option | Default | Meaning |
+|---|---|---|
+| `seed:=23` | random | layout, water, light, IMU errors and start heading |
+| `water:=pool \| turbid \| dim \| clear` | pool | camera water/light model (clear = Gazebo render as in v3.0) |
+| `imu_model:=ahrs \| poor \| perfect` | ahrs | AHRS heading drift (±0.35°/min nominal) |
+| `start_yaw_error_deg:=3` | 3 | hand placement in the start zone |
+| `suite:=reference \| low_cost` | reference | with / without scanning sonar and bottom sonars |
+| `headless:=true` | false | no GUI / RViz |
+| `graphics:=auto \| software \| native` | auto | Mesa CPU rendering on WSL in auto mode |
+| `detector_windows:=false` | true | close the three standalone camera windows while keeping the RViz panels |
+| `camera_profile:=ci` | default | 400×300 cameras, lower rates (slow or software-rendered machines) |
+| `bridge:=python` | ros_gz | pure-Python Gazebo bridge |
+| `autostart:=false` | true | wait for `/mission/start` |
+| `flare_order:=R-B-Y` | random | order the SIMULATED top-side team transmits after Navigation |
+| `comms_mode:=manual` | auto | YOU switch the lamp: the vehicle waits for it before the flares (see below) |
+| `comms_link:=light \| acoustic` | light | flare order over the green lamp (camera) or the v3 acoustic modem |
+| `team_delay:=10` | 10 | seconds after the referee's Navigation event before the lamp starts |
+| `task_order:=drums_first \| flares_first` | drums_first | order of the drum and flare blocks |
+| `front_tilt:=0.0` | 0.0 | front camera tilt on the SG90 holder [rad, + = down] |
+
+Gate on competition day: before the attempt, read the gate's sideways offset from the starting
+zone off the deck and put it in `arena_gate_hint_y` (`src/auv_autonomy/config/autonomy.yaml`,
+metres, + toward the qualification end): the vehicle then dashes straight at the gate instead of
+sweeping for it. Left at 0 it searches straight ahead, then sideways (see docs/XYZ_OCTAGON_V4.md).
+
+Sending the flare order yourself (as the team does at the competition): launch with the
+judges' order and manual lamp, then, when the vehicle is waiting before the flares
+(`LISTEN_ORDER` in `/mission/fsm`), switch the lamp from a second terminal:
+
+```bash
+bash scripts/run_autonomy.sh seed:=7 camera_profile:=ci comms_mode:=manual flare_order:=R-B-Y
+ros2 run auv_autonomy send_flare_order R-B-Y        # second terminal (source ROS + install first)
+```
+
+Stress options: `fault_camera:=down fault_drop:=0.25` (or `fault_delay`,
+`fault_outage_start/duration`), `acoustic_interference_hz:=44000
+acoustic_interference_level:=0.5`, `acoustic_dropout:=0.4`, `fault_gripper:=true`,
+`extra_obstacle:=true`, `floor_texture:=plain`.
+
+Second terminal:
+
+```bash
+ros2 service call /mission/start std_srvs/srv/Trigger "{}"
+ros2 service call /mission/abort std_srvs/srv/Trigger "{}"      # surface now (qualification: hold)
+ros2 service call /mission/reset std_srvs/srv/Trigger "{}"      # fresh attempt
+ros2 topic pub --once /mission/estop std_msgs/msg/Bool "{data: true}"
+ros2 topic echo /mission/fsm          # transitions with their evidence
+ros2 topic echo /planner/events       # holds with the limiting obstacle
+```
+
+The live overlays are available on `/perception/detection_image/{front,back,down}`.
+Their update rate follows the shared YOLO inference budget. RViz also provides an
+optional `Up camera (raw)` display for the surfacing camera.
+
+For a separate raw or task-perception view, use `rqt_image_view`
+(`sudo apt install ros-humble-rqt-image-view` if needed).
+
+```bash
+ros2 run rqt_image_view rqt_image_view /front_camera/image_raw          # what the vehicle sees (also down/back/up)
+ros2 run rqt_image_view rqt_image_view /perception/detection_image/front
+ros2 run rqt_image_view rqt_image_view /perception/task_image/down      # golf balls, drums from above, claw aim, square
+```
+
+`/front_camera/image_render` is the Gazebo render before the camera water model.
+On a ROS graph with the automatic viewer disabled, `ros2 run auv_autonomy detection_viewer --window`
+opens the three previews. Press Q or Escape in a preview to close its windows.
+
+Colour after YOLO (`colour_method:=water_contrast`, the default; `hue_ranges` = v3.1): each box
+is compared with the water beside it and coloured only when the evidence is clear, otherwise
+`unknown` with the reason (`ros2 topic echo /perception/colours`). On 8776 held-out simulator
+boxes: 84 % right, 16 % unknown, 0.08 % wrong; the v3.1 method gave 8.7 % wrong
+(docs/VALIDATION.md §4.4). The shipped model is fitted on SIMULATOR views: before trusting it in
+a real pool, refit and check it (docs/CALIBRATION.md §4) and pass `colour_model:=/path/model.json`.
+In simulated water, a white-balanced second YOLO pass can recover a blue flare
+when the front or rear frame has no coloured flare proposal. It publishes that
+box after the colour classifier confirms blue on two distinct source frames.
+`recover_blue_flares:=false` disables the additional pass.
+The same classifier runs in `scripts/detect_shapes.py` for recorded clips and
+accepts `--colour-model /path/model.json` for a pool-specific calibration.
+
+## 3. Real vehicle
+
+```bash
+ros2 launch auv_bringup robot.launch.py mode:=sensors imu_launch:=<AHRS launch>   # drivers only
+ros2 launch auv_bringup robot.launch.py mode:=thrusters hub_port:=/dev/ttyACM0    # thruster bench
+ros2 launch auv_bringup robot.launch.py profile:=qualification                    # autonomy
+ros2 service call /hardware/arm std_srvs/srv/SetBool "{data: true}"
+ros2 service call /mission/start std_srvs/srv/Trigger "{}"
+```
+
+Procedure, calibrations and safety tests: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+Hardware without a vehicle: `hub_port:=loopback` + `python3 scripts/check_thruster_chain.py`.
+
+## 4. Evaluate
+
+```bash
+# 20 randomized attempts with the recommended low-cost sensor suite (add --camera-profile ci --bridge python on slow machines)
+python3 scripts/run_missions.py --scenarios low_cost_suite --seeds 20 --start-seed 1000 --out ~/sauvc_eval
+# stress scenarios on the same suite, and the reference suite (scanning + bottom sonar) for comparison
+python3 scripts/run_missions.py --seeds 1 --start-seed 2000 --out ~/sauvc_stress \
+    --scenarios turbid_water,dim_light,poor_imu,camera_outage,acoustic_interference,gripper_fault,front_dropout,unknown_obstacle \
+    --launch-arg obstacle_sonar:=false --launch-arg bottom_ranging:=prior
+python3 scripts/run_missions.py --scenarios qualification_low_cost,qualification,navigation_demo --seeds 1 --start-seed 2000 --out ~/sauvc_qual
+python3 scripts/run_missions.py --scenarios nominal --seeds 5 --start-seed 1000 --out ~/sauvc_reference
+python3 scripts/analyze_runs.py ~/sauvc_eval/* --out ~/sauvc_eval/analysis.json
+python3 scripts/batch_report.py ~/sauvc_eval ~/sauvc_stress ~/sauvc_qual ~/sauvc_reference --md ~/sauvc_report.md   # task success %, collisions, ...
+```
+
+## 5. Documentation
+
+| File | Content |
+|---|---|
+| [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) | rulebook 2027.3.2 → simulator / perception / behaviour / hardware / ROS 2 traceability |
+| [docs/RULES_COMPLIANCE.md](docs/RULES_COMPLIANCE.md) | rule research record, dimensions, interpretations and assumptions |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | system architecture, node/topic diagram, mission FSM, planning and control |
+| [docs/INTERFACES.md](docs/INTERFACES.md) | topics, services, frames, units, QoS |
+| [docs/PERCEPTION.md](docs/PERCEPTION.md) | detector, colour, ranging, size gate, task perception, sim → real camera |
+| [docs/LOCALIZATION.md](docs/LOCALIZATION.md) | VO, heading correction, floor model, landmarks, recovery |
+| [docs/TASKS.md](docs/TASKS.md) | acoustics and drum choice, flares, comms, surfacing, time management |
+| [docs/MANIPULATION.md](docs/MANIPULATION.md) | claw, balls, feedback, servo driver |
+| [docs/SIMULATOR.md](docs/SIMULATOR.md) | arena randomization, water/camera/IMU models, faults |
+| [docs/HARDWARE.md](docs/HARDWARE.md) | low-cost hardware architecture, BOM with prices, wiring |
+| [docs/ACOUSTICS_HARDWARE.md](docs/ACOUSTICS_HARDWARE.md) | $55–80 pinger receiver: circuit, parts, algorithm, calibration, pool tests; order link |
+| [docs/THRUSTERS.md](docs/THRUSTERS.md) | six-thruster allocation, control, protocol, failsafes, bench procedures |
+| [docs/SIM_TO_REAL.md](docs/SIM_TO_REAL.md) | simulation input → real input per module |
+| [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | step-by-step real-robot procedure |
+| [docs/CALIBRATION.md](docs/CALIBRATION.md) | what to measure on the vehicle |
+| [docs/THRESHOLDS.md](docs/THRESHOLDS.md) | important thresholds, why and how to tune |
+| [docs/TESTING.md](docs/TESTING.md) | task → tests mapping, how to run |
+| [docs/VALIDATION.md](docs/VALIDATION.md) | what was executed and the results; what was not executed |
+| [docs/COMPETITION_CHECKLIST.md](docs/COMPETITION_CHECKLIST.md) | readiness checklist |
+| [docs/PROJECT_STRUCTURE.md](docs/PROJECT_STRUCTURE.md) | workspace audit: packages, files, kept/modified/added |
+| [docs/CHANGES.md](docs/CHANGES.md), [docs/AUDIT.md](docs/AUDIT.md), [docs/LIMITATIONS.md](docs/LIMITATIONS.md) | change log, earlier audit, known limitations |
+| [firmware/README.md](firmware/README.md) | STM32 firmware: hub, hydrophone capture, order link, tests |
+
+## 6. Layout
+
+```
+src/auv_bringup             entry points: simulation.launch.py, robot.launch.py (+ robot config)
+src/auv_autonomy            vehicle software + simulation-only sensor generators and referee
+src/auv_hardware            thruster allocation/control, STM32 bridge, claw servos, hydrophone driver
+src/object_detection_auv    3-shape detector + OpenCV colour (weights included)
+src/auv_gz_plugins          Gazebo systems: ball hydrodynamics, caging gripper, world monitor, joint states
+src/auv_nav_msgs            messages
+src/simple_auv_simulation   ORIGINAL pool, robot and controller (unchanged; + advanced robot xacro)
+src/auv_manager_pkg         ORIGINAL mission FSM (unchanged)
+src/open_vins               optional OpenVINS (not built here)
+firmware/                   STM32 hub + hydrophone firmware logic, ESP32 order transmitter, host tests
+scripts/                    setup, build, run, test, evaluation tools
+tests_autonomy/, detector_update_tests/   unit, contract and hardware-layer tests
+docs/, validation/          documentation; executed results
+```

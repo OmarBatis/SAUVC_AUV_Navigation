@@ -1,0 +1,79 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Global Options:
+    Fixed Frame: odom
+    Background Color: 35; 35; 35
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+    - Class: rviz_default_plugins/RobotModel
+      Name: Robot
+      Enabled: true
+      Description Topic:
+        Value: /robot_description
+    - Class: rviz_default_plugins/Map
+      Name: Sonar occupancy
+      Enabled: true
+      Topic:
+        Value: /mapping/occupancy
+      Alpha: 0.65
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Semantic landmarks
+      Enabled: true
+      Marker Topic:
+        Value: /perception/markers
+    - Class: rviz_default_plugins/Path
+      Name: Estimated motion
+      Enabled: true
+      Topic:
+        Value: /localization/path
+      Color: 50; 180; 255
+    - Class: rviz_default_plugins/Path
+      Name: Planned route
+      Enabled: true
+      Topic:
+        Value: /planner/path
+      Color: 40; 255; 80
+    - Class: rviz_default_plugins/Image
+      Name: Front detections
+      Enabled: true
+      Topic:
+        Value: /perception/detection_image/front
+        Reliability Policy: Best Effort
+        Depth: 1
+    - Class: rviz_default_plugins/Image
+      Name: Rear detections
+      Enabled: true
+      Topic:
+        Value: /perception/detection_image/back
+        Reliability Policy: Best Effort
+        Depth: 1
+    - Class: rviz_default_plugins/Image
+      Name: Down detections
+      Enabled: true
+      Topic:
+        Value: /perception/detection_image/down
+        Reliability Policy: Best Effort
+        Depth: 1
+    - Class: rviz_default_plugins/Image
+      Name: Up camera (raw)
+      Enabled: false
+      Topic:
+        Value: /up_camera/image_raw
+        Reliability Policy: Best Effort
+        Depth: 1
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 24
+      Focal Point:
+        X: 11
+        Y: 0
+        Z: -0.6
+Window Geometry:
+  Width: 1200
+  Height: 800

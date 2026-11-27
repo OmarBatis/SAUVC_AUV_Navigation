@@ -1,0 +1,69 @@
+# batch attempt, seed 1 low-cost suite: FSM transitions, referee events and gate-post holds
+    3.0  IDLE -> PREPARE: mission start requested
+    3.1  PREPARE -> DIVE: preflight checks passed
+    3.3  REFEREE {"t": 3.341, "event": "run_started", "note": "vehicle started moving under its own thrust (RUN_TIME starts)"}
+    8.2  DIVE -> SEARCH_GATE: submerged at 0.62 m (rule: submerge before leaving start zone)
+   29.7  SEARCH_GATE -> ALIGN_GATE: gate geometry validated (gate_structural_keypoints_pnp)
+   47.3  planner hold: waiting for fresh gate measurement
+   58.9  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   59.1  planner hold: waiting for fresh gate measurement
+   59.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   59.4  planner hold: waiting for fresh gate measurement
+   59.7  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   59.8  planner hold: waiting for fresh gate measurement
+   59.9  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   60.0  planner hold: waiting for fresh gate measurement
+   61.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   61.6  planner hold: waiting for fresh gate measurement
+   62.5  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   62.6  planner hold: waiting for fresh gate measurement
+   62.8  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   62.9  planner hold: waiting for fresh gate measurement
+   63.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   63.1  planner hold: waiting for fresh gate measurement
+   64.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   65.1  planner hold: waiting for fresh gate measurement
+   66.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   66.9  planner hold: waiting for fresh gate measurement
+   68.1  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   68.5  planner hold: waiting for fresh gate measurement
+   68.6  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   68.7  planner hold: waiting for fresh gate measurement
+   69.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   69.1  planner hold: waiting for fresh gate measurement
+   69.8  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   70.3  planner hold: waiting for fresh gate measurement
+   71.5  planner hold: collision planner chose to stop: nearest gate_post
+   72.4  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   72.9  planner hold: collision planner chose to stop: nearest gate_post
+   73.2  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   74.4  planner hold: collision planner chose to stop: nearest gate_post
+   74.5  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   77.3  planner hold: collision planner chose to stop: nearest gate_post
+   77.4  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   79.1  planner hold: collision planner chose to stop: nearest gate_post
+   79.4  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   79.5  planner hold: collision planner chose to stop: nearest gate_post
+   80.7  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   85.0  planner hold: collision planner chose to stop: nearest gate_post
+   85.3  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   85.4  planner hold: collision planner chose to stop: nearest gate_post
+   85.9  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   86.0  planner hold: collision planner chose to stop: nearest gate_post
+   86.1  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   89.5  planner hold: collision planner chose to stop: nearest gate_post
+   89.9  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   90.4  planner hold: collision planner chose to stop: nearest gate_post
+   90.6  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   90.9  planner hold: collision planner chose to stop: nearest gate_post
+   91.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   94.9  planner hold: collision planner chose to stop: nearest gate_post
+   95.0  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   95.6  planner hold: collision planner chose to stop: nearest gate_post
+   95.7  planner hold: no collision-free braking trajectory: inside the inflated footprint of gate_post; even immediate braking is not clear
+   99.6  planner hold: collision planner chose to stop: nearest gate_post
+   99.8  ALIGN_GATE -> SEARCH_GATE: ALIGN_GATE timed out (retry 1)
+   99.8  planner hold: timeout in ALIGN_GATE
+  279.8  SEARCH_GATE -> ABORT: SEARCH_GATE timed out
+  283.5  REFEREE {"t": 283.451, "event": "surfaced", "inside_square": false}
+  283.5  REFEREE {"t": 283.451, "event": "attempt_ended", "reason": "surfaced (attempt ends)"}

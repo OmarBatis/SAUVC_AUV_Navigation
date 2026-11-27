@@ -1,0 +1,1 @@
+/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_nav_msgs/rosidl_generator_rs/auv_nav_msgs/rust/src/msg.rs

@@ -1,0 +1,17 @@
+/acoustic_estimator
+/autonomy_controller
+/autonomy_planner
+/comms_receiver
+/floor_plane_prior
+/manipulator_supervisor
+/metric_localizer
+/navigation_evaluation
+/robot_state_publisher
+/sim_topside_modem
+/simulated_sensors
+/task_perception
+/visual_estimator
+/water_effects_back
+/water_effects_down
+/water_effects_front
+/water_effects_up

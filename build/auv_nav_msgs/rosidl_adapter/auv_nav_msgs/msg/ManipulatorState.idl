@@ -1,0 +1,62 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from auv_nav_msgs/msg/ManipulatorState.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module auv_nav_msgs {
+  module msg {
+    @verbatim (language="comment", text=
+      "Caging-claw feedback. Only measured signals: joint feedback, the palm" "\n"
+      "presence switch and the down camera. No simulator-internal grasp state.")
+    struct ManipulatorState {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "measured stage position")
+      @unit (value="m")
+      double extension;
+
+      @verbatim (language="comment", text=
+        "last commanded stage position")
+      @unit (value="m")
+      double extension_command;
+
+      @verbatim (language="comment", text=
+        "measured finger joint positions")
+      @unit (value="rad")
+      sequence<double> finger_positions;
+
+      @verbatim (language="comment", text=
+        "last commanded finger position")
+      @unit (value="rad")
+      double finger_command;
+
+      boolean fingers_closed;
+
+      boolean fingers_open;
+
+      @verbatim (language="comment", text=
+        "palm presence switch")
+      boolean ball_present;
+
+      @verbatim (language="comment", text=
+        "down camera sees the ball at the tool point")
+      boolean visual_possession;
+
+      @verbatim (language="comment", text=
+        "tool point currently visible to the down camera")
+      boolean visual_check_available;
+
+      @verbatim (language="comment", text=
+        "commanded motion not progressing")
+      boolean stalled;
+
+      @verbatim (language="comment", text=
+        "IDLE | MOVING | HOLDING_BALL | EMPTY | FAULT")
+      string state;
+
+      string last_event;
+    };
+  };
+};

@@ -1,0 +1,48 @@
+{
+  "minimum_saturation": 55,
+  "minimum_value": 25,
+  "minimum_pixels": 12,
+  "minimum_fraction": 0.03,
+  "minimum_dominance": 0.6,
+  "minimum_margin": 0.2,
+  "background_lab_distance": 12.0,
+  "colour_gate_proposals": true,
+  "stable_frames": 2,
+  "track_max_age": 0.8,
+  "hue_ranges": {
+    "red": [
+      [
+        0,
+        8
+      ],
+      [
+        172,
+        179
+      ]
+    ],
+    "orange": [
+      [
+        12,
+        23
+      ]
+    ],
+    "yellow": [
+      [
+        26,
+        38
+      ]
+    ],
+    "green": [
+      [
+        42,
+        85
+      ]
+    ],
+    "blue": [
+      [
+        96,
+        135
+      ]
+    ]
+  }
+}

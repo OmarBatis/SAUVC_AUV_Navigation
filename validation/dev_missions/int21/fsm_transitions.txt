@@ -1,0 +1,54 @@
+# int21: mission FSM transitions and referee events (simulation time, s)
+    3.0  IDLE -> PREPARE: mission start requested  
+    3.0  PREPARE -> DIVE: preflight checks passed  {"ball_present": true}
+    3.3  REFEREE {"t": 3.341, "event": "run_started", "note": "vehicle started moving under its own thrust (RUN_TIME starts)"}
+    8.2  DIVE -> SEARCH_GATE: submerged at 0.63 m (rule: submerge before leaving start zone)  
+   28.0  SEARCH_GATE -> ALIGN_GATE: gate geometry validated (gate_structural_keypoints_pnp)  {"distance_m": 7.4379455721488315}
+   67.7  ALIGN_GATE -> CROSS_GATE: aligned; gate not re-detected at the standoff: crossing on the mapped gate (8 hits)  {"lateral_m": 0.0027515102818842507, "blind": true}
+   76.1  REFEREE {"t": 76.091, "event": "gate_passed", "lateral_offset_m": -0.1346865351266106, "note": "whole hull passed between the posts"}
+   77.2  CROSS_GATE -> SELECT_DRUM: gate passed: rear of hull 0.26 m beyond the gate plane  {"along_m": 0.5568864105840436}
+   82.6  SELECT_DRUM -> APPROACH_DRUM: pinger drum selected  {"posterior": 0.9820335211970788, "margin": 0.9820322200563336, "track_id": 28}
+  122.5  APPROACH_DRUM -> ALIGN_DROP: above selected drum  {"distance_m": 0.2441825176330719}
+  128.1  ALIGN_DROP -> DEPLOY_BALL: claw aligned over drum opening (overhead rim fit)  {"tool_error_m": 0.0012019391132558812, "error_rate_m_s": 0.0020742973291360965, "measurement": "overhead_colour_disc", "rim_z": -0.941245908229658}
+  130.6  REFEREE {"t": 130.581, "event": "first_ball_release", "note": "only the first dropped ball counts"}
+  131.3  DEPLOY_BALL -> CONFIRM_DROP: release confirmed by feedback  {"fingers_open": true, "ball_present": false, "extension_m": 0.3236099454097663}
+  132.2  REFEREE {"t": 132.191, "event": "acquisition_scored", "drum": "red_drum_1", "pinger": true, "points": 50, "position": [9.784, -0.198, -1.207]}
+  133.0  CONFIRM_DROP -> RETRACT_AFTER_DROP: deposit confirmed visually inside drum  {"ball_xy": [21.413519080169888, 0.039156726673788035], "offset_from_centre_m": 0.03848170288610311}
+  135.2  RETRACT_AFTER_DROP -> LEAVE_ZONE: claw stowed after deployment  
+  146.6  REFEREE {"t": 146.591, "event": "left_target_zone", "note": "entire footprint outside the mat after acquisition"}
+  162.1  LEAVE_ZONE -> RETURN_TO_DRUM: entire vehicle outside target zone  {"mat_model": "drum row (3 drums)", "sigma_m": 0.38700501887509375, "visual_coverage": 0.0, "visual_check": "used"}
+  178.7  RETURN_TO_DRUM -> ALIGN_GRASP: drum re-acquired by down camera  {"distance_m": 0.23999028086475674}
+  183.6  ALIGN_GRASP -> GRASP: claw aligned over ball (visual)  {"tool_error_m": 0.013653484194587518, "evidence": "relative"}
+  192.1  GRASP -> ALIGN_GRASP: fingers blocked (partial cage) (retry 1)  
+  194.2  ALIGN_GRASP -> GRASP: claw aligned over ball (visual)  {"tool_error_m": 0.015895227529002246, "evidence": "mapped"}
+  200.0  GRASP -> ALIGN_GRASP: fingers blocked (partial cage) (retry 2)  
+  202.2  ALIGN_GRASP -> GRASP: claw aligned over ball (visual)  {"tool_error_m": 0.014098435613934594, "evidence": "mapped"}
+  207.9  GRASP -> ALIGN_GRASP: fingers blocked (partial cage) (retry 3)  
+  211.1  ALIGN_GRASP -> GRASP: claw aligned over ball (visual)  {"tool_error_m": 0.0048758384013527474, "evidence": "mapped"}
+  217.1  GRASP -> RECOVER_CLAW: grasp retries exhausted: fingers blocked (partial cage)  
+  219.5  RECOVER_CLAW -> FLARES: claw stowed after a failed manipulation step  
+  219.6  event: flare plan yellow_flare > red_flare > blue_flare (communicated order)
+  219.6  FLARES -> FLARE_SEARCH: next flare: yellow_flare  
+  246.5  event: uncoloured flare at (17.8, 0.7) is not yellow_flare (no colour evidence)
+  247.9  FLARE_SEARCH -> FLARE_APPROACH: yellow_flare located (golf ball on mapped rod track 34)  
+  250.2  FLARE_APPROACH -> FLARE_BUMP: aligned at yellow_flare standoff  {"golf_ball_frames_before_bump": 5}
+  258.6  REFEREE {"t": 258.581, "event": "golf_ball_dislodged", "flare": "yellow_flare"}
+  260.5  FLARE_BUMP -> FLARE_CONFIRM: bump stroke completed (hull stopped by the rod)  {"front_to_axis_m": -0.03392800977118571, "overshoot_m": 0.31, "travelled_m": 0.832723721305959}
+  267.7  FLARE_CONFIRM -> FLARE_RETREAT: yellow_flare: golf ball dislodged (visual)  {"unseen_viewable_s": 2.02, "seen_before_bump": 5, "stroke_reach_m": -0.035, "hull_stopped_by_rod": true}
+  267.8  FLARE_RETREAT -> FLARES: yellow_flare: completed: golf ball no longer observed on flare top  
+  267.9  FLARES -> FLARE_SEARCH: next flare: red_flare  
+  412.3  FLARE_SEARCH -> FLARE_APPROACH: red_flare located (track)  
+  428.8  FLARE_APPROACH -> FLARE_SEARCH: target is a blue flare (golf-ball rod colour), not red_flare  
+  469.9  event: uncoloured flare at (16.1, -5.4) is not red_flare (other colour)
+  588.9  FLARE_SEARCH -> FLARES: red_flare: skipped: flare not found before timeout  
+  589.0  FLARES -> FLARE_SEARCH: next flare: blue_flare  
+  589.1  FLARE_SEARCH -> FLARE_APPROACH: blue_flare located (track)  
+  624.3  FLARE_APPROACH -> FLARES: blue_flare: skipped: no golf ball seen on top at the standoff (no contact)  
+  624.4  FLARES -> GOTO_SQUARE: flare sequence finished  
+  656.1  REFEREE {"t": 656.091, "event": "gate_touch", "count": 1}
+  662.3  GOTO_SQUARE -> ALIGN_SQUARE: Surfacing Square observed (front camera)  
+  752.4  ALIGN_SQUARE -> SURFACE: ALIGN_SQUARE timed out  
+  752.5  event: surfacing point: in place (1.03 m from the square frame)
+  757.1  REFEREE {"t": 757.121, "event": "surfaced", "inside_square": false, "touched_square_recently": false}
+  757.1  REFEREE {"t": 757.121, "event": "attempt_ended", "reason": "surfaced (attempt ends)"}
+  759.1  SURFACE -> FINISHED: surfaced: attempt ends  

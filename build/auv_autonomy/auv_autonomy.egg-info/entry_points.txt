@@ -1,0 +1,25 @@
+[console_scripts]
+acoustic_estimator = auv_autonomy.acoustic_node:main
+autonomy_controller = auv_autonomy.controller:main
+autonomy_planner = auv_autonomy.planner_node:main
+comms_receiver = auv_autonomy.comms_node:main
+detection_viewer = auv_autonomy.detection_viewer:main
+evaluate_autonomy = auv_autonomy.evaluation_node:main
+floor_plane_prior = auv_autonomy.floor_prior_node:main
+green_light_receiver = auv_autonomy.green_light_receiver:main
+gz_py_bridge = auv_autonomy.gz_py_bridge:main
+imu_error_model = auv_autonomy.imu_error_model:main
+manipulator_supervisor = auv_autonomy.manipulator_node:main
+metric_localizer = auv_autonomy.localizer_node:main
+openvins_adapter = auv_autonomy.openvins_adapter:main
+scripted_motion = auv_autonomy.scripted_motion:main
+send_flare_order = auv_autonomy.send_flare_order:main
+sensor_fault_injector = auv_autonomy.sensor_fault_injector:main
+sim_topside_light = auv_autonomy.sim_topside_light:main
+sim_topside_modem = auv_autonomy.sim_topside_modem:main
+simulated_sensors = auv_autonomy.sim_sensors:main
+task_perception = auv_autonomy.task_perception_node:main
+three_camera_detector = auv_autonomy.detector_node:main
+visual_estimator = auv_autonomy.vo_node:main
+water_effects = auv_autonomy.water_effects_node:main
+

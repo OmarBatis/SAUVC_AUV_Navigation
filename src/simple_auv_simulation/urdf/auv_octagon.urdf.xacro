@@ -1,0 +1,210 @@
+<?xml version="1.0"?>
+<!--
+  XYZ Octagon AUV - simulation model for the SAUVC task simulator (Gazebo Harmonic).
+
+  Body: the team's Onshape export (package xyz_octagon_1_line_assembly), merged and decimated by
+  scripts/build_octagon_sim_mesh.py into meshes/sim/octagon_body.dae in base_link.
+  base_link: X forward (dome / tilting camera end = CAD -Y), Y left, Z up, origin at the centre of
+  the main acrylic tube. Envelope 0.585 x 0.461 x 0.412 m (z -0.196 .. +0.216).
+
+  Sensors / mechanisms (values in auv_autonomy/vehicle.py and
+  xyz_octagon_1_line_assembly/config/octagon_geometry.yaml):
+    * front camera behind the dome on the SG90 tilt holder (front_tilt, rad, + = down),
+    * down camera (ADDITION: not in the CAD; needed for the drum drop / pickup and the VO),
+      back and up cameras (optional on the real vehicle),
+    * IMU, two piezo hydrophones on a 0.42 m port/starboard baseline,
+    * magnetic winch: NEMA-17 + 30T/50T gearing onto a rope spool under the rear of the tube;
+      the rope carries a 60 x 20 mm electromagnet (prismatic joint `claw_extend` = rope payout,
+      guided vertical travel), sauvc::CagingGripper in magnetic mode (no fingers) holds a
+      ferromagnetic ball under the face while the magnet is energized.
+  Motion in the simulator is kinematic (gz VelocityControl driven by /cmd_vel_ramped); thrust
+  allocation for the eight thrusters runs in auv_hardware (mode:=thrusters and on the robot).
+-->
+<robot name="auv" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="cam_width" default="800"/>
+  <xacro:arg name="cam_height" default="600"/>
+  <xacro:arg name="down_width" default="800"/>
+  <xacro:arg name="down_height" default="600"/>
+  <xacro:arg name="front_rate" default="30"/>
+  <xacro:arg name="down_rate" default="30"/>
+  <xacro:arg name="back_rate" default="20"/>
+  <xacro:arg name="up_rate" default="10"/>
+  <xacro:arg name="imu_rate" default="200"/>
+  <xacro:arg name="front_tilt" default="0.0"/>
+  <xacro:arg name="grip_fault_no_reengage" default="false"/>
+  <xacro:arg name="render_winch_rope" default="true"/>
+  <xacro:arg name="body_mesh" default="$(find xyz_octagon_1_line_assembly)/meshes/sim/octagon_body.dae"/>
+  <xacro:arg name="mass" default="12.5"/>
+
+  <xacro:property name="winch_x" value="-0.153"/>
+  <xacro:property name="winch_z" value="-0.200"/>
+  <xacro:property name="hook_length" value="0.010"/>
+  <xacro:property name="magnet_radius" value="0.030"/>
+  <xacro:property name="magnet_height" value="0.020"/>
+  <xacro:property name="magnet_face_z" value="${-(hook_length + magnet_height)}"/>
+
+  <!-- ══════ Body ══════ -->
+  <link name="base_link">
+    <visual name="octagon_body">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="file://$(arg body_mesh)" scale="1 1 1"/></geometry>
+    </visual>
+    <!-- Collision: frame and thruster ring, battery tube, winch / weight supports below. -->
+    <collision name="frame">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.585 0.461 0.212"/></geometry>
+    </collision>
+    <collision name="battery_tube">
+      <origin xyz="0 0 0.166" rpy="0 0 0"/>
+      <geometry><box size="0.26 0.116 0.100"/></geometry>
+    </collision>
+    <collision name="bottom">
+      <origin xyz="-0.02 0 -0.150" rpy="0 0 0"/>
+      <geometry><box size="0.40 0.13 0.092"/></geometry>
+    </collision>
+    <inertial>
+      <!-- Mass and inertia are ASSUMPTIONS (the CAD export has no material densities):
+           weigh the vehicle and swing-test it, then update (docs/CALIBRATION.md). -->
+      <origin xyz="0 0 -0.02" rpy="0 0 0"/>
+      <mass value="$(arg mass)"/>
+      <inertia ixx="0.24" ixy="0.0" ixz="0.0" iyy="0.32" iyz="0.0" izz="0.35"/>
+    </inertial>
+  </link>
+
+  <xacro:macro name="camera_sensor" params="name link optical xyz rpy rate hfov width height near">
+    <link name="${link}"/>
+    <joint name="${'camera_joint' if name == 'front' else name + '_camera_joint'}" type="fixed">
+      <parent link="base_link"/><child link="${link}"/>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+    </joint>
+    <link name="${optical}"/>
+    <joint name="${'camera_optical_joint' if name == 'front' else name + '_camera_optical_joint'}" type="fixed">
+      <parent link="${link}"/><child link="${optical}"/>
+      <origin xyz="0 0 0" rpy="-1.5707963267948966 0 -1.5707963267948966"/>
+    </joint>
+    <gazebo reference="${link}">
+      <sensor name="${name}_camera" type="camera">
+        <always_on>true</always_on>
+        <update_rate>${rate}</update_rate>
+        <frame_id>${optical}</frame_id>
+        <camera name="${name}">
+          <optical_frame_id>${optical}</optical_frame_id>
+          <horizontal_fov>${hfov}</horizontal_fov>
+          <image><width>${width}</width><height>${height}</height><format>R8G8B8</format></image>
+          <clip><near>${near}</near><far>100.0</far></clip>
+          <noise><type>gaussian</type><mean>0.0</mean><stddev>0.007</stddev></noise>
+        </camera>
+      </sensor>
+    </gazebo>
+  </xacro:macro>
+
+  <!-- Front: optical centre at the dome front (the camera sits behind the clear dome on the tilt
+       holder; the dome's refraction is not modelled). Joint names keep the v2.4 naming. -->
+  <xacro:camera_sensor name="front" link="camera_link" optical="camera_link_optical" xyz="0.295 0 0"
+                       rpy="0 $(arg front_tilt) 0" rate="$(arg front_rate)" hfov="1.3962634"
+                       width="$(arg cam_width)" height="$(arg cam_height)" near="0.02"/>
+  <xacro:camera_sensor name="down" link="down_camera_link" optical="down_camera_link_optical" xyz="-0.040 0 -0.205"
+                       rpy="0 1.5707963267948966 0" rate="$(arg down_rate)" hfov="1.9198621771937625"
+                       width="$(arg down_width)" height="$(arg down_height)" near="0.03"/>
+  <xacro:camera_sensor name="back" link="back_camera_link" optical="back_camera_link_optical" xyz="-0.300 0 0"
+                       rpy="0 0 3.141592653589793" rate="$(arg back_rate)" hfov="1.3962634"
+                       width="$(arg cam_width)" height="$(arg cam_height)" near="0.02"/>
+  <xacro:camera_sensor name="up" link="up_camera_link" optical="up_camera_link_optical" xyz="0.190 0 0.115"
+                       rpy="0 -1.5707963267948966 0" rate="$(arg up_rate)" hfov="1.7453293"
+                       width="$(arg cam_width)" height="$(arg cam_height)" near="0.02"/>
+
+  <gazebo reference="base_link">
+    <gravity>false</gravity>
+    <sensor name="imu_sensor" type="imu">
+      <always_on>true</always_on>
+      <update_rate>$(arg imu_rate)</update_rate>
+      <pose>0 0 0 0 0 0</pose>
+    </sensor>
+  </gazebo>
+
+  <!-- ══════ Magnetic winch: rope payout (guided) + electromagnet ══════ -->
+  <link name="claw_stage">
+    <visual name="eye_bolt">
+      <origin xyz="0 0 ${-hook_length / 2}"/>
+      <geometry><cylinder radius="0.004" length="${hook_length}"/></geometry>
+      <material name="winch_metal"><color rgba="0.62 0.64 0.66 1"/></material>
+    </visual>
+    <visual name="electromagnet">
+      <origin xyz="0 0 ${-hook_length - magnet_height / 2}"/>
+      <geometry><cylinder radius="${magnet_radius}" length="${magnet_height}"/></geometry>
+      <material name="magnet_grey"><color rgba="0.35 0.36 0.38 1"/></material>
+    </visual>
+    <visual name="magnet_face_ring">
+      <origin xyz="0 0 ${magnet_face_z + 0.001}"/>
+      <geometry><cylinder radius="${magnet_radius - 0.004}" length="0.002"/></geometry>
+      <material name="magnet_red"><color rgba="0.70 0.12 0.08 1"/></material>
+    </visual>
+    <collision name="electromagnet">
+      <origin xyz="0 0 ${-hook_length - magnet_height / 2}"/>
+      <geometry><cylinder radius="${magnet_radius}" length="${magnet_height}"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 ${-hook_length - magnet_height / 2}"/>
+      <mass value="0.35"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.00016"/>
+    </inertial>
+  </link>
+  <joint name="claw_extend" type="prismatic">
+    <parent link="base_link"/><child link="claw_stage"/>
+    <origin xyz="${winch_x} 0 ${winch_z}" rpy="0 0 0"/>
+    <axis xyz="0 0 -1"/>
+    <!-- Commanded payout 0 - 0.80 m at <= 0.12 m/s. End stops 2 cm beyond the commanded travel and
+         a joint speed limit above the controller's cmd_max (DART behaviours found in v3.1.1:
+         a joint driven at exactly its velocity limit coasts into its end stop and locks there). -->
+    <limit lower="-0.02" upper="0.82" velocity="0.25" effort="40.0"/>
+    <dynamics damping="2.0" friction="0.0"/>
+  </joint>
+  <gazebo reference="claw_stage"><gravity>false</gravity></gazebo>
+
+  <!-- ══════ Hydrophones: two piezo elements, 0.42 m port/starboard baseline ══════ -->
+  <link name="hydrophone_0"><visual><geometry><cylinder radius=".012" length=".03"/></geometry><material name="hydrophone_black_0"><color rgba=".08 .08 .08 1"/></material></visual></link>
+  <joint name="hydrophone_joint_0" type="fixed"><parent link="base_link"/><child link="hydrophone_0"/><origin xyz="0.0 0.210 -0.120" rpy="0 0 0"/></joint>
+  <link name="hydrophone_1"><visual><geometry><cylinder radius=".012" length=".03"/></geometry><material name="hydrophone_black_1"><color rgba=".08 .08 .08 1"/></material></visual></link>
+  <joint name="hydrophone_joint_1" type="fixed"><parent link="base_link"/><child link="hydrophone_1"/><origin xyz="0.0 -0.210 -0.120" rpy="0 0 0"/></joint>
+
+  <!-- ══════ Gazebo systems ══════ -->
+  <gazebo>
+    <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+      <odom_frame>world</odom_frame>
+      <robot_base_frame>base_link</robot_base_frame>
+      <dimensions>3</dimensions>
+      <odom_publish_frequency>50</odom_publish_frequency>
+    </plugin>
+    <plugin filename="gz-sim-velocity-control-system" name="gz::sim::systems::VelocityControl"/>
+    <plugin filename="SauvcJointStateRate" name="sauvc::JointStateRate">
+      <topic>/model/auv/joint_state</topic>
+      <update_rate>50</update_rate>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>claw_extend</joint_name>
+      <topic>/model/auv/claw/extend_cmd</topic>
+      <use_velocity_commands>true</use_velocity_commands>
+      <p_gain>3.0</p_gain><i_gain>0</i_gain><d_gain>0</d_gain>
+      <cmd_max>0.12</cmd_max><cmd_min>-0.12</cmd_min>
+      <initial_position>0.0</initial_position>
+    </plugin>
+    <plugin filename="SauvcCagingGripper" name="sauvc::CagingGripper">
+      <palm_link>claw_stage</palm_link>
+      <cage_center>0 0 ${magnet_face_z - 0.020}</cage_center>
+      <capture_radius>0.020</capture_radius>
+      <fault_no_reengage>$(arg grip_fault_no_reengage)</fault_no_reengage>
+      <presence_radius>0.032</presence_radius>
+      <settle_time>0.15</settle_time>
+      <object>payload_ball</object>
+      <presence_topic>/model/auv/claw/presence</presence_topic>
+      <state_topic>/model/auv/claw/sim_state</state_topic>
+      <magnet_topic>/model/auv/claw/magnet_cmd</magnet_topic>
+      <magnet_face_z>${magnet_face_z}</magnet_face_z>
+      <ball_radius>0.020</ball_radius>
+      <magnet_lateral_range>0.030</magnet_lateral_range>
+      <magnet_gap_range>0.015</magnet_gap_range>
+      <winch_exit>${winch_x} 0 ${winch_z}</winch_exit>
+      <render_winch_rope>$(arg render_winch_rope)</render_winch_rope>
+    </plugin>
+  </gazebo>
+</robot>

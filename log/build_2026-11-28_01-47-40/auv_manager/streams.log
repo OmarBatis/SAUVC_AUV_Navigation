@@ -1,0 +1,22 @@
+[1.187s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager': PYTHONPATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager/build --no-deps symlink_data
+[1.387s] running develop
+[1.543s] running egg_info
+[1.543s] writing auv_manager.egg-info/PKG-INFO
+[1.544s] writing dependency_links to auv_manager.egg-info/dependency_links.txt
+[1.544s] writing entry points to auv_manager.egg-info/entry_points.txt
+[1.544s] writing requirements to auv_manager.egg-info/requires.txt
+[1.545s] writing top-level names to auv_manager.egg-info/top_level.txt
+[1.546s] reading manifest file 'auv_manager.egg-info/SOURCES.txt'
+[1.547s] writing manifest file 'auv_manager.egg-info/SOURCES.txt'
+[1.549s] running build_ext
+[1.549s] Creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/python3.10/site-packages/auv-manager.egg-link (link to .)
+[1.550s] Installing drum_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+[1.550s] Installing example_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+[1.550s] Installing flare_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+[1.550s] Installing main_auv_process script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+[1.550s] Installing main_auv_process_qualifying script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+[1.550s] Installing main_gate_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+[1.550s] 
+[1.550s] Installed /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager
+[1.550s] running symlink_data
+[1.582s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager' returned '0': PYTHONPATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager/build --no-deps symlink_data

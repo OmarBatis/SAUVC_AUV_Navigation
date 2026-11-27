@@ -1,0 +1,25 @@
+# Real-vehicle configuration used by `ros2 launch auv_bringup robot.launch.py`.
+# Items marked ASSUMPTION must be measured / chosen for your vehicle and pool.
+
+# Cameras (v4l2_camera driver; "" = not fitted). The autonomy needs front + down. XYZ Octagon:
+# front = the dome camera on the SG90 tilt holder; down = a small camera ADDED below the weight
+# supports (base -0.04, 0, -0.205; the CAD has none). up enables the Surfacing-Square bonus
+# attempt, back is used while reversing and lets green_light_receiver read the lamp behind.
+cameras:
+  front: {device: /dev/video0, width: 800, height: 600, fps: 30, calibration: front.yaml}
+  down:  {device: /dev/video2, width: 800, height: 600, fps: 30, calibration: down.yaml}
+  up:    {device: "", width: 640, height: 480, fps: 10, calibration: up.yaml}
+  back:  {device: "", width: 640, height: 480, fps: 15, calibration: back.yaml}
+
+# Floor plane without bottom-looking sonars (suite low_cost): surveyed pool depth along one axis
+# of the odometry frame (origin = start position, +x towards the gate, +y left along the pool).
+# SAUVC 2027 rulebook v2027.4.1 Figure 5: 50 m pool, 1.28 m for 1.8 m at the qualification end,
+# 17.5 m slope, 2.0 m main arena; the slope runs along the pool LENGTH = start-frame y. Values for
+# the Figure-5 starting zone (31.5 m from the shallow end): ASSUMPTION, survey on site
+# (docs/CALIBRATION.md) and re-enter the knots.
+floor_plane_prior:
+  ros__parameters:
+    floor_profile_axis: y
+    floor_profile_x: [-18.5, 12.2, 29.7, 31.5]     # start frame y [m]: deep end ... slope ... shallow end
+    floor_profile_depth: [2.0, 2.0, 1.28, 1.28]
+    floor_profile_sigma: 0.05

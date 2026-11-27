@@ -1,0 +1,42 @@
+# Gate detection range (seed-1 layout, front camera facing the gate, 400x300), detector conf 0.3
+# clear = Gazebo render; pool/turbid/dim = the same render through underwater_optics (3 water seeds each)
+clear gate_3.0.png: Gate 0.94
+clear gate_7.0.png: Gate 0.93
+clear gate_9.0.png: Gate 0.92
+clear gate_12.0.png: Gate 0.82
+pool gate_3.0_pool_s1.png: Gate 0.89
+pool gate_3.0_pool_s2.png: Gate 0.88
+pool gate_3.0_pool_s3.png: Gate 0.89
+pool gate_7.0_pool_s1.png: Gate 0.91
+pool gate_7.0_pool_s2.png: Gate 0.92
+pool gate_7.0_pool_s3.png: Gate 0.92
+pool gate_9.0_pool_s1.png: 
+pool gate_9.0_pool_s2.png: 
+pool gate_9.0_pool_s3.png: 
+pool gate_12.0_pool_s1.png: 
+pool gate_12.0_pool_s2.png: 
+pool gate_12.0_pool_s3.png: 
+turbid gate_3.0_turbid_s1.png: 
+turbid gate_3.0_turbid_s2.png: 
+turbid gate_3.0_turbid_s3.png: 
+turbid gate_7.0_turbid_s1.png: 
+turbid gate_7.0_turbid_s2.png: 
+turbid gate_7.0_turbid_s3.png: 
+turbid gate_9.0_turbid_s1.png: 
+turbid gate_9.0_turbid_s2.png: 
+turbid gate_9.0_turbid_s3.png: 
+turbid gate_12.0_turbid_s1.png: 
+turbid gate_12.0_turbid_s2.png: 
+turbid gate_12.0_turbid_s3.png: 
+dim gate_3.0_dim_s1.png: Gate 0.32
+dim gate_3.0_dim_s2.png: 
+dim gate_3.0_dim_s3.png: 
+dim gate_7.0_dim_s1.png: Gate 0.86
+dim gate_7.0_dim_s2.png: Gate 0.47
+dim gate_7.0_dim_s3.png: Gate 0.77
+dim gate_9.0_dim_s1.png: 
+dim gate_9.0_dim_s2.png: 
+dim gate_9.0_dim_s3.png: 
+dim gate_12.0_dim_s1.png: 
+dim gate_12.0_dim_s2.png: 
+dim gate_12.0_dim_s3.png: 

@@ -1,0 +1,113 @@
+# ros_gz_bridge topic configuration for the advanced SAUVC simulation (Gazebo Harmonic).
+# The same file is read by the optional Python bridge (auv_autonomy gz_py_bridge).
+# Topics under /sim/* and /ground_truth are SIMULATION TRUTH: only the measurement
+# simulator, the top-side modem simulator and the evaluator may subscribe to them.
+
+# Rate-limited (100 Hz) simulation clock from sauvc::WorldMonitor; gz-sim's own /clock
+# is published on every 1 ms physics step.
+- ros_topic_name: /clock
+  gz_topic_name: /sauvc/clock
+  ros_type_name: rosgraph_msgs/msg/Clock
+  gz_type_name: gz.msgs.Clock
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /imu/data
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/imu_sensor/imu
+  ros_type_name: sensor_msgs/msg/Imu
+  gz_type_name: gz.msgs.IMU
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /front_camera/image_raw
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/front_camera/image
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+- ros_topic_name: /front_camera/camera_info
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/front_camera/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /down_camera/image_raw
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/down_camera/image
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+- ros_topic_name: /down_camera/camera_info
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/down_camera/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /back_camera/image_raw
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/back_camera/image
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+- ros_topic_name: /back_camera/camera_info
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/back_camera/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /up_camera/image_raw
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/up_camera/image
+  ros_type_name: sensor_msgs/msg/Image
+  gz_type_name: gz.msgs.Image
+  direction: GZ_TO_ROS
+- ros_topic_name: /up_camera/camera_info
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/up_camera/camera_info
+  ros_type_name: sensor_msgs/msg/CameraInfo
+  gz_type_name: gz.msgs.CameraInfo
+  direction: GZ_TO_ROS
+
+# Velocity command (single authoritative controller) -> VelocityControl plugin.
+- ros_topic_name: /cmd_vel_ramped
+  gz_topic_name: /model/auv/cmd_vel
+  ros_type_name: geometry_msgs/msg/Twist
+  gz_type_name: gz.msgs.Twist
+  direction: ROS_TO_GZ
+
+# Caging claw: joint feedback, actuator commands, palm presence switch.
+- ros_topic_name: /joint_states
+  gz_topic_name: /model/auv/joint_state
+  ros_type_name: sensor_msgs/msg/JointState
+  gz_type_name: gz.msgs.Model
+  direction: GZ_TO_ROS
+- ros_topic_name: /claw/extend_cmd
+  gz_topic_name: /model/auv/claw/extend_cmd
+  ros_type_name: std_msgs/msg/Float64
+  gz_type_name: gz.msgs.Double
+  direction: ROS_TO_GZ
+- ros_topic_name: /claw/finger_cmd
+  gz_topic_name: /model/auv/claw/finger_cmd
+  ros_type_name: std_msgs/msg/Float64
+  gz_type_name: gz.msgs.Double
+  direction: ROS_TO_GZ
+- ros_topic_name: /claw/presence
+  gz_topic_name: /model/auv/claw/presence
+  ros_type_name: std_msgs/msg/Bool
+  gz_type_name: gz.msgs.Boolean
+  direction: GZ_TO_ROS
+- ros_topic_name: /claw/magnet_cmd
+  gz_topic_name: /model/auv/claw/magnet_cmd
+  ros_type_name: std_msgs/msg/Bool
+  gz_type_name: gz.msgs.Boolean
+  direction: ROS_TO_GZ
+
+# ── SIMULATION TRUTH (evaluator / measurement simulator only) ──
+- ros_topic_name: /ground_truth
+  gz_topic_name: /model/auv/odometry
+  ros_type_name: nav_msgs/msg/Odometry
+  gz_type_name: gz.msgs.Odometry
+  direction: GZ_TO_ROS
+- ros_topic_name: /sim/gripper_state
+  gz_topic_name: /model/auv/claw/sim_state
+  ros_type_name: std_msgs/msg/String
+  gz_type_name: gz.msgs.StringMsg
+  direction: GZ_TO_ROS
+- ros_topic_name: /sim/world_state
+  gz_topic_name: /sauvc/world_state
+  ros_type_name: std_msgs/msg/String
+  gz_type_name: gz.msgs.StringMsg
+  direction: GZ_TO_ROS

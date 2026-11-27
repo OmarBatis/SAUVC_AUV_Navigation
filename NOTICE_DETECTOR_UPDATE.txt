@@ -1,0 +1,5 @@
+New detector adapter and colour utilities: Apache-2.0; see LICENSE_DETECTOR_UPDATE.
+Original project files and pretrained checkpoints retain their original
+licenses and notices. Model exports are derivatives of the supplied best_4.pt;
+Ultralytics and model licensing terms still apply. This update adds no newly
+trained weights or real-pool accuracy claim. Original authorship is retained.

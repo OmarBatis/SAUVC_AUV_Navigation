@@ -1,0 +1,8 @@
+[console_scripts]
+drum_node = auv_manager.drum_node:main
+example_node = auv_manager.example_node:main
+flare_node = auv_manager.flare_node:main
+main_auv_process = auv_manager.main_auv_process:main
+main_auv_process_qualifying = auv_manager.main_auv_process_qualifying:main
+main_gate_node = auv_manager.main_gate_node:main
+

@@ -1,0 +1,60 @@
+# XYZ Octagon camera mounts in base_link [m] (auv_autonomy/vehicle.py, simulation xacro).
+# Rotations: base <- optical frame. Measure the real mounts (docs/CALIBRATION.md).
+/**:
+  ros__parameters:
+    front_rotation:
+    - 0.0
+    - 0.0
+    - 1.0
+    - -1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - -1.0
+    - 0.0
+    front_mount:
+    - 0.295
+    - 0.0
+    - 0.0
+    down_rotation:
+    - 0.0
+    - -1.0
+    - 0.0
+    - -1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - -1.0
+    down_mount:
+    - -0.04
+    - 0.0
+    - -0.205
+    back_rotation:
+    - 1.2246467991473532e-16
+    - 0.0
+    - -1.0
+    - 1.0
+    - 0.0
+    - 1.2246467991473532e-16
+    - 0.0
+    - -1.0
+    - 0.0
+    back_mount:
+    - -0.3
+    - 0.0
+    - 0.0
+    up_rotation:
+    - 0.0
+    - 1.0
+    - 0.0
+    - -1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    - 1.0
+    up_mount:
+    - 0.19
+    - 0.0
+    - 0.115

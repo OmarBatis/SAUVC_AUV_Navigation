@@ -1,0 +1,2 @@
+data: '{"state": "IDLE", "profile": "full_tasks", "reason": "idle", "motion": "hold", "command": [0.0, 0.0, 0.0], "camera": "front", "s...'
+---

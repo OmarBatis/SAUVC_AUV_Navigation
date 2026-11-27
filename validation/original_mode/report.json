@@ -1,0 +1,39 @@
+{
+ "world": "worlds/pool.world (original)",
+ "robot": "urdf/auv.urdf.xacro (original)",
+ "urdf_to_sdf_ok": true,
+ "spawn_service_ok": true,
+ "camera_topics": [
+  "/world/simulation/model/auv/link/base_link/sensor/down_camera/image",
+  "/world/simulation/model/auv/link/base_link/sensor/front_camera/image"
+ ],
+ "frames": {
+  "/world/simulation/model/auv/link/base_link/sensor/front_camera/image": {
+   "file": "front_camera.png",
+   "size": [
+    800,
+    600
+   ],
+   "mean_bgr": [
+    76.0,
+    65.8,
+    33.1
+   ]
+  },
+  "/world/simulation/model/auv/link/base_link/sensor/down_camera/image": {
+   "file": "down_camera.png",
+   "size": [
+    800,
+    600
+   ],
+   "mean_bgr": [
+    74.8,
+    61.5,
+    0.0
+   ]
+  }
+ },
+ "sim_time_s": 9.87,
+ "gz_errors": [],
+ "note": "ros_gz_sim / ros_gz_bridge are not installed in this environment, so the original launch file (launch/simulation.launch.py) was NOT run. This check loads the original world and robot directly: gz sim -s -r --headless-rendering worlds/pool.world --render-engine ogre2 (as in the original launch), spawns urdf/auv.urdf.xacro through /world/simulation/create at the original launch pose (-12, 0, -0.5) and saves one frame per original camera via gz-transport."
+}

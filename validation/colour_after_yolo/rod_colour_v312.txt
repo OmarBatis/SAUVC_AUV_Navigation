@@ -1,0 +1,20 @@
+rod colour, method water:src/object_detection_auv/object_detection/config/colour_model.json seeds [201, 202, 203]
+  water blue    balls  317  right  284  unknown   27  WRONG    6 {'red': 6}
+  water none    balls 3477  right    0  unknown 3252  WRONG  225 {'blue': 51, 'red': 72, 'yellow': 102}
+  water red     balls  344  right  313  unknown   31  WRONG    0 {}
+  water yellow  balls  313  right  269  unknown   44  WRONG    0 {}
+rod colour, method water:src/object_detection_auv/object_detection/config/colour_model.json seeds [204]
+  water blue    balls   98  right   84  unknown   12  WRONG    2 {'red': 2}
+  water none    balls  624  right    0  unknown  603  WRONG   21 {'red': 9, 'blue': 4, 'yellow': 8}
+  water red     balls   97  right   89  unknown    8  WRONG    0 {}
+  water yellow  balls  104  right   87  unknown   17  WRONG    0 {}
+rod colour, method water:src/object_detection_auv/object_detection/config/colour_model_no_water.json seeds [201, 202, 203]
+  clear blue    balls   41  right   41  unknown    0  WRONG    0 {}
+  clear none    balls  722  right    0  unknown  685  WRONG   37 {'yellow': 1, 'red': 27, 'blue': 9}
+  clear red     balls   55  right   50  unknown    5  WRONG    0 {}
+  clear yellow  balls   39  right   30  unknown    9  WRONG    0 {}
+rod colour, method water:src/object_detection_auv/object_detection/config/colour_model_no_water.json seeds [204]
+  clear blue    balls   18  right   15  unknown    2  WRONG    1 {'yellow': 1}
+  clear none    balls  102  right    0  unknown   97  WRONG    5 {'blue': 1, 'yellow': 4}
+  clear red     balls   15  right   14  unknown    1  WRONG    0 {}
+  clear yellow  balls   18  right   12  unknown    6  WRONG    0 {}

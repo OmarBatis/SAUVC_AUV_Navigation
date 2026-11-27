@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <model name="red_drum">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry><mesh><uri>model://competition_pool_model/meshes/red_drum.dae</uri></mesh></geometry>
+      </collision>
+      <visual name="visual">
+        <geometry><mesh><uri>model://competition_pool_model/meshes/red_drum.dae</uri></mesh></geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>

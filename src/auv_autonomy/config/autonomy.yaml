@@ -1,0 +1,74 @@
+/**:
+  ros__parameters:
+    # ── motion ─────────────────────────────────────────────────────────
+    max_speed: 0.45                 # m/s cruise limit (omnidirectional; 50 x 25 m pool: longer transits)
+    precision_speed: 0.12           # m/s in precision / retreat modes
+    uncovered_speed: 0.15           # m/s when moving outside a fresh front/back camera sector
+    uncertain_speed: 0.20           # m/s when absolute XY std exceeds max_localization_std
+    planner_rate: 10.0
+    path_lookahead: 0.65
+    face_travel: true               # cruise legs: face where the vehicle goes, turn first, then drive straight
+    face_travel_distance: 2.5       # m; shorter legs keep the task heading (precision moves stay omnidirectional)
+    yaw_compensation: true          # controller: rotate ramped/held commands with the measured yaw (no curved tracks)
+    forward_acceleration: 0.20      # m/s^2 (controller ramp, also the planner's model)
+    braking_acceleration: 0.25      # m/s^2
+    yaw_acceleration: 0.5           # rad/s^2
+    sensor_latency: 0.45            # s, minimum latency budget in braking rollouts
+    clearance_margin: 0.12          # m added to the 0.585 x 0.461 m XYZ Octagon envelope
+    avoidance_min_range: 1.5        # m, minimum reactive flare trigger (centre to axis)
+    max_localization_std: 0.6       # m; above this: slow down and inflate wall priors (no full stop)
+    cruise_depth: 0.65
+    mission_budget: 840.0           # s of the 900 s game used before forced surfacing
+    # ── freshness ──────────────────────────────────────────────────────
+    camera_timeout: 0.8
+    inference_timeout: 1.8
+    sonar_timeout: 0.35
+    localization_timeout: 0.4
+    map_update_period: 0.15
+    # ── arena prior in the odometry frame (origin at the start position, axes along the pool:
+    #    floor-line heading correction). SAUVC 2027 rulebook v2027.4.1, Figure 5, competition
+    #    pool 50 x 25 m (auv_autonomy/pool.py start_frame_priors(); a test keeps these values
+    #    equal to it). x = from the starting zone toward the gate (across the pool's 25 m width),
+    #    y = left along the pool (toward the qualification end). Published-layout knowledge
+    #    measured on site; ASSUMPTIONS, re-measure in the practice round and edit here.
+    #    Randomized placements are never given here: the vehicle searches for every object.
+    pool_bounds: [-1.0, 24.0, -18.5, 31.5]
+    arena_gate_line_x: 11.0
+    arena_gate_search_half_width: 5.5     # the gate may stand anywhere on its line (rule 9.1)
+    arena_gate_hint_y: 0.0                # lateral gate position seen from the deck before the run (start frame y,
+                                          # + toward the qualification end); 0 = straight ahead. The search dashes there.
+    arena_gate_search_first_side: 1.0     # sweep toward +y first (Figure 5 draws the gate on that side), -1.0 the other way
+    arena_orange_zone_x: [3.0, 7.0]       # orange-flare zone, 4-8 m from the starting-zone wall: never search inside it
+    arena_flare_band_x: [13.4, 18.3]      # Figure 5 hatched band, 14.4-19.3 m from the starting-zone wall
+    arena_flare_band_y: [-15.8, 11.8]     # along the pool: the three drawn flare spots +-3 m (rule: anywhere in the main arena)
+    arena_target_zone_xy: [21.3, 5.5]
+    arena_target_zone_length: 8.0
+    arena_target_zone_width: 2.0
+    arena_surfacing_square_xy: [5.9, 20.3]
+    arena_qual_gate_x: 9.7
+    # ── communication: the team's green lamp in the starting zone (optical_comms) ──────
+    arena_topside_xy: [-0.5, 0.45]
+    arena_listen_range: 16.0              # listen from here (or closer); then 9 m; then give up
+    arena_listen_range_close: 9.0
+    arena_listen_time: 30.0               # >= 3 frames of 4.8 s + team reaction
+    arena_task_order: drums_first         # drums_first | flares_first
+    # Task flares are only taken for targets beyond the gate plane (arena diagram; the orange
+    # flare stands before the gate). false = "anywhere in the main arena" (rule text).
+    arena_task_flares_beyond_gate: true
+    # Gate line parallel to the pool side (rule 9.1): gate normal along the pool axis; a
+    # keypoint-fit normal farther than the tolerance from it is replaced by the axis.
+    arena_gate_normal_axis: [1.0, 0.0]
+    arena_gate_normal_tolerance_deg: 15.0
+    # The altitude measures the drum's inner floor (bottom sonar). Set false by the launch files
+    # with bottom_ranging:=prior: a depth + survey floor PRIOR gives the pool floor, the grasp then
+    # uses the overhead rim height minus 0.29 m.
+    arena_altitude_measures_drum_floor: true
+    # ── perception / VO ────────────────────────────────────────────────
+    vo_path_rate: 1.0
+    vo_scale_error: 0.015           # relative scale error of plane-assisted VO (per metre travelled)
+    vo_heading_error: 0.010         # rad, heading error contribution (per metre travelled)
+    vo_acceleration_bound: 0.40     # m/s^2 physical bound used for untracked intervals
+    vo_max_coast: 0.50              # s of measured-velocity coasting before 'lost'
+    localization_landmark_labels: [gate, orange_flare, red_flare, yellow_flare, blue_flare]
+    detector_total_rate: 12.0
+    conf_threshold: 0.3

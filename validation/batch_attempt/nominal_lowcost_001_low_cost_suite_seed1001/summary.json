@@ -1,0 +1,147 @@
+{
+  "profile": "full_tasks",
+  "ended": true,
+  "requested_order": "R-B-Y",
+  "seed": 1001,
+  "end_reason": "surfaced (attempt ends)",
+  "total_points": 5.0,
+  "points": {
+    "gate": 0,
+    "acquisition": 0,
+    "reacquisition": 0,
+    "flares": 0,
+    "flare_order_bonus": 0,
+    "surfacing": 5,
+    "square_bonus": 0,
+    "gate_touch_penalty": 0,
+    "wall_floor_penalty": 0,
+    "timing_bonus": 0.0
+  },
+  "navigation": false,
+  "acquisition_drum": null,
+  "acquisition_points": null,
+  "pinger_drum": "red_drum_2",
+  "reacquisition": false,
+  "flares_knocked_order": [],
+  "order_released": null,
+  "flare_order_bonus": 0,
+  "surfaced": true,
+  "square_bonus": false,
+  "aborted": null,
+  "gate_touches": 0,
+  "wall_floor_touches": 0,
+  "obstacle_contacts": 0,
+  "contacts": [],
+  "run_time_s": 188.55999999999997,
+  "min_clearance_m": {
+    "gate": 2.981304239832226,
+    "orange_flare": 1.9459134463985206,
+    "blue_flare": 8.582640369549171,
+    "red_flare": 5.163922673776891,
+    "yellow_flare": 6.095503493290469
+  },
+  "localization": {
+    "samples": 2867,
+    "rmse_m": 0.8969379040203154,
+    "max_m": 1.540839417432894,
+    "final_m": 1.540839417432894,
+    "mean_nees_2dof": 3.1575241174884767,
+    "fraction_nees_below_chi2_95": 0.9717474712242763
+  },
+  "qualification": null,
+  "fsm_transitions": 4,
+  "hold_counts": {
+    "diving": 1,
+    "diving to 0.65 m": 2,
+    "localization tracking (tracking)": 1,
+    "no collision-free braking trajectory": 5,
+    "timeout in SEARCH_GATE": 1,
+    "abort": 1
+  },
+  "planner_events": {
+    "motion_hold": 11,
+    "searching gate along prior line": 1800,
+    "flare_avoidance_started": 3
+  },
+  "avoidance_events": [
+    {
+      "label": "orange_flare",
+      "centre_to_axis_m": 3.536945770008521,
+      "trigger_distance_m": 3.5515824372999987,
+      "front_surface_clearance_m": 0.7328252915428457,
+      "speed_m_s": 0.3498090298788238,
+      "latency_s": 0.9209999999999994
+    },
+    {
+      "label": "orange_flare",
+      "centre_to_axis_m": 3.455624016151413,
+      "trigger_distance_m": 3.4852216225157893,
+      "front_surface_clearance_m": 0.6475035376857374,
+      "speed_m_s": 0.360393756040093,
+      "latency_s": 0.6570000000000036
+    },
+    {
+      "label": "orange_flare",
+      "centre_to_axis_m": 3.313184895614209,
+      "trigger_distance_m": 3.3740588596764245,
+      "front_surface_clearance_m": 0.49506441714853394,
+      "speed_m_s": 0.27328873732457815,
+      "latency_s": 0.8269999999999982
+    }
+  ],
+  "planner_compute_ms_p50": 30.3,
+  "planner_compute_ms_p95": 53.3,
+  "sim_span_s": 193.2,
+  "real_time_factor": 0.259,
+  "final_state": "ABORT",
+  "final_tasks": {
+    "navigation": false,
+    "acquisition": "pending",
+    "reacquisition": "pending",
+    "flares": [],
+    "surfacing": "pending",
+    "order_received": null
+  },
+  "pause_duration_s": 4.599999999999994,
+  "transitions": [
+    [
+      3.001,
+      "IDLE",
+      "PREPARE",
+      "mission start requested"
+    ],
+    [
+      3.001,
+      "PREPARE",
+      "DIVE",
+      "preflight checks passed"
+    ],
+    [
+      8.111,
+      "DIVE",
+      "SEARCH_GATE",
+      "submerged at 0.62 m (rule: submerge before leaving start zone)"
+    ],
+    [
+      188.201,
+      "SEARCH_GATE",
+      "ABORT",
+      "SEARCH_GATE timed out"
+    ]
+  ],
+  "claims_vs_referee": {
+    "flares_claimed": [],
+    "flares_false_claims": [],
+    "flares_unclaimed_outcomes": [],
+    "acquisition_claimed": false,
+    "acquisition_scored": false,
+    "reacquisition_claim": "pending",
+    "reacquisition_claimed": false,
+    "reacquisition_scored": false
+  },
+  "run": "001_low_cost_suite_seed1001",
+  "scenario": "low_cost_suite",
+  "scenario_description": "no scanning sonar, no bottom sonars: floor from depth + pool profile, obstacles from cameras",
+  "wall_s": 772.8,
+  "stopped_because": "attempt ended"
+}

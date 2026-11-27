@@ -1,0 +1,27 @@
+running develop
+running egg_info
+creating auv_manager.egg-info
+writing auv_manager.egg-info/PKG-INFO
+writing dependency_links to auv_manager.egg-info/dependency_links.txt
+writing entry points to auv_manager.egg-info/entry_points.txt
+writing requirements to auv_manager.egg-info/requires.txt
+writing top-level names to auv_manager.egg-info/top_level.txt
+writing manifest file 'auv_manager.egg-info/SOURCES.txt'
+reading manifest file 'auv_manager.egg-info/SOURCES.txt'
+writing manifest file 'auv_manager.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/python3.10/site-packages/auv-manager.egg-link (link to .)
+Installing drum_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+Installing example_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+Installing flare_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+Installing main_auv_process script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+Installing main_auv_process_qualifying script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+Installing main_gate_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/lib/auv_manager
+
+Installed /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager
+running symlink_data
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/share/ament_index
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/share/ament_index/resource_index
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/share/ament_index/resource_index/packages
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager/resource/auv_manager -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/share/ament_index/resource_index/packages
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_manager/package.xml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_manager/share/auv_manager

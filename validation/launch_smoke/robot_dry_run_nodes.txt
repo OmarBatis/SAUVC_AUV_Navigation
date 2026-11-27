@@ -1,0 +1,13 @@
+/acoustic_estimator
+/autonomy_controller
+/autonomy_controller
+/autonomy_planner
+/comms_receiver
+/floor_plane_prior
+/manipulator_supervisor
+/metric_localizer
+/stm32_bridge
+/task_perception
+/three_camera_detector
+/thruster_manager
+/visual_estimator

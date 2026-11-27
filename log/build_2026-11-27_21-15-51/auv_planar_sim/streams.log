@@ -1,0 +1,155 @@
+[0.029s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/simple_auv_simulation -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim
+[0.288s] -- The C compiler identification is GNU 11.4.0
+[0.819s] -- The CXX compiler identification is GNU 11.4.0
+[1.282s] -- Detecting C compiler ABI info
+[1.491s] -- Detecting C compiler ABI info - done
+[1.496s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.496s] -- Detecting C compile features
+[1.496s] -- Detecting C compile features - done
+[1.498s] -- Detecting CXX compiler ABI info
+[1.688s] -- Detecting CXX compiler ABI info - done
+[1.693s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.693s] -- Detecting CXX compile features
+[1.694s] -- Detecting CXX compile features - done
+[1.695s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.809s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.855s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.920s] -- Configuring done
+[1.923s] -- Generating done
+[1.924s] -- Build files have been written to: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim
+[1.927s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/simple_auv_simulation -DBUILD_TESTING=OFF -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim
+[1.928s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim -- -j12 -l12
+[1.954s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim -- -j12 -l12
+[1.961s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim
+[1.965s] -- Install configuration: "Release"
+[1.966s] -- Execute custom install script
+[1.966s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/launch/simulation.launch.py
+[1.972s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/launch/simulation.launch.py:Zone.Identifier
+[1.977s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/launch/simulation_qualifying.launch.py
+[1.982s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/launch/simulation_qualifying.launch.py:Zone.Identifier
+[1.989s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/urdf/auv.urdf.xacro
+[1.994s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/urdf/auv.urdf.xacro.backup
+[2.001s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/urdf/auv.urdf.xacro.backup:Zone.Identifier
+[2.006s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/urdf/auv.urdf.xacro:Zone.Identifier
+[2.012s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/urdf/auv_autonomy.urdf.xacro
+[2.018s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/urdf/auv_autonomy.urdf.xacro:Zone.Identifier
+[2.023s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/urdf/auv_octagon.urdf.xacro
+[2.028s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/urdf/auv_octagon.urdf.xacro:Zone.Identifier
+[2.035s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/worlds/pool.world
+[2.040s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/worlds/pool.world:Zone.Identifier
+[2.046s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/worlds/sauvc_2027.world
+[2.051s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/worlds/sauvc_2027.world:Zone.Identifier
+[2.056s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/worlds/underwater.world
+[2.062s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/worlds/underwater.world:Zone.Identifier
+[2.068s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/auv_v3_body.dae
+[2.073s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/auv_v3_body.dae:Zone.Identifier
+[2.079s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/blue_drum/model.config
+[2.085s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/blue_drum/model.config:Zone.Identifier
+[2.090s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/blue_drum/model.sdf
+[2.096s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/blue_drum/model.sdf:Zone.Identifier
+[2.101s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/blue_flare/model.config
+[2.107s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/blue_flare/model.config:Zone.Identifier
+[2.112s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/blue_flare/model.sdf
+[2.117s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/blue_flare/model.sdf:Zone.Identifier
+[2.123s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/blue_drum.dae
+[2.128s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/blue_drum.dae:Zone.Identifier
+[2.134s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/blue_flare.dae
+[2.139s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/blue_flare.dae:Zone.Identifier
+[2.145s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/gate.dae
+[2.152s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/gate.dae:Zone.Identifier
+[2.158s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/golf.dae
+[2.163s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/golf.dae:Zone.Identifier
+[2.169s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/orange_flare.dae
+[2.174s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/orange_flare.dae:Zone.Identifier
+[2.180s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/red_drum.dae
+[2.185s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/red_drum.dae:Zone.Identifier
+[2.190s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/red_flare.dae
+[2.196s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/red_flare.dae:Zone.Identifier
+[2.202s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/yellow_flare.dae
+[2.208s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/meshes/yellow_flare.dae:Zone.Identifier
+[2.213s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/model.config
+[2.218s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/model.config:Zone.Identifier
+[2.224s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/model.sdf
+[2.229s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/model.sdf:Zone.Identifier
+[2.235s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/textures/Entire.jpg
+[2.241s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/textures/Entire.jpg:Zone.Identifier
+[2.246s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/textures/Entire.png
+[2.251s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/competition_pool_model/textures/Entire.png:Zone.Identifier
+[2.257s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/gate/model.config
+[2.262s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/gate/model.config:Zone.Identifier
+[2.268s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/gate/model.sdf
+[2.273s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/gate/model.sdf:Zone.Identifier
+[2.279s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/orange_flare/model.config
+[2.284s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/orange_flare/model.config:Zone.Identifier
+[2.290s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/orange_flare/model.sdf
+[2.296s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/orange_flare/model.sdf:Zone.Identifier
+[2.302s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/red_drum/model.config
+[2.307s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/red_drum/model.config:Zone.Identifier
+[2.313s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/red_drum/model.sdf
+[2.318s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/red_drum/model.sdf:Zone.Identifier
+[2.324s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/red_flare/model.config
+[2.351s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/red_flare/model.config:Zone.Identifier
+[2.353s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/red_flare/model.sdf
+[2.358s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/red_flare/model.sdf:Zone.Identifier
+[2.364s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/rov_v2_body.dae
+[2.370s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/rov_v2_body.dae:Zone.Identifier
+[2.376s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/end_0.png
+[2.382s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/end_0.png:Zone.Identifier
+[2.387s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/end_1.png
+[2.393s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/end_1.png:Zone.Identifier
+[2.398s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/end_2.png
+[2.404s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/end_2.png:Zone.Identifier
+[2.409s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/lane_0.png
+[2.414s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/lane_0.png:Zone.Identifier
+[2.421s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/lane_1.png
+[2.426s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/lane_1.png:Zone.Identifier
+[2.431s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/lane_2.png
+[2.437s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/lane_2.png:Zone.Identifier
+[2.442s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/wall_0.png
+[2.448s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/wall_0.png:Zone.Identifier
+[2.453s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/wall_1.png
+[2.458s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/wall_1.png:Zone.Identifier
+[2.464s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/wall_2.png
+[2.470s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/materials/textures/wall_2.png:Zone.Identifier
+[2.476s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/meshes/pool.mtl
+[2.481s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/meshes/pool.mtl:Zone.Identifier
+[2.487s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/meshes/pool.obj
+[2.493s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/meshes/pool.obj:Zone.Identifier
+[2.500s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/model.config
+[2.505s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/model.config:Zone.Identifier
+[2.511s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/model.sdf
+[2.517s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027/model.sdf:Zone.Identifier
+[2.522s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027_plain/meshes/pool.mtl
+[2.527s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027_plain/meshes/pool.mtl:Zone.Identifier
+[2.533s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027_plain/meshes/pool.obj
+[2.538s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027_plain/meshes/pool.obj:Zone.Identifier
+[2.544s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027_plain/model.config
+[2.549s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027_plain/model.config:Zone.Identifier
+[2.554s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027_plain/model.sdf
+[2.560s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/sauvc_pool_2027_plain/model.sdf:Zone.Identifier
+[2.566s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/yellow_flare/model.config
+[2.572s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/yellow_flare/model.config:Zone.Identifier
+[2.577s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/yellow_flare/model.sdf
+[2.582s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/models/yellow_flare/model.sdf:Zone.Identifier
+[2.588s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/rviz/auv.rviz
+[2.593s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/rviz/auv.rviz:Zone.Identifier
+[2.599s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/config/ros_gz_bridge.yaml
+[2.605s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/config/ros_gz_bridge.yaml:Zone.Identifier
+[2.611s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/lib/auv_planar_sim/auv_6dof_controller.py
+[2.616s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/lib/auv_planar_sim/auv_teleop.py
+[2.622s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/ament_index/resource_index/package_run_dependencies/auv_planar_sim
+[2.627s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/ament_index/resource_index/parent_prefix_path/auv_planar_sim
+[2.633s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/environment/ament_prefix_path.sh
+[2.640s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/environment/ament_prefix_path.dsv
+[2.646s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/environment/path.sh
+[2.651s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/environment/path.dsv
+[2.658s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/local_setup.bash
+[2.663s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/local_setup.sh
+[2.669s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/local_setup.zsh
+[2.674s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/local_setup.dsv
+[2.680s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/package.dsv
+[2.685s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/ament_index/resource_index/packages/auv_planar_sim
+[2.690s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/cmake/auv_planar_simConfig.cmake
+[2.696s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/cmake/auv_planar_simConfig-version.cmake
+[2.702s] -- Symlinking: /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_planar_sim/share/auv_planar_sim/package.xml
+[2.708s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_planar_sim

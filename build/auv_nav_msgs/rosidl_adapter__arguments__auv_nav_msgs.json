@@ -1,0 +1,13 @@
+{
+  "package_name": "auv_nav_msgs",
+  "non_idl_tuples": [
+    "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs:msg/Target.msg",
+    "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs:msg/TargetArray.msg",
+    "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs:msg/HydrophoneFrame.msg",
+    "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs:msg/PingerBearing.msg",
+    "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs:msg/PingerEstimate.msg",
+    "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs:msg/BallObservation.msg",
+    "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs:msg/BallObservationArray.msg",
+    "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/auv_nav_msgs:msg/ManipulatorState.msg"
+  ]
+}

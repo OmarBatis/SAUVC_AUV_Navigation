@@ -1,0 +1,4 @@
+source;share/xyz_octagon_1_line_assembly/local_setup.bash
+source;share/xyz_octagon_1_line_assembly/local_setup.dsv
+source;share/xyz_octagon_1_line_assembly/local_setup.sh
+source;share/xyz_octagon_1_line_assembly/local_setup.zsh

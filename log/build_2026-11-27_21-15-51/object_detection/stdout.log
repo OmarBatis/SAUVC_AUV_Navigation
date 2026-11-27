@@ -1,0 +1,35 @@
+running develop
+running egg_info
+creating object_detection.egg-info
+writing object_detection.egg-info/PKG-INFO
+writing dependency_links to object_detection.egg-info/dependency_links.txt
+writing entry points to object_detection.egg-info/entry_points.txt
+writing requirements to object_detection.egg-info/requires.txt
+writing top-level names to object_detection.egg-info/top_level.txt
+writing manifest file 'object_detection.egg-info/SOURCES.txt'
+reading manifest file 'object_detection.egg-info/SOURCES.txt'
+writing manifest file 'object_detection.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/lib/python3.10/site-packages/object-detection.egg-link (link to .)
+Installing detector_node script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/lib/object_detection
+
+Installed /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection
+running symlink_data
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/ament_index
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/ament_index/resource_index
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/ament_index/resource_index/packages
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/resource/object_detection -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/ament_index/resource_index/packages
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/package.xml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/launch
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/launch/detector.launch.py -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/launch
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/shape3_from_best4.onnx:Zone.Identifier -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/shape3_from_best4.torchscript -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/shape3_from_best4.onnx -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/shape3_from_best4.torchscript:Zone.Identifier -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/MODEL_CARD.json:Zone.Identifier -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/models3/MODEL_CARD.json -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/weights
+creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/config
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/config/colour_model.json -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/config
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/config/colour_model_no_water.json -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/config
+symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/object_detection/object_detection/config/colour.json -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/object_detection/share/object_detection/config

@@ -1,0 +1,70 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-9f3e63a1de3994f63533.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "xyz_octagon_1_line_assembly",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-b2aeb9b016b0ccafe721.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xyz_octagon_1_line_assembly_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xyz_octagon_1_line_assembly_uninstall-Release-85b0faa331f2a9f2aad8.json",
+					"name" : "xyz_octagon_1_line_assembly_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/xyz_octagon_1_line_assembly",
+		"source" : "/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/src/xyz_octagon_1_line_assembly"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

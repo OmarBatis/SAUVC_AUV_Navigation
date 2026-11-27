@@ -1,0 +1,27 @@
+colour_model.json {"Flare": {"red": 794, "yellow": 924, "blue": 305, "orange": 1034, "background": 18}, "Drum": {"red": 3231, "blue": 7, "background": 97}} {'min_posterior': 0.95, 'min_snr': 2.0, 'max_mahalanobis2': None, 'min_flare_height_fraction': 0.12, 'max_black_rows': 0.25}
+colour_model_no_water.json {"Flare": {"red": 1122, "yellow": 1284, "blue": 696, "orange": 1344, "background": 36}, "Drum": {"red": 4318, "blue": 278, "background": 146}}
+## water_contrast, leave-one-layout-out over training seeds 101-104 (water model in water, no-water model on the bare render)
+all objects                    9219  correct  85.1%  unknown  14.9%  WRONG  0.03% (3)  wrong-of-decided  0.04%
+objects in water (no clear)    6430  correct  87.9%  unknown  12.1%  WRONG  0.03% (2)  wrong-of-decided  0.04%
+  blue_drum (water)               7  correct  14.3%  unknown  85.7%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  blue_flare (water)            314  correct  80.6%  unknown  19.4%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  orange_flare (water)         1058  correct  81.7%  unknown  18.3%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  red_drum (water)             3271  correct  93.8%  unknown   6.2%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  red_flare (water)             820  correct  87.8%  unknown  12.2%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  yellow_flare (water)          960  correct  77.6%  unknown  22.2%  WRONG  0.21% (2)  wrong-of-decided  0.27%
+  distance 0-2 m (water)       1460  correct  98.6%  unknown   1.3%  WRONG  0.07% (1)  wrong-of-decided  0.07%
+  distance 2-4 m (water)       1856  correct  94.1%  unknown   5.9%  WRONG  0.05% (1)  wrong-of-decided  0.06%
+  distance 4-6 m (water)       1379  correct  91.0%  unknown   9.0%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  distance 6-99 m (water)      1735  correct  69.8%  unknown  30.2%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  water clear (400x300)        2789  correct  78.6%  unknown  21.4%  WRONG  0.04% (1)  wrong-of-decided  0.05%
+  water pool (400x300)         2897  correct  88.7%  unknown  11.2%  WRONG  0.03% (1)  wrong-of-decided  0.04%
+  water turbid (400x300)        517  correct  80.7%  unknown  19.1%  WRONG  0.19% (1)  wrong-of-decided  0.24%
+  water dim (400x300)          1189  correct  93.5%  unknown   6.5%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  800x600 pool                 1827  correct  84.9%  unknown  15.1%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  confusions: blue_drum->red 1, yellow_flare->orange 1, yellow_flare->red 1
+  confusions in water: yellow_flare->orange 1, yellow_flare->red 1
+  boxes on no task object: 303, given a colour: 6 (Drum blue pool, Drum blue pool, Drum red pool, Drum red clear, Drum red clear, Drum blue pool)
+  loose boxes on a real object (IoU < 0.3, centre within 0.6 widths): 0, given a colour: 0, of which the object's own colour: 0
+  wrong: 101 s101_0097.png ci_turbid_1 yellow_flare -> red dist 1.9 [39, 124, 65, 236] snr 2.5
+  wrong: 103 s103_0115.png ci_pool_2 yellow_flare -> orange dist 3.9 [241, 130, 246, 182] snr 11.0
+  wrong: 103 s103_0273.png ci_clear_0 blue_drum -> red dist 5.7 [36, 164, 67, 182] snr 4.8

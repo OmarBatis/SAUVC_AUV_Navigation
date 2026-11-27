@@ -1,0 +1,4 @@
+{"seed": 3, "success": true, "floor_reference_matches": 0, "gate_anchors": 1, "final_std_m": 0.2983833635505404, "updates": 5, "compute_ms_p50_p95_max": [12.989426999865827, 19.182297649922475, 19.43167099943821]}
+{"seed": 7, "success": true, "floor_reference_matches": 0, "gate_anchors": 1, "final_std_m": 0.29856426780308376, "updates": 5, "compute_ms_p50_p95_max": [14.412294499834388, 16.718371499564455, 16.766786999141914]}
+{"seed": 11, "success": true, "floor_reference_matches": 0, "gate_anchors": 1, "final_std_m": 0.29847233805479845, "updates": 5, "compute_ms_p50_p95_max": [13.716068499888934, 22.028828500060623, 23.995063000256778]}
+{"seed": 23, "success": true, "floor_reference_matches": 0, "gate_anchors": 1, "final_std_m": 0.2986344385720638, "updates": 4, "compute_ms_p50_p95_max": [11.846664000131568, 14.662075599926537, 15.210288999696786]}

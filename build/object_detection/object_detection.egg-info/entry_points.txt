@@ -1,0 +1,3 @@
+[console_scripts]
+detector_node = object_detection.detector_node:main
+

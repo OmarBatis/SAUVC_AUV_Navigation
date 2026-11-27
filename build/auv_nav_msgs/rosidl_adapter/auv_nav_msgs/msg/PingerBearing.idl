@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from auv_nav_msgs/msg/PingerBearing.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Vector3.idl"
+#include "std_msgs/msg/Header.idl"
+
+module auv_nav_msgs {
+  module msg {
+    struct PingerBearing {
+      std_msgs::msg::Header header;
+
+      boolean valid;
+
+      float frequency_hz;
+
+      float snr_db;
+
+      geometry_msgs::msg::Vector3 direction;
+
+      float angular_std_rad;
+
+      string reason;
+    };
+  };
+};

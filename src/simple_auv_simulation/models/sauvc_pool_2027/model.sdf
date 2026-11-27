@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="sauvc_pool_2027">
+    <static>true</static>
+    <link name="pool_shell">
+      <visual name="end_0"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/end_0.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/end_0.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="end_1"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/end_1.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/end_1.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="end_2"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/end_2.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/end_2.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="lane_0"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/lane_0.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/lane_0.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="lane_1"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/lane_1.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/lane_1.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="lane_2"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/lane_2.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/lane_2.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="target_0"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/target_0.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/target_0.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="target_1"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/target_1.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/target_1.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="target_2"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/target_2.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/target_2.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="tile_0"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/tile_0.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/tile_0.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="tile_1"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/tile_1.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/tile_1.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="tile_2"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/tile_2.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/tile_2.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="wall_0"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/wall_0.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/wall_0.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="wall_1"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/wall_1.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/wall_1.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+      <visual name="wall_2"><geometry><mesh><uri>model://sauvc_pool_2027/meshes/wall_2.obj</uri></mesh></geometry>
+        <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse><specular>0.05 0.05 0.05 1</specular><pbr><metal><albedo_map>materials/textures/wall_2.png</albedo_map><metalness>0.0</metalness><roughness>0.7</roughness></metal></pbr></material></visual>
+    </link>
+    <link name="floor_shallow">
+      <pose>0.0000 24.1000 -1.3800 0.0000 0.0000 0.0000</pose>
+      <collision name="floor_shallow_collision"><geometry><box><size>25.0000 1.8000 0.2000</size></box></geometry></collision>
+    </link>
+    <link name="floor_deep">
+      <pose>0.0000 -9.6500 -2.1000 0.0000 0.0000 0.0000</pose>
+      <collision name="floor_deep_collision"><geometry><box><size>25.0000 30.7000 0.2000</size></box></geometry></collision>
+    </link>
+    <link name="floor_slope">
+      <pose>0.0000 14.4541 -1.7399 0.0411 0.0000 0.0000</pose>
+      <collision name="floor_slope_collision"><geometry><box><size>25.0000 17.5148 0.2000</size></box></geometry></collision>
+    </link>
+    <link name="wall_start_side">
+      <pose>-12.6500 0.0000 -1.0000 0.0000 0.0000 0.0000</pose>
+      <collision name="wall_start_side_collision"><geometry><box><size>0.3000 50.6000 2.6000</size></box></geometry></collision>
+    </link>
+    <link name="wall_far_side">
+      <pose>12.6500 0.0000 -1.0000 0.0000 0.0000 0.0000</pose>
+      <collision name="wall_far_side_collision"><geometry><box><size>0.3000 50.6000 2.6000</size></box></geometry></collision>
+    </link>
+    <link name="wall_shallow_end">
+      <pose>0.0000 25.1500 -1.0000 0.0000 0.0000 0.0000</pose>
+      <collision name="wall_shallow_end_collision"><geometry><box><size>25.0000 0.3000 2.6000</size></box></geometry></collision>
+    </link>
+    <link name="wall_deep_end">
+      <pose>0.0000 -25.1500 -1.0000 0.0000 0.0000 0.0000</pose>
+      <collision name="wall_deep_end_collision"><geometry><box><size>25.0000 0.3000 2.6000</size></box></geometry></collision>
+    </link>
+    <link name="deck_start_side">
+      <pose>-14.8000 0.0000 0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="deck_start_side_visual"><geometry><box><size>4.0000 58.6000 0.1000</size></box></geometry>
+        <material><ambient>0.70 0.72 0.74 1</ambient><diffuse>0.70 0.72 0.74 1</diffuse></material></visual>
+    </link>
+    <link name="deck_far_side">
+      <pose>14.8000 0.0000 0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="deck_far_side_visual"><geometry><box><size>4.0000 58.6000 0.1000</size></box></geometry>
+        <material><ambient>0.70 0.72 0.74 1</ambient><diffuse>0.70 0.72 0.74 1</diffuse></material></visual>
+    </link>
+    <link name="deck_shallow_end">
+      <pose>0.0000 27.3000 0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="deck_shallow_end_visual"><geometry><box><size>25.6000 4.0000 0.1000</size></box></geometry>
+        <material><ambient>0.70 0.72 0.74 1</ambient><diffuse>0.70 0.72 0.74 1</diffuse></material></visual>
+    </link>
+    <link name="deck_deep_end">
+      <pose>0.0000 -27.3000 0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="deck_deep_end_visual"><geometry><box><size>25.6000 4.0000 0.1000</size></box></geometry>
+        <material><ambient>0.70 0.72 0.74 1</ambient><diffuse>0.70 0.72 0.74 1</diffuse></material></visual>
+    </link>
+    <link name="coping_start_side">
+      <pose>-12.6500 0.0000 0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="coping_start_side_visual"><geometry><box><size>0.3000 50.6000 0.1000</size></box></geometry>
+        <material><ambient>0.86 0.87 0.86 1</ambient><diffuse>0.86 0.87 0.86 1</diffuse></material></visual>
+    </link>
+    <link name="coping_far_side">
+      <pose>12.6500 0.0000 0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="coping_far_side_visual"><geometry><box><size>0.3000 50.6000 0.1000</size></box></geometry>
+        <material><ambient>0.86 0.87 0.86 1</ambient><diffuse>0.86 0.87 0.86 1</diffuse></material></visual>
+    </link>
+    <link name="coping_shallow_end">
+      <pose>0.0000 25.1500 0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="coping_shallow_end_visual"><geometry><box><size>25.0000 0.3000 0.1000</size></box></geometry>
+        <material><ambient>0.86 0.87 0.86 1</ambient><diffuse>0.86 0.87 0.86 1</diffuse></material></visual>
+    </link>
+    <link name="coping_deep_end">
+      <pose>0.0000 -25.1500 0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="coping_deep_end_visual"><geometry><box><size>25.0000 0.3000 0.1000</size></box></geometry>
+        <material><ambient>0.86 0.87 0.86 1</ambient><diffuse>0.86 0.87 0.86 1</diffuse></material></visual>
+    </link>
+    <link name="water_surface">
+      <pose>0 0 -0.0025 0 0 0</pose>
+      <visual name="water_surface_visual"><geometry><box><size>25.0000 50.0000 0.0050</size></box></geometry>
+        <material><ambient>0.0 0.3 0.5 0.5</ambient><diffuse>0.0 0.5 0.8 0.6</diffuse><specular>1.0 1.0 1.0 0.8</specular></material><transparency>0.4</transparency></visual>
+    </link>
+    <link name="start_zone_a">
+      <pose>-11.5000 -5.8000 0.0000 0.0000 0.0000 0.0000</pose>
+      <visual name="start_zone_a_visual"><geometry><box><size>1.4000 0.0400 0.0400</size></box></geometry>
+        <material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse></material></visual>
+    </link>
+    <link name="start_zone_b">
+      <pose>-11.5000 -7.2000 0.0000 0.0000 0.0000 0.0000</pose>
+      <visual name="start_zone_b_visual"><geometry><box><size>1.4000 0.0400 0.0400</size></box></geometry>
+        <material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse></material></visual>
+    </link>
+    <link name="start_zone_c">
+      <pose>-10.8000 -6.5000 0.0000 0.0000 0.0000 0.0000</pose>
+      <visual name="start_zone_c_visual"><geometry><box><size>0.0400 1.4000 0.0400</size></box></geometry>
+        <material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse></material></visual>
+    </link>
+    <link name="start_zone_d">
+      <pose>-12.2000 -6.5000 0.0000 0.0000 0.0000 0.0000</pose>
+      <visual name="start_zone_d_visual"><geometry><box><size>0.0400 1.4000 0.0400</size></box></geometry>
+        <material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse></material></visual>
+    </link>
+    <link name="qual_start_mark_0">
+      <pose>-9.9000 24.9940 -0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="qual_start_mark_0_visual"><geometry><box><size>1.0000 0.0100 0.4000</size></box></geometry>
+        <material><ambient>0.75 0.55 0.10 1</ambient><diffuse>0.75 0.55 0.10 1</diffuse></material></visual>
+    </link>
+    <link name="qual_start_mark_1">
+      <pose>-0.5000 24.9940 -0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="qual_start_mark_1_visual"><geometry><box><size>1.0000 0.0100 0.4000</size></box></geometry>
+        <material><ambient>0.75 0.55 0.10 1</ambient><diffuse>0.75 0.55 0.10 1</diffuse></material></visual>
+    </link>
+    <link name="qual_start_mark_2">
+      <pose>10.0000 24.9940 -0.2500 0.0000 0.0000 0.0000</pose>
+      <visual name="qual_start_mark_2_visual"><geometry><box><size>1.0000 0.0100 0.4000</size></box></geometry>
+        <material><ambient>0.75 0.55 0.10 1</ambient><diffuse>0.75 0.55 0.10 1</diffuse></material></visual>
+    </link>
+  </model>
+</sdf>

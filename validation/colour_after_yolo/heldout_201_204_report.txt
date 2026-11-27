@@ -1,0 +1,108 @@
+## FINAL method, layout 204 (rendered after the method was final: untouched held-out check)
+all objects                    2072  correct  84.1%  unknown  15.8%  WRONG  0.05% (1)  wrong-of-decided  0.06%
+objects in water (no clear)    1412  correct  88.4%  unknown  11.5%  WRONG  0.07% (1)  wrong-of-decided  0.08%
+  blue_drum (water)               8  correct  50.0%  unknown  50.0%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  blue_flare (water)             64  correct  81.2%  unknown  18.8%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  orange_flare (water)          197  correct  76.1%  unknown  23.4%  WRONG  0.51% (1)  wrong-of-decided  0.66%
+  red_drum (water)              791  correct  93.9%  unknown   6.1%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  red_flare (water)             131  correct  87.8%  unknown  12.2%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  yellow_flare (water)          221  correct  83.3%  unknown  16.7%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  distance 0-2 m (water)        310  correct  97.4%  unknown   2.6%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  distance 2-4 m (water)        413  correct  91.3%  unknown   8.7%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  distance 4-6 m (water)        266  correct  94.7%  unknown   4.9%  WRONG  0.38% (1)  wrong-of-decided  0.40%
+  distance 6-99 m (water)       423  correct  74.9%  unknown  25.1%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  water clear (400x300)         660  correct  75.0%  unknown  25.0%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  water pool (400x300)          614  correct  94.5%  unknown   5.5%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  water turbid (400x300)        107  correct  72.0%  unknown  27.1%  WRONG  0.93% (1)  wrong-of-decided  1.28%
+  water dim (400x300)           257  correct  92.2%  unknown   7.8%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  800x600 pool                  434  correct  81.6%  unknown  18.4%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  confusions: orange_flare->yellow 1
+  confusions in water: orange_flare->yellow 1
+  boxes on no task object: 76, given a colour: 3 (Flare blue turbid, Drum blue clear, Drum blue clear)
+  loose boxes on a real object (IoU < 0.3, centre within 0.6 widths): 7, given a colour: 3, of which the object's own colour: 3
+  coloured box on no task object: seed 204 s204_0007.png ci_turbid_1 Flare [129, 198, 137, 238] -> blue
+  wrong: seed 204 s204_0042.png ci_turbid_1 orange_flare -> yellow 4.0 m box [189, 89, 210, 167]
+  coloured box on no task object: seed 204 s204_0093.png ci_clear_0 Drum [216, 152, 222, 189] -> blue
+  coloured box on no task object: seed 204 s204_0151.png ci_clear_0 Drum [199, 150, 205, 186] -> blue
+
+## OLD v3.1.1 method, layout 204
+all objects                    2072  correct  69.1%  unknown  22.4%  WRONG  8.49% (176)  wrong-of-decided 10.95%
+objects in water (no clear)    1412  correct  65.2%  unknown  23.4%  WRONG 11.47% (162)  wrong-of-decided 14.97%
+  blue_drum (water)               8  correct  12.5%  unknown  87.5%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  blue_flare (water)             64  correct  25.0%  unknown  75.0%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  orange_flare (water)          197  correct  15.7%  unknown  62.4%  WRONG 21.83% (43)  wrong-of-decided 58.11%
+  red_drum (water)              791  correct  94.8%  unknown   5.2%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  red_flare (water)             131  correct  91.6%  unknown   8.4%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  yellow_flare (water)          221  correct   0.9%  unknown  45.2%  WRONG 53.85% (119)  wrong-of-decided 98.35%
+  distance 0-2 m (water)        310  correct  60.0%  unknown  22.6%  WRONG 17.42% (54)  wrong-of-decided 22.50%
+  distance 2-4 m (water)        413  correct  57.6%  unknown  26.2%  WRONG 16.22% (67)  wrong-of-decided 21.97%
+  distance 4-6 m (water)        266  correct  67.3%  unknown  24.8%  WRONG  7.89% (21)  wrong-of-decided 10.50%
+  distance 6-99 m (water)       423  correct  74.9%  unknown  20.3%  WRONG  4.73% (20)  wrong-of-decided  5.93%
+  water clear (400x300)         660  correct  77.6%  unknown  20.3%  WRONG  2.12% (14)  wrong-of-decided  2.66%
+  water pool (400x300)          614  correct  69.7%  unknown  19.2%  WRONG 11.07% (68)  wrong-of-decided 13.71%
+  water turbid (400x300)        107  correct  57.9%  unknown  28.0%  WRONG 14.02% (15)  wrong-of-decided 19.48%
+  water dim (400x300)           257  correct  68.1%  unknown  21.0%  WRONG 10.89% (28)  wrong-of-decided 13.79%
+  800x600 pool                  434  correct  58.8%  unknown  29.5%  WRONG 11.75% (51)  wrong-of-decided 16.67%
+  confusions: orange_flare->blue 3, orange_flare->red 44, yellow_flare->blue 2, yellow_flare->orange 119, yellow_flare->red 8
+  confusions in water: orange_flare->red 43, yellow_flare->orange 111, yellow_flare->red 8
+  boxes on no task object: 76, given a colour: 22 (Flare blue clear, Drum blue clear, Drum red pool, Flare blue clear, Drum red pool, Drum blue clear, Drum red pool, Drum red pool, Flare blue clear, Flare blue clear, Drum red turbid, Drum red turbid)
+  loose boxes on a real object (IoU < 0.3, centre within 0.6 widths): 7, given a colour: 4, of which the object's own colour: 4
+
+## FINAL method, all held-out layouts 201-204
+all objects                    8776  correct  84.1%  unknown  15.8%  WRONG  0.08% (7)  wrong-of-decided  0.09%
+objects in water (no clear)    5810  correct  89.5%  unknown  10.4%  WRONG  0.12% (7)  wrong-of-decided  0.13%
+  blue_drum (water)              11  correct  45.5%  unknown  54.5%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  blue_flare (water)            265  correct  84.5%  unknown  15.5%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  orange_flare (water)          944  correct  85.5%  unknown  14.3%  WRONG  0.21% (2)  wrong-of-decided  0.25%
+  red_drum (water)             3002  correct  93.8%  unknown   6.2%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  red_flare (water)             652  correct  89.9%  unknown   9.8%  WRONG  0.31% (2)  wrong-of-decided  0.34%
+  yellow_flare (water)          936  correct  81.6%  unknown  18.1%  WRONG  0.32% (3)  wrong-of-decided  0.39%
+  distance 0-2 m (water)       1280  correct  97.1%  unknown   2.9%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  distance 2-4 m (water)       1835  correct  93.6%  unknown   6.2%  WRONG  0.16% (3)  wrong-of-decided  0.17%
+  distance 4-6 m (water)       1159  correct  94.4%  unknown   5.3%  WRONG  0.35% (4)  wrong-of-decided  0.36%
+  distance 6-99 m (water)      1536  correct  74.6%  unknown  25.4%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  water clear (400x300)        2966  correct  73.5%  unknown  26.5%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  water pool (400x300)         2642  correct  92.2%  unknown   7.7%  WRONG  0.11% (3)  wrong-of-decided  0.12%
+  water turbid (400x300)        473  correct  76.3%  unknown  22.8%  WRONG  0.85% (4)  wrong-of-decided  1.10%
+  water dim (400x300)          1089  correct  93.0%  unknown   7.0%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  800x600 pool                 1606  correct  86.7%  unknown  13.3%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  confusions: orange_flare->red 1, orange_flare->yellow 1, red_flare->orange 2, yellow_flare->orange 1, yellow_flare->red 2
+  confusions in water: orange_flare->red 1, orange_flare->yellow 1, red_flare->orange 2, yellow_flare->orange 1, yellow_flare->red 2
+  boxes on no task object: 228, given a colour: 6 (Flare red turbid, Drum red dim, Flare orange pool, Flare blue turbid, Drum blue clear, Drum blue clear)
+  loose boxes on a real object (IoU < 0.3, centre within 0.6 widths): 18, given a colour: 8, of which the object's own colour: 8
+  wrong: seed 201 s201_0060.png ci_turbid_1 orange_flare -> red 4.0 m box [187, 109, 213, 198]
+  wrong: seed 201 s201_0175.png ci_turbid_1 yellow_flare -> red 2.4 m box [102, 100, 125, 191]
+  coloured box on no task object: seed 202 s202_0011.png ci_turbid_1 Flare [118, 35, 199, 212] -> red
+  coloured box on no task object: seed 202 s202_0165.png ci_dim_1 Drum [132, 173, 144, 180] -> red
+  wrong: seed 202 s202_0191.png ci_pool_1 yellow_flare -> orange 3.3 m box [348, 118, 356, 178]
+  wrong: seed 203 s203_0125.png ci_turbid_1 yellow_flare -> red 3.0 m box [171, 118, 189, 189]
+  coloured box on no task object: seed 203 s203_0126.png ci_pool_1 Flare [26, 0, 82, 273] -> orange
+  wrong: seed 203 s203_0221.png ci_pool_1 red_flare -> orange 5.2 m box [237, 144, 246, 184]
+  wrong: seed 203 s203_0221.png ci_pool_2 red_flare -> orange 5.2 m box [239, 144, 244, 184]
+  coloured box on no task object: seed 204 s204_0007.png ci_turbid_1 Flare [129, 198, 137, 238] -> blue
+  wrong: seed 204 s204_0042.png ci_turbid_1 orange_flare -> yellow 4.0 m box [189, 89, 210, 167]
+  coloured box on no task object: seed 204 s204_0093.png ci_clear_0 Drum [216, 152, 222, 189] -> blue
+  coloured box on no task object: seed 204 s204_0151.png ci_clear_0 Drum [199, 150, 205, 186] -> blue
+
+## OLD v3.1.1 method (hue ranges + grey world), all held-out layouts 201-204, same YOLO boxes
+all objects                    8776  correct  63.3%  unknown  28.0%  WRONG  8.71% (764)  wrong-of-decided 12.09%
+objects in water (no clear)    5810  correct  60.5%  unknown  27.5%  WRONG 11.94% (694)  wrong-of-decided 16.48%
+  blue_drum (water)              11  correct   9.1%  unknown  90.9%  WRONG  0.00% (0)  wrong-of-decided  0.00%
+  blue_flare (water)            265  correct  13.6%  unknown  86.0%  WRONG  0.38% (1)  wrong-of-decided  2.70%
+  orange_flare (water)          944  correct   7.7%  unknown  70.2%  WRONG 22.03% (208)  wrong-of-decided 74.02%
+  red_drum (water)             3002  correct  93.6%  unknown   6.4%  WRONG  0.03% (1)  wrong-of-decided  0.04%
+  red_flare (water)             652  correct  91.3%  unknown   8.6%  WRONG  0.15% (1)  wrong-of-decided  0.17%
+  yellow_flare (water)          936  correct   0.3%  unknown  48.1%  WRONG 51.60% (483)  wrong-of-decided 99.38%
+  distance 0-2 m (water)       1280  correct  49.1%  unknown  35.5%  WRONG 15.39% (197)  wrong-of-decided 23.85%
+  distance 2-4 m (water)       1835  correct  52.7%  unknown  30.5%  WRONG 16.78% (308)  wrong-of-decided 24.16%
+  distance 4-6 m (water)       1159  correct  67.1%  unknown  22.3%  WRONG 10.53% (122)  wrong-of-decided 13.56%
+  distance 6-99 m (water)      1536  correct  74.4%  unknown  21.2%  WRONG  4.36% (67)  wrong-of-decided  5.54%
+  water clear (400x300)        2966  correct  68.7%  unknown  28.9%  WRONG  2.36% (70)  wrong-of-decided  3.32%
+  water pool (400x300)         2642  correct  65.9%  unknown  21.7%  WRONG 12.41% (328)  wrong-of-decided 15.85%
+  water turbid (400x300)        473  correct  53.1%  unknown  31.1%  WRONG 15.86% (75)  wrong-of-decided 23.01%
+  water dim (400x300)          1089  correct  61.4%  unknown  27.9%  WRONG 10.65% (116)  wrong-of-decided 14.78%
+  800x600 pool                 1606  correct  53.3%  unknown  35.8%  WRONG 10.90% (175)  wrong-of-decided 16.97%
+  confusions: blue_flare->red 1, orange_flare->blue 3, orange_flare->red 209, red_drum->blue 1, red_flare->blue 38, yellow_flare->blue 8, yellow_flare->orange 467, yellow_flare->red 37
+  confusions in water: blue_flare->red 1, orange_flare->red 208, red_drum->blue 1, red_flare->blue 1, yellow_flare->orange 447, yellow_flare->red 36
+  boxes on no task object: 228, given a colour: 59 (Drum blue pool, Flare blue clear, Flare blue clear, Drum blue clear, Flare blue clear, Drum red pool, Flare blue clear, Flare red dim, Drum red pool, Drum red turbid, Drum blue clear, Flare red dim)
+  loose boxes on a real object (IoU < 0.3, centre within 0.6 widths): 18, given a colour: 8, of which the object's own colour: 7

@@ -1,0 +1,7 @@
+# make -C firmware test
+make: Entering directory '/home/claude/work/dev/SAUVC_AUV_Navigation/firmware'
+mkdir -p build
+cc -std=c11 -O2 -Wall -Wextra -Werror -D_DEFAULT_SOURCE -o build/test_host common/sauvc_protocol.c thruster_hub/hub.c hydrophone/goertzel.c hydrophone/capture.c hydrophone/ook_rx.c tests/test_host.c -lm
+./build/test_host
+25 checks, 0 failures
+make: Leaving directory '/home/claude/work/dev/SAUVC_AUV_Navigation/firmware'

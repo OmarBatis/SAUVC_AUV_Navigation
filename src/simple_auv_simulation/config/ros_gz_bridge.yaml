@@ -1,0 +1,56 @@
+# ros_gz_bridge topic configuration for AUV simulation (Gazebo Harmonic)
+
+# IMU: GZ -> ROS
+- ros_topic_name: /imu/data
+  gz_topic_name: /world/simulation/model/auv/link/base_link/sensor/imu_sensor/imu
+  ros_type_name: sensor_msgs/msg/Imu
+  gz_type_name: gz.msgs.IMU
+  direction: GZ_TO_ROS
+
+# Camera image: GZ -> ROS
+- ros_topic_name: "/front_camera/image_raw"
+  gz_topic_name: "/world/simulation/model/auv/link/base_link/sensor/front_camera/image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS
+
+# Camera info: GZ -> ROS
+- ros_topic_name: "/front_camera/camera_info"
+  gz_topic_name: "/world/simulation/model/auv/link/base_link/sensor/front_camera/camera_info"
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  gz_type_name: "gz.msgs.CameraInfo"
+  direction: GZ_TO_ROS
+
+# Ground truth odometry: GZ -> ROS
+- ros_topic_name: "/ground_truth"
+  gz_topic_name: "/model/auv/odometry"
+  ros_type_name: "nav_msgs/msg/Odometry"
+  gz_type_name: "gz.msgs.Odometry"
+  direction: GZ_TO_ROS
+
+# cmd_vel: ROS -> GZ (Forwarding the filtered /cmd_vel_ramped to the VelocityControl plugin)
+- ros_topic_name: "/cmd_vel_ramped"
+  gz_topic_name: "/model/auv/cmd_vel"
+  ros_type_name: "geometry_msgs/msg/Twist"
+  gz_type_name: "gz.msgs.Twist"
+  direction: ROS_TO_GZ
+
+# Down camera image: GZ -> ROS
+- ros_topic_name: "/down_camera/image_raw"
+  gz_topic_name: "/world/simulation/model/auv/link/base_link/sensor/down_camera/image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: GZ_TO_ROS
+
+# Down camera info: GZ -> ROS
+- ros_topic_name: "/down_camera/camera_info"
+  gz_topic_name: "/world/simulation/model/auv/link/base_link/sensor/down_camera/camera_info"
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  gz_type_name: "gz.msgs.CameraInfo"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: /clock
+  gz_topic_name: /clock
+  ros_type_name: rosgraph_msgs/msg/Clock
+  gz_type_name: gz.msgs.Clock
+  direction: GZ_TO_ROS

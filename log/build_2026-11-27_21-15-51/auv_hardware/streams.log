@@ -1,0 +1,30 @@
+[0.983s] Invoking command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware': AMENT_PREFIX_PATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs LD_LIBRARY_PATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/python3.10/site-packages:/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware/build --no-deps symlink_data
+[1.168s] running develop
+[1.302s] running egg_info
+[1.302s] creating auv_hardware.egg-info
+[1.302s] writing auv_hardware.egg-info/PKG-INFO
+[1.302s] writing dependency_links to auv_hardware.egg-info/dependency_links.txt
+[1.302s] writing entry points to auv_hardware.egg-info/entry_points.txt
+[1.302s] writing requirements to auv_hardware.egg-info/requires.txt
+[1.303s] writing top-level names to auv_hardware.egg-info/top_level.txt
+[1.303s] writing manifest file 'auv_hardware.egg-info/SOURCES.txt'
+[1.304s] reading manifest file 'auv_hardware.egg-info/SOURCES.txt'
+[1.304s] writing manifest file 'auv_hardware.egg-info/SOURCES.txt'
+[1.305s] running build_ext
+[1.305s] Creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/python3.10/site-packages/auv-hardware.egg-link (link to .)
+[1.306s] Installing claw_servo_driver script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/auv_hardware
+[1.306s] Installing hydrophone_driver script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/auv_hardware
+[1.306s] Installing stm32_bridge script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/auv_hardware
+[1.307s] Installing thruster_manager script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/auv_hardware
+[1.307s] 
+[1.307s] Installed /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware
+[1.307s] running symlink_data
+[1.307s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/share/ament_index
+[1.307s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/share/ament_index/resource_index
+[1.307s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/share/ament_index/resource_index/packages
+[1.307s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware/resource/auv_hardware -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/share/ament_index/resource_index/packages
+[1.307s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware/package.xml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/share/auv_hardware
+[1.307s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/share/auv_hardware/config
+[1.308s] symbolically linking /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware/config/thrusters.yaml -> /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/share/auv_hardware/config
+[1.308s] creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/share/auv_hardware/launch
+[1.333s] Invoked command in '/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware' returned '0': AMENT_PREFIX_PATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs LD_LIBRARY_PATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/python3.10/site-packages:/home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_nav_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware/build --no-deps symlink_data

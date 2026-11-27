@@ -1,0 +1,39 @@
+header:
+  stamp:
+    sec: 57
+    nanosec: 601000000
+  frame_id: odom
+targets:
+- observed_at:
+    sec: 56
+    nanosec: 938000000
+  track_id: 1
+  hits: 163
+  class_id: 3
+  label: orange_flare
+  confidence: 0.672971785068512
+  range_from_camera: 7.021587371826172
+  position:
+    x: 6.713921992375628
+    y: -2.1557028623637655
+    z: -0.5074893063545035
+  position_covariance:
+  - 0.18287360639668296
+  - -0.05600167050920703
+  - 8.010961860872233e-05
+  - -0.05600167050920701
+  - 0.04112097712727279
+  - -2.7729151481079682e-05
+  - 8.01096186087223e-05
+  - -2.772915148107968e-05
+  - 0.023660456652835542
+  normal:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+  normal_valid: false
+  radius: 0.07500000298023224
+  height: 1.5
+  camera: front
+  method: floor_contact_known_width+known_height_bbox
+---

@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing auv_hardware.egg-info/PKG-INFO
+writing dependency_links to auv_hardware.egg-info/dependency_links.txt
+writing entry points to auv_hardware.egg-info/entry_points.txt
+writing requirements to auv_hardware.egg-info/requires.txt
+writing top-level names to auv_hardware.egg-info/top_level.txt
+reading manifest file 'auv_hardware.egg-info/SOURCES.txt'
+writing manifest file 'auv_hardware.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/python3.10/site-packages/auv-hardware.egg-link (link to .)
+Installing claw_servo_driver script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/auv_hardware
+Installing hydrophone_driver script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/auv_hardware
+Installing stm32_bridge script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/auv_hardware
+Installing thruster_manager script to /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/install/auv_hardware/lib/auv_hardware
+
+Installed /home/oasb/SAUVC_AUV_Navigation_v4.0/SAUVC_AUV_Navigation/build/auv_hardware
+running symlink_data

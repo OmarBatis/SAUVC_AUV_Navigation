@@ -1,0 +1,207 @@
+{
+  "scope": "rendered Gazebo frames (camera_profile ci, 400x300), seed 1 layout, front camera at 0.63 m depth facing the flare",
+  "boxes": 13,
+  "v24_correct": 4,
+  "v24_unknown": 9,
+  "v24_wrong": 0,
+  "v30_correct": 12,
+  "v30_unknown": 1,
+  "v30_wrong": 0,
+  "detections": [
+    {
+      "frame": "yellow_flare_1.5m.png",
+      "probed_flare": "yellow",
+      "camera_to_flare_m": 1.5,
+      "bbox": [
+        188,
+        126,
+        213,
+        271
+      ],
+      "detector_conf": 0.85,
+      "true_colour": "yellow",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "yellow"
+    },
+    {
+      "frame": "yellow_flare_2.0m.png",
+      "probed_flare": "yellow",
+      "camera_to_flare_m": 2.0,
+      "bbox": [
+        190,
+        131,
+        210,
+        241
+      ],
+      "detector_conf": 0.87,
+      "true_colour": "yellow",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "yellow"
+    },
+    {
+      "frame": "yellow_flare_3.0m.png",
+      "probed_flare": "yellow",
+      "camera_to_flare_m": 3.0,
+      "bbox": [
+        194,
+        137,
+        206,
+        209
+      ],
+      "detector_conf": 0.81,
+      "true_colour": "yellow",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "yellow"
+    },
+    {
+      "frame": "yellow_flare_4.0m.png",
+      "probed_flare": "yellow",
+      "camera_to_flare_m": 4.0,
+      "bbox": [
+        195,
+        140,
+        205,
+        194
+      ],
+      "detector_conf": 0.78,
+      "true_colour": "yellow",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "yellow"
+    },
+    {
+      "frame": "blue_flare_1.5m.png",
+      "probed_flare": "blue",
+      "camera_to_flare_m": 1.5,
+      "bbox": [
+        193,
+        137,
+        207,
+        285
+      ],
+      "detector_conf": 0.79,
+      "true_colour": "blue",
+      "colour_v24_rule": "blue",
+      "colour_v30_thin_evidence": "blue"
+    },
+    {
+      "frame": "blue_flare_1.5m.png",
+      "probed_flare": "blue",
+      "camera_to_flare_m": 1.5,
+      "bbox": [
+        385,
+        139,
+        395,
+        197
+      ],
+      "detector_conf": 0.78,
+      "true_colour": "yellow",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "yellow"
+    },
+    {
+      "frame": "blue_flare_2.5m.png",
+      "probed_flare": "blue",
+      "camera_to_flare_m": 2.5,
+      "bbox": [
+        195,
+        140,
+        205,
+        229
+      ],
+      "detector_conf": 0.82,
+      "true_colour": "blue",
+      "colour_v24_rule": "blue",
+      "colour_v30_thin_evidence": "blue"
+    },
+    {
+      "frame": "blue_flare_2.5m.png",
+      "probed_flare": "blue",
+      "camera_to_flare_m": 2.5,
+      "bbox": [
+        347,
+        141,
+        356,
+        186
+      ],
+      "detector_conf": 0.8,
+      "true_colour": "yellow",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "yellow"
+    },
+    {
+      "frame": "blue_flare_4.0m.png",
+      "probed_flare": "blue",
+      "camera_to_flare_m": 4.0,
+      "bbox": [
+        196,
+        142,
+        204,
+        198
+      ],
+      "detector_conf": 0.76,
+      "true_colour": "blue",
+      "colour_v24_rule": "blue",
+      "colour_v30_thin_evidence": "blue"
+    },
+    {
+      "frame": "blue_flare_4.0m.png",
+      "probed_flare": "blue",
+      "camera_to_flare_m": 4.0,
+      "bbox": [
+        313,
+        143,
+        319,
+        177
+      ],
+      "detector_conf": 0.75,
+      "true_colour": "yellow",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "yellow"
+    },
+    {
+      "frame": "red_flare_1.5m.png",
+      "probed_flare": "red",
+      "camera_to_flare_m": 1.5,
+      "bbox": [
+        193,
+        133,
+        207,
+        277
+      ],
+      "detector_conf": 0.7,
+      "true_colour": "red",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "red"
+    },
+    {
+      "frame": "red_flare_2.5m.png",
+      "probed_flare": "red",
+      "camera_to_flare_m": 2.5,
+      "bbox": [
+        194,
+        138,
+        206,
+        225
+      ],
+      "detector_conf": 0.71,
+      "true_colour": "red",
+      "colour_v24_rule": "red",
+      "colour_v30_thin_evidence": "red"
+    },
+    {
+      "frame": "red_flare_4.0m.png",
+      "probed_flare": "red",
+      "camera_to_flare_m": 4.0,
+      "bbox": [
+        196,
+        143,
+        204,
+        196
+      ],
+      "detector_conf": 0.76,
+      "true_colour": "red",
+      "colour_v24_rule": "unknown",
+      "colour_v30_thin_evidence": "unknown"
+    }
+  ]
+}
